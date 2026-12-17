@@ -1,0 +1,59 @@
+Sony USB devices Windows shows (start):
+  USB\VID_054C&PID_0DA5\***XX        class=libusb-win32 devices driver=libusb0      ILCE-7M4
+Sony DSC is a camera in mass storage mode (054c:0da5)
+Switching to service mode
+Waiting for the camera to switch
+Sony USB devices Windows shows (after the switch):
+  USB\VID_054C&PID_0336\***&1        class=libusb-win32 devices driver=libusb0      Sony USB Device
+Found a camera in service mode
+Authenticating
+Known-answer read: DeviceInfo.xml equals the 6.02 file
+An earlier result is on the RAM disk and is the one already saved here (1102601 bytes). Deleting it.
+Delete request: status 0x00000000 (ok); result file now gone
+Checks passed: no library, no result, not busy
+Sending the library (15656 bytes)
+Write and load: status 0x00000000 (ok)
+Remove request: status 0x00000000 (ok)
+Confirmed: /tmp/jiritsu/libJit.so is not on the camera
+Result saved: 631501 bytes, header ok, effective user id 0, 26 sections, 10 problem lines, complete
+Level 31: 33 of 33 spans read; 33 spans, 536576 bytes; spans holding anything but zeros: 33
+  span  0 heap 0xffffffc01dc96000 0x41dc96000   12288 bytes,    2092 non-zero,   127 distinct 16-bit words in the first 8 KB
+  span  1 heap 0xffffffc01dca5000 0x41dca5000   12288 bytes,     794 non-zero,   130 distinct 16-bit words in the first 8 KB
+  span  2 heap 0xffffffc01dcb7000 0x41dcb7000   12288 bytes,     794 non-zero,   129 distinct 16-bit words in the first 8 KB
+  span  3 heap 0xffffffc01dcc6000 0x41dcc6000   12288 bytes,    2383 non-zero,   127 distinct 16-bit words in the first 8 KB
+  span  4 heap 0xffffffc01dccf000 0x41dccf000   12288 bytes,     814 non-zero,   137 distinct 16-bit words in the first 8 KB
+  span  5 heap 0xffffffc01dce9000 0x41dce9000   40960 bytes,    7987 non-zero,   328 distinct 16-bit words in the first 8 KB
+  span  6 heap 0xffffffc01dcfc000 0x41dcfc000   12288 bytes,    1728 non-zero,   302 distinct 16-bit words in the first 8 KB
+  span  7 heap 0xffffffc01dd0d000 0x41dd0d000   28672 bytes,    5524 non-zero,   128 distinct 16-bit words in the first 8 KB
+  span  8 heap 0xffffffc01dd1a000 0x41dd1a000   12288 bytes,     818 non-zero,   127 distinct 16-bit words in the first 8 KB
+  span  9 heap 0xffffffc01dd5a000 0x41dd5a000   12288 bytes,    2470 non-zero,   196 distinct 16-bit words in the first 8 KB
+  span 10 heap 0xffffffc01dd6a000 0x41dd6a000   12288 bytes,    2516 non-zero,   129 distinct 16-bit words in the first 8 KB
+  span 11 heap 0xffffffc01dd81000 0x41dd81000   12288 bytes,     817 non-zero,   137 distinct 16-bit words in the first 8 KB
+  span 12 heap 0xffffffc01dd8f000 0x41dd8f000   12288 bytes,    1217 non-zero,   182 distinct 16-bit words in the first 8 KB
+  span 13 heap 0xffffffc01dda7000 0x41dda7000   12288 bytes,    3750 non-zero,   134 distinct 16-bit words in the first 8 KB
+  span 14 heap 0xffffffc01ddb5000 0x41ddb5000   57344 bytes,    5272 non-zero,   131 distinct 16-bit words in the first 8 KB
+  span 15 heap 0xffffffc01dddd000 0x41dddd000   28672 bytes,    4399 non-zero,   124 distinct 16-bit words in the first 8 KB
+  span 16 heap 0xffffffc01ddf8000 0x41ddf8000   12288 bytes,     889 non-zero,   127 distinct 16-bit words in the first 8 KB
+  span 17 heap 0xffffffc01de13000 0x41de13000   12288 bytes,    5878 non-zero,   430 distinct 16-bit words in the first 8 KB
+  span 18 heap 0xffffffc01de24000 0x41de24000   12288 bytes,    2747 non-zero,   135 distinct 16-bit words in the first 8 KB
+  span 19 heap 0xffffffc01de2c000 0x41de2c000   12288 bytes,     798 non-zero,   128 distinct 16-bit words in the first 8 KB
+  span 20 heap 0xffffffc01df3d000 0x41df3d000   12288 bytes,    3230 non-zero,   288 distinct 16-bit words in the first 8 KB
+  span 21 heap 0xffffffc01e1c3000 0x41e1c3000   36864 bytes,   11708 non-zero,   339 distinct 16-bit words in the first 8 KB
+  span 22 heap 0xffffffc01e2f0000 0x41e2f0000   12288 bytes,    5369 non-zero,   220 distinct 16-bit words in the first 8 KB
+  span 23 heap 0xffffffc01e4a4000 0x41e4a4000   12288 bytes,    4730 non-zero,   287 distinct 16-bit words in the first 8 KB
+  span 24 heap 0xffffffc01e4bc000 0x41e4bc000   12288 bytes,    1641 non-zero,   135 distinct 16-bit words in the first 8 KB
+  span 25 heap 0xffffffc01e529000 0x41e529000   12288 bytes,     798 non-zero,   126 distinct 16-bit words in the first 8 KB
+  span 26 heap 0xffffffc01f253000 0x41f253000   12288 bytes,     820 non-zero,   137 distinct 16-bit words in the first 8 KB
+  span 27 heap 0xffffffc01f311000 0x41f311000   12288 bytes,    5948 non-zero,   582 distinct 16-bit words in the first 8 KB
+  span 28 heap 0xffffffc01f31d000 0x41f31d000   12288 bytes,    2323 non-zero,   133 distinct 16-bit words in the first 8 KB
+  span 29 heap 0xffffffc07d0d8000 0x47d0d8000   12288 bytes,    9472 non-zero,  1274 distinct 16-bit words in the first 8 KB
+  span 30 heap 0xffffffc07dda1000 0x47dda1000   12288 bytes,    8424 non-zero,  1102 distinct 16-bit words in the first 8 KB
+  span 31 heap 0xffffffc07de1c000 0x47de1c000   12288 bytes,    5205 non-zero,   428 distinct 16-bit words in the first 8 KB
+  span 32 heap 0xffffffc07de99000 0x47de99000   12288 bytes,    6949 non-zero,   877 distinct 16-bit words in the first 8 KB
+Stop request sent
+Sony USB devices Windows shows (after the stop request):
+  none
+Library sent: yes. On the camera now: no (confirmed).
+When this test sequence is over, cold boot the camera (battery out for 10 seconds). A cold boot, or a restart, also undoes whatever levels 5, 13, 16, 19 and 37 wrote, and ends a level 40 producer: do not cold boot between the steps of one test.
+Session folder: windows\camera_private\CT6_20261212_level31_run_avheapb_v1
+Stage level31_run_avheapb_v1: completed

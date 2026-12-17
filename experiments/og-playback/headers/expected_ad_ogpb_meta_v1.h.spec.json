@@ -1,0 +1,52 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_ad_ogpb_meta_v1.h",
+  "output_sha256": "4c9bd727a2c8eb3f9c2aec20c0a85f743e187bf02d2e011afc05d65de308fb17",
+  "slices": [
+    {
+      "len": 16,
+      "target_sha256": "f78ab0fc60607ec4af573a000cef4ad728dee5f9216a3144678bbebbbc23b7b0",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x2b6e4",
+          "len": 4,
+          "stock_sha256": "4e31e88d9c315d8001e9e14e4cca0e1064759b8717e11344fbecd28ac173299d"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "919821673e988102075b1769a7c7533ff59526de6a1b1039e7a7c47128ce6a48",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0xbaceec",
+          "len": 4,
+          "stock_sha256": "b0ebb7d4eac0f2cef8468da0360e2705d837dd3d68ccc5fb69ccca1c6c470043"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "av-cam.image.bin",
+      "off": "0x233000",
+      "len": 4096,
+      "stock_sha256": "62f8d66e228e18b4db89eb27f0b2488f740845a65c73cb8623943c8c847723af",
+      "fmt": "c_lines",
+      "indent": "    ",
+      "cols": 16,
+      "trailing_comma": true
+    }
+  ],
+  "template": "/* LOCAL design ogpb_meta_v1 (2026-12-13), og-playback/gen.py: av-cam 0x233094: b.ne->nop (8K-class 8-bit & 10-bit report comp 5; non-8K reports comp 6).\n   Data guard: decoder capability row 3 (7690x4320). Uses levels 29/30 of readcheck.c (Arcane Lantern, GPL-3.0-only). */\n#define AD_DESIGN \"ogpb_meta_v1\"\n#define AD_KVA 0xffffffc001000000UL\n#define AD_ALIGN 0x200000UL\n#define AD_CODE_PAGE 0x233000UL\n#define AD_DATA_PAGE 0xbac000UL\nstruct ad_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct ad_site ad_code[] = {\n    { 0x233094, 4, 1, {{SLICE_0}}, { 0x1f, 0x20, 0x03, 0xd5, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\nstatic const struct ad_site ad_data[] = {\n    { 0xbaceec, 4, 0, {{SLICE_1}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\nstatic const u8 ad_code_file[0x1000] = {{SLICE_2}};\n"
+}

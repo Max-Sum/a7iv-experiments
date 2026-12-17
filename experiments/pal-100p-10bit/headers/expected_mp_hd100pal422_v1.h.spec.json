@@ -1,0 +1,283 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_hd100pal422_v1.h",
+  "output_sha256": "925295fed1dc04af55e8314ddb6ad95f20921cbb99949b4772919498d78f47bb",
+  "slices": [
+    {
+      "len": 16,
+      "target_sha256": "ddb912ba5b38f4a20a9e2583de0567cf384e1ff73343eae6d7e6768b228ea06e",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x385e5c",
+          "len": 12,
+          "stock_sha256": "f6379d7af06afeb326cdf637c3d2722649b661b9d2ac04e81f47a9782078e32f"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "2c9283ef4f966a139e173e32e2e0566d82a0762fa382e6cf8c0124580c53b580",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x385e6c",
+          "len": 12,
+          "stock_sha256": "97d42b7d7ee834cc5caca6c6dc9b45986526178746c23f01134d6e95d5984bf7"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c48e197a7b3d92803b5e6d425357b4c75a48233dd31ab36716e73357b435a5c6",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x385e84",
+          "len": 4,
+          "stock_sha256": "3e594fc5f7732f4399e858da5ce0f6dad313b0338fdc6ca822ae6fda2fc5c48d"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "45a20214eed84c8a87422226ccad580e174d562b676a4caaf7f295ad763279c5",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x385ed4",
+          "len": 10,
+          "stock_sha256": "3518fde4cb859fe25440fd616dbb838ffeac910f8736306056c45ec1c84a23e0"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "066fa49a5cb02a5e73a6caa73ea937cd2711f6b78e4cdb2099a673e9229dd933",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x385ede",
+          "len": 2,
+          "stock_sha256": "b413f47d13ee2fe6c845b2ee141af81de858df4ec549a58b7970bb96645bc8d2"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "5194beb8859b7d2f90f00e40ac6beb714ba788b43906aeedace2b056a0bbeb9a",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x385ee2",
+          "len": 2,
+          "stock_sha256": "bc5959f43bc6e47175374b6716e53c9a7d72c59424c821336995bad760d9aeb3"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "av-cam.image.bin",
+      "off": "0x39fdcc",
+      "len": 16,
+      "stock_sha256": "c6d0b84fb86655c512a0d44af4074870aa06fdc13b4298a86d3d8dd3a1071bd1",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "av-cam.image.bin",
+      "off": "0x39fde0",
+      "len": 16,
+      "stock_sha256": "a4d4c40cf848efc396e723012c47b13df6a68c5a46fb505a7bb5b1593d62633b",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c6eb8cd967d02cffa342adbef675ac0a41235e59ffc4b626893dc4f8a73590db",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x39fe5a",
+          "len": 4,
+          "stock_sha256": "61360f9330b3ff8f163b070af382a6e417a7aee0f8131766aecd794a5fc4fc67"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "066fa49a5cb02a5e73a6caa73ea937cd2711f6b78e4cdb2099a673e9229dd933",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x39fe5e",
+          "len": 2,
+          "stock_sha256": "b413f47d13ee2fe6c845b2ee141af81de858df4ec549a58b7970bb96645bc8d2"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "5194beb8859b7d2f90f00e40ac6beb714ba788b43906aeedace2b056a0bbeb9a",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x39fe62",
+          "len": 2,
+          "stock_sha256": "bc5959f43bc6e47175374b6716e53c9a7d72c59424c821336995bad760d9aeb3"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "8288a240e5c400e934a6f66d1ed873aa8433a3cb18d82c95a09295c7c03d7496",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x39fe68",
+          "len": 4,
+          "stock_sha256": "2a9ac4242755085255998f9eb90ecbe5ca0f21564a1218187e75ff6dd0e9eab8"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "be3a4e82533a10e8145e88960f7991d5f9978e69708ed1878696eb8828eb8f27",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x39fe72",
+          "len": 1,
+          "stock_sha256": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "4ebab2f797b2bb15f369e3d1f9b828013d426f643c1f261c5e45db9be44661a3",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x39fe73",
+          "len": 1,
+          "stock_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "4cbbd8ca5215b8d161aec181a74b694f4e24b001d5b081dc0030ed797a8973e0",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x39fe74",
+          "len": 2,
+          "stock_sha256": "47dc540c94ceb704a23875c11273e16bb0b8a87aed84de911f2133568115f254"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "a8b8843478b6763720ff855bbd08ef2b5ee013044882b8f8628f4ac4805a0932",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x39fe9e",
+          "len": 6,
+          "stock_sha256": "3e74cca9564714ea395c3d41da01c461f793e4016cf28aca12e1abadc02873bb"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "1b60689244c712f26e1650f04816246b734ca1e6336268f99912ded153b80ef2",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x222be0",
+          "len": 4,
+          "stock_sha256": "f6a2751951ddc66aae17b52b7845f033c1ec72b439181cdaae66c30551da9bb9"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    }
+  ],
+  "template": "/* Local PAL HD 100p variant based on Arcane Lantern https://github.com/ArcaneLantern GPL-3.0-only */\n/* kind 1: a site of the design; kind 0: a guard, bytes that must be as in the file. */\n#define MP_DESIGN \"hd100pal422_v1\"\n#define MP_AV_FIRST 0x385000UL                 /* file offset of the first page read of av-cam.bin */\n#define MP_AV_BYTES 0x1b000UL                  /* whole pages: every entry of mp_av lies inside */\nstruct mp_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct mp_site mp_av[] = {      /* av-cam.bin: file offsets */\n    { 0x385e5c, 12, 0, {{SLICE_0}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x385e6c, 12, 0, {{SLICE_1}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x385e84, 4, 0, {{SLICE_2}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x385ed4, 10, 0, {{SLICE_3}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x385ede, 2, 1, {{SLICE_4}}, { 0x01, 0x02, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x385ee2, 2, 1, {{SLICE_5}}, { 0x00, 0x04, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fdcc, 16, 0, {{SLICE_6}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fde0, 16, 0, {{SLICE_7}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fe5a, 4, 0, {{SLICE_8}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fe5e, 2, 1, {{SLICE_9}}, { 0x01, 0x02, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fe62, 2, 1, {{SLICE_10}}, { 0x00, 0x04, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fe68, 4, 0, {{SLICE_11}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fe72, 1, 1, {{SLICE_12}}, { 0x7a, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fe73, 1, 0, {{SLICE_13}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fe74, 2, 1, {{SLICE_14}}, { 0x02, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x39fe9e, 6, 0, {{SLICE_15}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\nstatic const struct mp_site mp_lm[] = {      /* libmpr.so: file offsets */\n    { 0x222be0, 4, 0, {{SLICE_16}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\n"
+}

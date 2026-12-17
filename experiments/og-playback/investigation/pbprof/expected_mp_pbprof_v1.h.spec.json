@@ -1,0 +1,55 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_pbprof_v1.h",
+  "output_sha256": "e3632530964e29e756e79c9a08fb0a6ceee10e0be98aef1420c6beba5c35f92f",
+  "slices": [
+    {
+      "fw": "libmpr.so",
+      "off": "0x0",
+      "len": 16,
+      "stock_sha256": "90bb64d566e41389f2637322b6d59b16feadd794f12e6b4b344249a22aae02bc",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225770",
+      "len": 16,
+      "stock_sha256": "5a48ceaceb6aab25db2fe25a77a1619ac682cd0fda72b07b32ceaa071049df04",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225790",
+      "len": 16,
+      "stock_sha256": "bcef452c699acf2e4b7eef1505884db1e518ca63ea6172efd5304033fe8e80ac",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "56bbe0f982594abe2fe337a5d12d88100171f13007a645d70a1eb43bbc1dbdb7",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x22578c",
+          "len": 4,
+          "stock_sha256": "916ba06aa666eb14b1a48ccfa633a911feb13a1077649efccfe715b5b1357b02"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    }
+  ],
+  "template": "/* LOCAL design pbprof_v1 (2026-12-13), og-30p/pbprof/gen.py: libmpr 0x22578c b.eq #0x2259ac -> b.hs #0x2259ac.\n   Admits AVC widths >= 4096 into the 4K profile/level selector. Uses the level 19/20 code of readcheck.c (Arcane Lantern, GPL-3.0-only). */\n#define MP_DESIGN \"pbprof_v1\"\n#define MP_LM_ORDERED 1\n#define MP_AV_FIRST 0x381000UL\n#define MP_AV_BYTES 0x3000UL\nstruct mp_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct mp_site mp_av[] = {\n};\nstatic const struct mp_site mp_lm[] = {\n    { 0x0, 16, 0, {{SLICE_0}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225770, 16, 0, {{SLICE_1}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225790, 16, 0, {{SLICE_2}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x22578c, 4, 1, {{SLICE_3}}, { 0x02, 0x11, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\n"
+}

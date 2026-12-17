@@ -1,0 +1,55 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_pb57map_v1.h",
+  "output_sha256": "69f77f2cdd7be510d0e44a297b01a4a9b2705001cfb28263636520631ac3dee8",
+  "slices": [
+    {
+      "fw": "libmpr.so",
+      "off": "0x0",
+      "len": 16,
+      "stock_sha256": "90bb64d566e41389f2637322b6d59b16feadd794f12e6b4b344249a22aae02bc",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cd90",
+      "len": 16,
+      "stock_sha256": "ab6aae72bb83d347cb3797a28896a1fcb55234b1c0b5aa2897fd82726e98ac20",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "984d527e06d7069f89c708447d9d07fe65ee2a950ac7f024a1ea8959200604e3",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cda0",
+          "len": 4,
+          "stock_sha256": "b9b7c84175faf89d5e022788ba57350b23040f7d64504a8ea23134950c46b062"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cda4",
+      "len": 16,
+      "stock_sha256": "3f28f70e00e36ac3392becd6a8fa69d8c7527d64d8021783340cea333b7aaa1a",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    }
+  ],
+  "template": "/* LOCAL design pb57map_v1 (2026-12-12): libmpr XavcsMovieReader::ConvertLibSizeAndFrameRateToMprStreamProperty, the 7680 width\n   compare at 0x10cda0 becomes 5760, so a 5760-wide 25p/29.97p clip gets stream property 0x3b (23.98p: 0x3c) and 7680 gets 0.\n   Playback test only. Uses the level 19/20 code of readcheck.c (Arcane Lantern, GPL-3.0-only). */\n#define MP_DESIGN \"pb57map_v1\"\n#define MP_LM_ORDERED 1\n#define MP_AV_FIRST 0x381000UL\n#define MP_AV_BYTES 0x3000UL\nstruct mp_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct mp_site mp_av[] = {\n};\nstatic const struct mp_site mp_lm[] = {\n    { 0x0, 16, 0, {{SLICE_0}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd90, 16, 0, {{SLICE_1}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cda0, 4, 1, {{SLICE_2}}, { 0x00, 0xd0, 0x82, 0x52, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cda4, 16, 0, {{SLICE_3}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\n"
+}

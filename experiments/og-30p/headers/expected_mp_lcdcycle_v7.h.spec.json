@@ -1,0 +1,2822 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_lcdcycle_v7.h",
+  "output_sha256": "c13dfc5088d6211f9279df6d2a7b6b617db3a7366a4f35ef039733872154f287",
+  "slices": [
+    {
+      "fw": "av-cam.image.bin",
+      "off": "0x381b40",
+      "len": 16,
+      "stock_sha256": "37b0b7de4a3ef9e1eacbcb44fb70be3fed790be0f0b43b9fa73038a3b6230b9c",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "av-cam.image.bin",
+      "off": "0x3838bc",
+      "len": 16,
+      "stock_sha256": "7f4ba518130d26ba5d53467ef1e3018b64cf33a6f158b262da265145eff605e7",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x0",
+      "len": 16,
+      "stock_sha256": "90bb64d566e41389f2637322b6d59b16feadd794f12e6b4b344249a22aae02bc",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bba48",
+      "len": 16,
+      "stock_sha256": "e93003560ad8176b7483756401a2e8a9159211c6366810a40edb7acd334b5ed9",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x1f06584",
+      "len": 16,
+      "stock_sha256": "ee181bae46c93872f6c963c82fd5cffdad197ce14f89d42832a8cad2bad85314",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x1f06598",
+      "len": 16,
+      "stock_sha256": "d2a96070700921f1de55d4232f229984eba1ce08b21bb50d6a0a448ef6e8d905",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bba60",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "568992904a99587e5a6e0a55d49e4872c83e5b1fd8bc51938a73b0fd44fe9e0c",
+      "edits": [
+        [
+          0,
+          "300840b9"
+        ],
+        [
+          4,
+          "d1008052"
+        ],
+        [
+          8,
+          "b142a072"
+        ],
+        [
+          12,
+          "1f02116b"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bba70",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "bbbc280b66bdf5544427f98449b0adbf6a203efa0c7840a874c03fac339b50d2",
+      "edits": [
+        [
+          0,
+          "c1010054"
+        ],
+        [
+          4,
+          "fd7bbca9"
+        ],
+        [
+          8,
+          "fd030091"
+        ],
+        [
+          12,
+          "e00701a9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bba80",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "b5816b5cd8c9aa0e39b8bb161c6fd57481a7331d080271ab5a115a39be9679a7",
+      "edits": [
+        [
+          0,
+          "e20f02a9"
+        ],
+        [
+          4,
+          "0b000094"
+        ],
+        [
+          8,
+          "f003002a"
+        ],
+        [
+          12,
+          "e20f42a9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bba90",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "7deea9454335a0f1677e0e819ee765e8575d2392ea87a1922894f2ba319ed352",
+      "edits": [
+        [
+          0,
+          "e00741a9"
+        ],
+        [
+          4,
+          "90000034"
+        ],
+        [
+          8,
+          "d1178052"
+        ],
+        [
+          12,
+          "f141a072"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbaa0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c1743d72fe1c6e7f556e2bb9d4c6cde319bc06f8c42a8f5565369d6bbc6f8184",
+      "edits": [
+        [
+          0,
+          "310800b9"
+        ],
+        [
+          4,
+          "fd7bc4a8"
+        ],
+        [
+          8,
+          "ff0312d1"
+        ],
+        [
+          12,
+          "bb2a3917"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbab0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "a872aba9e9cda257b6620b56cd5de8bf0a8ca94fde9fa32926989a05223aedac",
+      "edits": [
+        [
+          0,
+          "ff8302d1"
+        ],
+        [
+          4,
+          "fe6706a9"
+        ],
+        [
+          8,
+          "f85f07a9"
+        ],
+        [
+          12,
+          "f65708a9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbac0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "7aa6061a8adc44958aeb5417cca050d5a2400497a513297f4cb3f0f12d3aa3a1",
+      "edits": [
+        [
+          0,
+          "f44f09a9"
+        ],
+        [
+          4,
+          "cdc46097"
+        ],
+        [
+          8,
+          "080040b9"
+        ],
+        [
+          12,
+          "1f0d0071"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbad0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "71cd4e86c596549b41a1c98e70c26f98c82380820d7050e3596e010952aa0b65",
+      "edits": [
+        [
+          0,
+          "610c0054"
+        ],
+        [
+          4,
+          "1f2003d5"
+        ],
+        [
+          8,
+          "c11f0010"
+        ],
+        [
+          12,
+          "e0031faa"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbae0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "57f9370e8a97f4cf6c8ea4f62d11590a97112d6a6c4b0962175fb6140b7d665b",
+      "edits": [
+        [
+          0,
+          "f06a1997"
+        ],
+        [
+          4,
+          "f40300aa"
+        ],
+        [
+          8,
+          "01000090"
+        ],
+        [
+          12,
+          "21803b91"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbaf0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "bf909ba49ea651685b0150ee83ed24ac531adec54c23f9743ca69349cdf0f963",
+      "edits": [
+        [
+          0,
+          "e0031faa"
+        ],
+        [
+          4,
+          "eb6a1997"
+        ],
+        [
+          8,
+          "f30300aa"
+        ],
+        [
+          12,
+          "01000090"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb00",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "37aebae356cd89c53c81affea4cac381175af6526c756c6fc83929b0500c9105",
+      "edits": [
+        [
+          0,
+          "21b43b91"
+        ],
+        [
+          4,
+          "e0031faa"
+        ],
+        [
+          8,
+          "e66a1997"
+        ],
+        [
+          12,
+          "e80300aa"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb10",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb20",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb30",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c409b93520b23d3afea4aff060be95dfa327b906e8c321fcf87032c6e26436ab",
+      "edits": [
+        [
+          0,
+          "80023fd6"
+        ],
+        [
+          4,
+          "e02b00f9"
+        ],
+        [
+          8,
+          "200b00b4"
+        ],
+        [
+          12,
+          "08044091"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb40",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "ee05417b43a23fd028a1a5a92c98b07956ca6f82259fd38b7857653774d0c5e4",
+      "edits": [
+        [
+          0,
+          "aa00c0d2"
+        ],
+        [
+          4,
+          "e90300aa"
+        ],
+        [
+          8,
+          "1f010aeb"
+        ],
+        [
+          12,
+          "f9031f2a"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb50",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "60c46261f31757dd90b2fbe06564e19e378fa77273b934147af21bdeff2ae8ad",
+      "edits": [
+        [
+          0,
+          "c8080054"
+        ],
+        [
+          4,
+          "28fd62d3"
+        ],
+        [
+          8,
+          "880800b4"
+        ],
+        [
+          12,
+          "28154092"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb60",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb70",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "8da5ab913c76fddde6bb3e0a0dd181cc9cc6e50d14257507a2a18789186d301b",
+      "edits": [
+        [
+          0,
+          "21003c91"
+        ],
+        [
+          4,
+          "08078052"
+        ],
+        [
+          8,
+          "0202a072"
+        ],
+        [
+          12,
+          "010000d4"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb80",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "366f0719586c5170968fc1e240a190563fc8c63a67263446a224c8e94abc6c25",
+      "edits": [
+        [
+          0,
+          "2007f8b7"
+        ],
+        [
+          4,
+          "2a2d4092"
+        ],
+        [
+          8,
+          "e8ff8352"
+        ],
+        [
+          12,
+          "f40300aa"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbb90",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "a0f95366c7396e9afedda5f81880365a3e679ab8215eccdee2996628e68530e1",
+      "edits": [
+        [
+          0,
+          "e40300aa"
+        ],
+        [
+          4,
+          "e0031faa"
+        ],
+        [
+          8,
+          "5801080b"
+        ],
+        [
+          12,
+          "c81b8052"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbba0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "57289021c3a27bbeb22d20fb433269230ef65413022520262d45fe2dd6fd856e",
+      "edits": [
+        [
+          0,
+          "25cd7492"
+        ],
+        [
+          4,
+          "01077492"
+        ],
+        [
+          8,
+          "62008052"
+        ],
+        [
+          12,
+          "23008052"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbbb0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbbc0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "19645423fb22a21f806ba65b4d01f817d5a0582e789aa6fa9c15152912390873",
+      "edits": [
+        [
+          0,
+          "68040054"
+        ],
+        [
+          4,
+          "f50300aa"
+        ],
+        [
+          8,
+          "082c4092"
+        ],
+        [
+          12,
+          "080400b5"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbbd0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "ac29cc2d50762627a29534a7035f657d07105fefbda030ba3453dafbfe2a7cd8",
+      "edits": [
+        [
+          0,
+          "a8020a8b"
+        ],
+        [
+          4,
+          "e0230191"
+        ],
+        [
+          8,
+          "21008052"
+        ],
+        [
+          12,
+          "02018052"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbbe0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbbf0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "e44f79fea7e064f6285b827a7ea06f448d2302054d683514fddaa106dd6439b8",
+      "edits": [
+        [
+          0,
+          "48020054"
+        ],
+        [
+          4,
+          "f703002a"
+        ],
+        [
+          8,
+          "f607801a"
+        ],
+        [
+          12,
+          "e0230191"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc00",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "85e8bd1f6deb8600404fbeb383b11f09db58e6246b4d816af0ad4f6df984c3f5",
+      "edits": [
+        [
+          0,
+          "e1031f2a"
+        ],
+        [
+          4,
+          "e203172a"
+        ],
+        [
+          8,
+          "e303162a"
+        ],
+        [
+          12,
+          "36000094"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc10",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "2177322dae1da4e57d587fefd82fdb1aae82a50ece0d31da526f393ef555396a",
+      "edits": [
+        [
+          0,
+          "1f240071"
+        ],
+        [
+          4,
+          "f9031f2a"
+        ],
+        [
+          8,
+          "20010054"
+        ],
+        [
+          12,
+          "e0230191"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc20",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c2961cc20b08a646dbf714377884bdfd274c464c715ed0173689a401ef25d9e3",
+      "edits": [
+        [
+          0,
+          "21008052"
+        ],
+        [
+          4,
+          "e203172a"
+        ],
+        [
+          8,
+          "e303162a"
+        ],
+        [
+          12,
+          "2e000094"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc30",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "d74a9b2497292e7bce2ddc7fb3deb927e5a6bfc2f6f4fefe6617a2ffbfa0cf30",
+      "edits": [
+        [
+          0,
+          "1f240071"
+        ],
+        [
+          4,
+          "21040054"
+        ],
+        [
+          8,
+          "f9031f2a"
+        ],
+        [
+          12,
+          "e00315aa"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc40",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c727fd2810c4b479ebfae04b7d701d0f8e1730b2139bb3592059e6808e679094",
+      "edits": [
+        [
+          0,
+          "01077492"
+        ],
+        [
+          4,
+          "e81a8052"
+        ],
+        [
+          8,
+          "010000d4"
+        ],
+        [
+          12,
+          "e00314aa"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc50",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc60",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "5cdcd71da8af35fc4e9f05ad71521e785f9505992fdec676c6c7ff2d24e1b726",
+      "edits": [
+        [
+          0,
+          "10000014"
+        ],
+        [
+          4,
+          "f9031f2a"
+        ],
+        [
+          8,
+          "e04740b9"
+        ],
+        [
+          12,
+          "60023fd6"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc70",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "0a646861b49134d7ff362c1686ce598a24ce139f3ddbc0020e94a235790e9f99",
+      "edits": [
+        [
+          0,
+          "79010034"
+        ],
+        [
+          4,
+          "e8031faa"
+        ],
+        [
+          8,
+          "e9130091"
+        ],
+        [
+          12,
+          "3f6928b8"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc80",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "3b5b50e2be40616a9d743e3443e1970f1ea76e387273c705580960d75b1afe02",
+      "edits": [
+        [
+          0,
+          "08110091"
+        ],
+        [
+          4,
+          "1f0101f1"
+        ],
+        [
+          8,
+          "a1ffff54"
+        ],
+        [
+          12,
+          "e8130091"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbc90",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "276ced8f1e46491dc2f6cceeab8e7a3d5d5a7bbb2d943f928181e0bcace8e5c9",
+      "edits": [
+        [
+          0,
+          "e0130091"
+        ],
+        [
+          4,
+          "01c10091"
+        ],
+        [
+          8,
+          "11769397"
+        ],
+        [
+          12,
+          "20008052"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbca0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "bd010e2b46f350c9e26d50e554e572996e6c3c59c842e180cf518295b2e08bcd",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x67c58",
+          "len": 12,
+          "stock_sha256": "8478223e51c0fbaeba7a37d7b7a863fb82fbe61634c62d9e3d15bcbeb1c106a5"
+        }
+      ],
+      "edits": [
+        [
+          12,
+          "fe6746a9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbcb0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "b8712a14850668ce6844787b29d31a920df3b791a153f54be979b0a03feca6eb",
+      "edits": [
+        [
+          0,
+          "ff830291"
+        ],
+        [
+          4,
+          "c0035fd6"
+        ],
+        [
+          8,
+          "57008052"
+        ],
+        [
+          12,
+          "e0230191"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbcc0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "947ea4c3ed220e97e15e5094ca098596a77add5c8650bca5c1cede52facff66c",
+      "edits": [
+        [
+          0,
+          "e103172a"
+        ],
+        [
+          4,
+          "02018052"
+        ],
+        [
+          8,
+          "e303162a"
+        ],
+        [
+          12,
+          "06000094"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbcd0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "d30d02fa7b63dbb0f87de0d7c17007c1d3d8bc243e3d4663398b94c57c446145",
+      "edits": [
+        [
+          0,
+          "f7060011"
+        ],
+        [
+          4,
+          "ff160071"
+        ],
+        [
+          8,
+          "21ffff54"
+        ],
+        [
+          12,
+          "39008052"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbce0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "f69317fd4aff052b3b71ae0005f4b0b3a46eda5a803801e022a39ff61256a7ac",
+      "edits": [
+        [
+          0,
+          "d7ffff17"
+        ],
+        [
+          4,
+          "fd7bbaa9"
+        ],
+        [
+          8,
+          "fc6f01a9"
+        ],
+        [
+          12,
+          "fa6702a9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbcf0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "6df504af336ff365f364ffbe4a7c649e9c2d85b17054552bcd3235b69bae3fd9",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x41b38",
+          "len": 12,
+          "stock_sha256": "de39f680229c280db624552d37b6a3edb9aeb0384f6bd10b2d1dca424814b1b0"
+        }
+      ],
+      "edits": [
+        [
+          12,
+          "88018052"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd00",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "90677a46f7d72f7435e5286c496146c96b25cfbf80e1d86fb4e7a889cefa9a13",
+      "edits": [
+        [
+          0,
+          "19000090"
+        ],
+        [
+          4,
+          "39333c91"
+        ],
+        [
+          8,
+          "2864a89b"
+        ],
+        [
+          12,
+          "f703012a"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd10",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "9d3c9e9b9cb46a15056708d6289c0a9027d98f02ebd4e1e814dbb4a1bed17d0f",
+      "edits": [
+        [
+          0,
+          "1a0840f9"
+        ],
+        [
+          4,
+          "f303032a"
+        ],
+        [
+          8,
+          "f40300aa"
+        ],
+        [
+          12,
+          "f603022a"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd20",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "17cb7bee02fcb6f6dd9ac3b603cef31fef365a6c05f1a386377fc11307bca491",
+      "edits": [
+        [
+          0,
+          "150140b9"
+        ],
+        [
+          4,
+          "1b214039"
+        ],
+        [
+          8,
+          "1c254039"
+        ],
+        [
+          12,
+          "1d114039"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd30",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "21194ecd8254daf64afcaad076ee5a2976b7ce689edb69fc19678dfb90f8ff67",
+      "edits": [
+        [
+          0,
+          "181d4039"
+        ],
+        [
+          4,
+          "e10315aa"
+        ],
+        [
+          8,
+          "5a000094"
+        ],
+        [
+          12,
+          "20010034"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd40",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c5f7d7579f625b7e551c701e827e313513ca962557dd21d9b5056e9747455e46",
+      "overlays": [
+        {
+          "dst_off": 4,
+          "fw": "av-cam.image.bin",
+          "off": "0x41fc8",
+          "len": 12,
+          "stock_sha256": "96631164c1e226d484ec0f91715bcec92b1e05d3ae27b37c4e0716578c155893"
+        }
+      ],
+      "edits": [
+        [
+          0,
+          "20018052"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd50",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "10e92ad81af58fddeb7ee4f9330e4ec27c58cc99bbbd8feed080ea7c33c209ac",
+      "edits": [
+        [
+          0,
+          "fa6742a9"
+        ],
+        [
+          4,
+          "fc6f41a9"
+        ],
+        [
+          8,
+          "fd7bc6a8"
+        ],
+        [
+          12,
+          "c0035fd6"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd60",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "33cbdcb442d7f83f5e01c65b6915d758cbaada9e67a24e7b17069a2094a00065",
+      "edits": [
+        [
+          0,
+          "e903172a"
+        ],
+        [
+          4,
+          "88018052"
+        ],
+        [
+          8,
+          "570b1d8b"
+        ],
+        [
+          12,
+          "2865a89b"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd70",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "14e6701a9065cc31ba30e0c4902495327f4cac0e93dd07a7f8d73492922d4727",
+      "edits": [
+        [
+          0,
+          "0a154039"
+        ],
+        [
+          4,
+          "08000090"
+        ],
+        [
+          8,
+          "08213d91"
+        ],
+        [
+          12,
+          "0b091b8b"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd80",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "9041e17d489370f6d39c91abf5fad2408bfe41017e0c459f36319cc763aa474e",
+      "edits": [
+        [
+          0,
+          "08091c8b"
+        ],
+        [
+          4,
+          "5f050071"
+        ],
+        [
+          8,
+          "4a859f1a"
+        ],
+        [
+          12,
+          "6b110091"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbd90",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "905d9f5f3cd26701143a076ab7565e3807a51056cabaf33843c2c52ebae91de1",
+      "edits": [
+        [
+          0,
+          "6cc19fb8"
+        ],
+        [
+          4,
+          "ec7a6cb8"
+        ],
+        [
+          8,
+          "6d0140b9"
+        ],
+        [
+          12,
+          "9f010d6b"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbda0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c8d5e29b4c276c1af7bbfdbed6adc80022e29166f15a2344ca4027a7322c8d93",
+      "edits": [
+        [
+          0,
+          "01fdff54"
+        ],
+        [
+          4,
+          "4a0500f1"
+        ],
+        [
+          8,
+          "6b210091"
+        ],
+        [
+          12,
+          "21ffff54"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbdb0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "3567948ca37622dd5857e1afbe9273a57e037c7e16161fd357b73d94b6ec55c4",
+      "edits": [
+        [
+          0,
+          "8b018052"
+        ],
+        [
+          4,
+          "1f070071"
+        ],
+        [
+          8,
+          "0c7f7ed3"
+        ],
+        [
+          12,
+          "2965ab9b"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbdc0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "cd236d2b28c528ce5422b637407d779a47d826dafb52da408bc3d58088967162",
+      "edits": [
+        [
+          0,
+          "ed03162a"
+        ],
+        [
+          4,
+          "2e018052"
+        ],
+        [
+          8,
+          "ef0308aa"
+        ],
+        [
+          12,
+          "2b194039"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbdd0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "2584a6d350fb4df13fd290bbc0276f1f4c7ee833956ff16186267d6020297520",
+      "edits": [
+        [
+          0,
+          "09879f1a"
+        ],
+        [
+          4,
+          "df220071"
+        ],
+        [
+          8,
+          "f10309aa"
+        ],
+        [
+          12,
+          "f20317aa"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbde0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "2e3287a15ebb7c2f0608278bc6d5cfbf64d4535fa3fab0145fd4567387933df6",
+      "edits": [
+        [
+          0,
+          "44114dfa"
+        ],
+        [
+          4,
+          "e0030faa"
+        ],
+        [
+          8,
+          "f0179f1a"
+        ],
+        [
+          12,
+          "414640b8"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbdf0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "e662e67f962cc10f5a7144de1ce66210f8e56e7ac8d62c4d79eb69a8265b4c6d",
+      "edits": [
+        [
+          0,
+          "024440b8"
+        ],
+        [
+          4,
+          "3f00026b"
+        ],
+        [
+          8,
+          "10029f1a"
+        ],
+        [
+          12,
+          "310600f1"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe00",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "5b85dc91cc95dc3653c8b3bb4a37a4bb380d6dbf5d39ae1288190a5647566d20",
+      "edits": [
+        [
+          0,
+          "61ffff54"
+        ],
+        [
+          4,
+          "1f020071"
+        ],
+        [
+          8,
+          "ef010c8b"
+        ],
+        [
+          12,
+          "c0018a1a"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe10",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "7b6a2c379416d6b2c5d2c7124782667a352ece431acbcff6058704d3ecae54dd",
+      "edits": [
+        [
+          0,
+          "4a050091"
+        ],
+        [
+          4,
+          "1f240071"
+        ],
+        [
+          8,
+          "42014bfa"
+        ],
+        [
+          12,
+          "c3fdff54"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe20",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "bead5267deaa35582c3be7302784962ca3a6e026d8bf2929289158da996ffe89",
+      "edits": [
+        [
+          0,
+          "7f260071"
+        ],
+        [
+          4,
+          "00f9ff54"
+        ],
+        [
+          8,
+          "1f240071"
+        ],
+        [
+          12,
+          "c0f8ff54"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe30",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "9499ab0d4164c4f4c2a93bf0c49605daba2fbfb8928b55985d111615d37b4f4c",
+      "edits": [
+        [
+          0,
+          "0a7f131b"
+        ],
+        [
+          4,
+          "16492a8b"
+        ],
+        [
+          8,
+          "e80317aa"
+        ],
+        [
+          12,
+          "ea0316aa"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe40",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "105e22e7460ddeda4c9baf96dd8a9d06f72cfcdac6485fcb61ded166d7e5001d",
+      "edits": [
+        [
+          0,
+          "4b4540b8"
+        ],
+        [
+          4,
+          "290500f1"
+        ],
+        [
+          8,
+          "0b4500b8"
+        ],
+        [
+          12,
+          "a1ffff54"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe50",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "0a04287bc8d6cc4524888f3b82fa5e81f713fec4ac49bb4cbc9b4f95360ae843",
+      "edits": [
+        [
+          0,
+          "880640a9"
+        ],
+        [
+          4,
+          "20008052"
+        ],
+        [
+          8,
+          "e20315aa"
+        ],
+        [
+          12,
+          "03088052"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe60",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "123ee99127a8330707871ebbb08212f27d1b4349604a576cfe5ce636a751ed2d",
+      "edits": [
+        [
+          0,
+          "00013fd6"
+        ],
+        [
+          4,
+          "e0f6ff35"
+        ],
+        [
+          8,
+          "e00314aa"
+        ],
+        [
+          12,
+          "e10315aa"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe70",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "cd4faa714a91921cb3aa92ee4f51d0970b18548a1964bb9385cbc476294fe1ef",
+      "edits": [
+        [
+          0,
+          "0c000094"
+        ],
+        [
+          4,
+          "60f6ff35"
+        ],
+        [
+          8,
+          "1f070071"
+        ],
+        [
+          12,
+          "08879f1a"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe80",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "888d6ae6171ba6486c2cb4ebda650c6bb9caab8c7fd5f9e2387d8ffbf7dab58d",
+      "edits": [
+        [
+          0,
+          "e94640b8"
+        ],
+        [
+          4,
+          "ca4640b8"
+        ],
+        [
+          8,
+          "3f010a6b"
+        ],
+        [
+          12,
+          "a1f5ff54"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbe90",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "1a93a4f2fd6af58aabc45c1a2291e796dc64c871b9b4a20a851cc4db3e1fff32",
+      "edits": [
+        [
+          0,
+          "080500f1"
+        ],
+        [
+          4,
+          "61ffff54"
+        ],
+        [
+          8,
+          "e003132a"
+        ],
+        [
+          12,
+          "aaffff17"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbea0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "30a9c96b89d7874a2da15ba22ac38fe337af3471cc2f44465344be59af272b63",
+      "edits": [
+        [
+          0,
+          "090840f9"
+        ],
+        [
+          4,
+          "e8031faa"
+        ],
+        [
+          8,
+          "eaeb0332"
+        ],
+        [
+          12,
+          "2a6928b8"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbeb0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "081fb91486b6740a239e4e515ed8933cc2903ceca743c624496d24e40aefea96",
+      "edits": [
+        [
+          0,
+          "08110091"
+        ],
+        [
+          4,
+          "1f0101f1"
+        ],
+        [
+          8,
+          "a1ffff54"
+        ],
+        [
+          12,
+          "040840a9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbec0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbed0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "0c80ed9a1aa34b99439f71b59b9725a5a441d20a9ef5b3d1a208df304ba0e033",
+      "edits": [
+        [
+          0,
+          "5f5a3964"
+        ],
+        [
+          4,
+          "6d6d5f61"
+        ],
+        [
+          8,
+          "6c6c6f63"
+        ],
+        [
+          12,
+          "6a506a00"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbee0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "e617743e337e0cae79f68e8aeca33084bf9c4ca50673d8e93266741c6d248413",
+      "edits": [
+        [
+          0,
+          "5f5a3864"
+        ],
+        [
+          4,
+          "6d6d5f66"
+        ],
+        [
+          8,
+          "7265656a"
+        ],
+        [
+          12,
+          "0073656e"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbef0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "0c81d93c8ec4e80e9b43854cc62d9c44008cf85badf20c1b160446af7b547c45",
+      "edits": [
+        [
+          0,
+          "5f646d61"
+        ],
+        [
+          4,
+          "5f747261"
+        ],
+        [
+          8,
+          "6e736665"
+        ],
+        [
+          12,
+          "72000000"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf00",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf10",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf20",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf30",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf40",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "ca1fc54fbd3d5fe4fbca3c9cd1dbf54fc5ea4e4bdda069d39a33a6097472d0ff",
+      "edits": [
+        [
+          0,
+          "04040502"
+        ],
+        [
+          4,
+          "1a220000"
+        ],
+        [
+          8,
+          "fdffffff"
+        ],
+        [
+          12,
+          "38bf0320"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf50",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf60",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf70",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf80",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbf90",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "447bfed01a966e67db4f537bc0dc01fb2369b962469ed3e479f09412b4c649cd",
+      "edits": [
+        [
+          0,
+          "4ff0090e"
+        ],
+        [
+          4,
+          "102007e0"
+        ],
+        [
+          8,
+          "4ff0010e"
+        ],
+        [
+          12,
+          "022007e0"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbfa0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "a09e79aad04e8678a4846e84fd364cbf6d74436310fb4818e8b1aae1fb7dc354",
+      "edits": [
+        [
+          0,
+          "4ff0040e"
+        ],
+        [
+          4,
+          "092007e0"
+        ],
+        [
+          8,
+          "4ff0050e"
+        ],
+        [
+          12,
+          "0c2007e0"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbfb0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "6d2c851b60e1cd88b1fd200234c579be58ee1c112dd06ff1038907d661f2da30",
+      "edits": [
+        [
+          0,
+          "feffffff"
+        ],
+        [
+          4,
+          "6b000000"
+        ],
+        [
+          8,
+          "ffffffff"
+        ],
+        [
+          12,
+          "aa01e001"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbfc0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbfd0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbfe0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x50bbff0",
+      "len": 16,
+      "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "234d7ba9acc46ddb89459c4b6c6a842a0649a8d70b4621e2633f967ea02cf453",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "appFw.so",
+          "off": "0x1f06594",
+          "len": 4,
+          "stock_sha256": "e3892f8a78de2766aecc5b29c1ada1cf35add7ca66309bb1194303d80d36b5a0"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    }
+  ],
+  "template": "#define MP_DESIGN \"lcdcycle_v7\"\n#define MP_LIB \"appFw.so\"\n#define MP_LM_ORDERED 1\n#define MP_AV_FIRST 0x381000UL\n#define MP_AV_BYTES 0x3000UL\nstruct mp_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct mp_site mp_av[] = {\n    { 0x381b40, 16, 0, {{SLICE_0}}, {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00} },\n    { 0x3838bc, 16, 0, {{SLICE_1}}, {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00} },\n};\nstatic const struct mp_site mp_lm[] = {\n    { 0x0, 16, 0, {{SLICE_2}}, {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00} },\n    { 0x50bba48, 16, 0, {{SLICE_3}}, {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00} },\n    { 0x1f06584, 16, 0, {{SLICE_4}}, {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00} },\n    { 0x1f06598, 16, 0, {{SLICE_5}}, {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00} },\n    { 0x50bba60, 16, 1, {{SLICE_6}}, {{SLICE_7}} },\n    { 0x50bba70, 16, 1, {{SLICE_8}}, {{SLICE_9}} },\n    { 0x50bba80, 16, 1, {{SLICE_10}}, {{SLICE_11}} },\n    { 0x50bba90, 16, 1, {{SLICE_12}}, {{SLICE_13}} },\n    { 0x50bbaa0, 16, 1, {{SLICE_14}}, {{SLICE_15}} },\n    { 0x50bbab0, 16, 1, {{SLICE_16}}, {{SLICE_17}} },\n    { 0x50bbac0, 16, 1, {{SLICE_18}}, {{SLICE_19}} },\n    { 0x50bbad0, 16, 1, {{SLICE_20}}, {{SLICE_21}} },\n    { 0x50bbae0, 16, 1, {{SLICE_22}}, {{SLICE_23}} },\n    { 0x50bbaf0, 16, 1, {{SLICE_24}}, {{SLICE_25}} },\n    { 0x50bbb00, 16, 1, {{SLICE_26}}, {{SLICE_27}} },\n    { 0x50bbb10, 16, 1, {{SLICE_28}}, {0x20, 0x00, 0x80, 0x52, 0xe8, 0x27, 0x00, 0xf9, 0x54, 0x0c, 0x00, 0xb4, 0x33, 0x0c, 0x00, 0xb4} },\n    { 0x50bbb20, 16, 1, {{SLICE_29}}, {0x08, 0x0c, 0x00, 0xb4, 0xe1, 0x13, 0x01, 0x91, 0x00, 0x00, 0x82, 0x52, 0xff, 0x47, 0x00, 0xb9} },\n    { 0x50bbb30, 16, 1, {{SLICE_30}}, {{SLICE_31}} },\n    { 0x50bbb40, 16, 1, {{SLICE_32}}, {{SLICE_33}} },\n    { 0x50bbb50, 16, 1, {{SLICE_34}}, {{SLICE_35}} },\n    { 0x50bbb60, 16, 1, {{SLICE_36}}, {0x48, 0x08, 0x00, 0xb5, 0x60, 0x0c, 0x80, 0x92, 0x42, 0x00, 0x82, 0x52, 0x01, 0x00, 0x00, 0x90} },\n    { 0x50bbb70, 16, 1, {{SLICE_37}}, {{SLICE_38}} },\n    { 0x50bbb80, 16, 1, {{SLICE_39}}, {{SLICE_40}} },\n    { 0x50bbb90, 16, 1, {{SLICE_41}}, {{SLICE_42}} },\n    { 0x50bbba0, 16, 1, {{SLICE_43}}, {{SLICE_44}} },\n    { 0x50bbbb0, 16, 1, {{SLICE_45}}, {0x01, 0x00, 0x00, 0xd4, 0x08, 0x00, 0x82, 0x92, 0xf9, 0x03, 0x1f, 0x2a, 0x1f, 0x00, 0x08, 0xeb} },\n    { 0x50bbbc0, 16, 1, {{SLICE_46}}, {{SLICE_47}} },\n    { 0x50bbbd0, 16, 1, {{SLICE_48}}, {{SLICE_49}} },\n    { 0x50bbbe0, 16, 1, {{SLICE_50}}, {0x23, 0x01, 0x80, 0x52, 0xe8, 0x2f, 0x00, 0xf9, 0x3f, 0x00, 0x00, 0x94, 0x1f, 0x0c, 0x00, 0x71} },\n    { 0x50bbbf0, 16, 1, {{SLICE_51}}, {{SLICE_52}} },\n    { 0x50bbc00, 16, 1, {{SLICE_53}}, {{SLICE_54}} },\n    { 0x50bbc10, 16, 1, {{SLICE_55}}, {{SLICE_56}} },\n    { 0x50bbc20, 16, 1, {{SLICE_57}}, {{SLICE_58}} },\n    { 0x50bbc30, 16, 1, {{SLICE_59}}, {{SLICE_60}} },\n    { 0x50bbc40, 16, 1, {{SLICE_61}}, {{SLICE_62}} },\n    { 0x50bbc50, 16, 1, {{SLICE_63}}, {0x28, 0x07, 0x80, 0x52, 0x01, 0x00, 0x00, 0xd4, 0x04, 0x00, 0x00, 0x14, 0xe0, 0x03, 0x1f, 0x2a} },\n    { 0x50bbc60, 16, 1, {{SLICE_64}}, {{SLICE_65}} },\n    { 0x50bbc70, 16, 1, {{SLICE_66}}, {{SLICE_67}} },\n    { 0x50bbc80, 16, 1, {{SLICE_68}}, {{SLICE_69}} },\n    { 0x50bbc90, 16, 1, {{SLICE_70}}, {{SLICE_71}} },\n    { 0x50bbca0, 16, 1, {{SLICE_72}}, {{SLICE_73}} },\n    { 0x50bbcb0, 16, 1, {{SLICE_74}}, {{SLICE_75}} },\n    { 0x50bbcc0, 16, 1, {{SLICE_76}}, {{SLICE_77}} },\n    { 0x50bbcd0, 16, 1, {{SLICE_78}}, {{SLICE_79}} },\n    { 0x50bbce0, 16, 1, {{SLICE_80}}, {{SLICE_81}} },\n    { 0x50bbcf0, 16, 1, {{SLICE_82}}, {{SLICE_83}} },\n    { 0x50bbd00, 16, 1, {{SLICE_84}}, {{SLICE_85}} },\n    { 0x50bbd10, 16, 1, {{SLICE_86}}, {{SLICE_87}} },\n    { 0x50bbd20, 16, 1, {{SLICE_88}}, {{SLICE_89}} },\n    { 0x50bbd30, 16, 1, {{SLICE_90}}, {{SLICE_91}} },\n    { 0x50bbd40, 16, 1, {{SLICE_92}}, {{SLICE_93}} },\n    { 0x50bbd50, 16, 1, {{SLICE_94}}, {{SLICE_95}} },\n    { 0x50bbd60, 16, 1, {{SLICE_96}}, {{SLICE_97}} },\n    { 0x50bbd70, 16, 1, {{SLICE_98}}, {{SLICE_99}} },\n    { 0x50bbd80, 16, 1, {{SLICE_100}}, {{SLICE_101}} },\n    { 0x50bbd90, 16, 1, {{SLICE_102}}, {{SLICE_103}} },\n    { 0x50bbda0, 16, 1, {{SLICE_104}}, {{SLICE_105}} },\n    { 0x50bbdb0, 16, 1, {{SLICE_106}}, {{SLICE_107}} },\n    { 0x50bbdc0, 16, 1, {{SLICE_108}}, {{SLICE_109}} },\n    { 0x50bbdd0, 16, 1, {{SLICE_110}}, {{SLICE_111}} },\n    { 0x50bbde0, 16, 1, {{SLICE_112}}, {{SLICE_113}} },\n    { 0x50bbdf0, 16, 1, {{SLICE_114}}, {{SLICE_115}} },\n    { 0x50bbe00, 16, 1, {{SLICE_116}}, {{SLICE_117}} },\n    { 0x50bbe10, 16, 1, {{SLICE_118}}, {{SLICE_119}} },\n    { 0x50bbe20, 16, 1, {{SLICE_120}}, {{SLICE_121}} },\n    { 0x50bbe30, 16, 1, {{SLICE_122}}, {{SLICE_123}} },\n    { 0x50bbe40, 16, 1, {{SLICE_124}}, {{SLICE_125}} },\n    { 0x50bbe50, 16, 1, {{SLICE_126}}, {{SLICE_127}} },\n    { 0x50bbe60, 16, 1, {{SLICE_128}}, {{SLICE_129}} },\n    { 0x50bbe70, 16, 1, {{SLICE_130}}, {{SLICE_131}} },\n    { 0x50bbe80, 16, 1, {{SLICE_132}}, {{SLICE_133}} },\n    { 0x50bbe90, 16, 1, {{SLICE_134}}, {{SLICE_135}} },\n    { 0x50bbea0, 16, 1, {{SLICE_136}}, {{SLICE_137}} },\n    { 0x50bbeb0, 16, 1, {{SLICE_138}}, {{SLICE_139}} },\n    { 0x50bbec0, 16, 1, {{SLICE_140}}, {0xe0, 0x03, 0x1f, 0x2a, 0x03, 0x08, 0x80, 0x52, 0x80, 0x00, 0x1f, 0xd6, 0x00, 0x00, 0x00, 0x00} },\n    { 0x50bbed0, 16, 1, {{SLICE_141}}, {{SLICE_142}} },\n    { 0x50bbee0, 16, 1, {{SLICE_143}}, {{SLICE_144}} },\n    { 0x50bbef0, 16, 1, {{SLICE_145}}, {{SLICE_146}} },\n    { 0x50bbf00, 16, 1, {{SLICE_147}}, {0x2f, 0x64, 0x65, 0x76, 0x2f, 0x6d, 0x65, 0x6d, 0x00, 0x00, 0x00, 0x00, 0xc0, 0x4b, 0x1e, 0x00} },\n    { 0x50bbf10, 16, 1, {{SLICE_148}}, {0x03, 0x04, 0x04, 0x01, 0x00, 0x08, 0x00, 0x00, 0xc0, 0x4d, 0x1e, 0x00, 0x01, 0x03, 0x04, 0x02} },\n    { 0x50bbf20, 16, 1, {{SLICE_149}}, {0x0c, 0x12, 0x00, 0x00, 0x80, 0xb5, 0xd7, 0x00, 0x08, 0x04, 0x05, 0x02, 0x1a, 0x22, 0x00, 0x00} },\n    { 0x50bbf30, 16, 1, {{SLICE_150}}, {0x00, 0xb6, 0xd7, 0x00, 0x06, 0x04, 0x05, 0x02, 0x1a, 0x22, 0x00, 0x00, 0x80, 0xb6, 0xd7, 0x00} },\n    { 0x50bbf40, 16, 1, {{SLICE_151}}, {{SLICE_152}} },\n    { 0x50bbf50, 16, 1, {{SLICE_153}}, {0xfe, 0xff, 0xff, 0xff, 0x70, 0x47, 0x00, 0xbf, 0xff, 0xff, 0xff, 0xff, 0x03, 0x00, 0x00, 0x00} },\n    { 0x50bbf60, 16, 1, {{SLICE_154}}, {0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0x00, 0x00, 0x00} },\n    { 0x50bbf70, 16, 1, {{SLICE_155}}, {0x03, 0x00, 0x00, 0x00, 0x03, 0x00, 0x00, 0x00, 0xff, 0xff, 0xff, 0xff, 0x03, 0x20, 0x0b, 0xe0} },\n    { 0x50bbf80, 16, 1, {{SLICE_156}}, {0x02, 0x00, 0x00, 0x00, 0x01, 0x20, 0x4f, 0xf0, 0x03, 0x00, 0x00, 0x00, 0x01, 0x0e, 0x03, 0xe0} },\n    { 0x50bbf90, 16, 1, {{SLICE_157}}, {{SLICE_158}} },\n    { 0x50bbfa0, 16, 1, {{SLICE_159}}, {{SLICE_160}} },\n    { 0x50bbfb0, 16, 1, {{SLICE_161}}, {{SLICE_162}} },\n    { 0x50bbfc0, 16, 1, {{SLICE_163}}, {0x02, 0x00, 0x00, 0x00, 0x00, 0x00, 0x32, 0x00, 0x03, 0x00, 0x00, 0x00, 0x80, 0x02, 0x7c, 0x01} },\n    { 0x50bbfd0, 16, 1, {{SLICE_164}}, {0x00, 0x00, 0x00, 0x00, 0x80, 0x02, 0xe0, 0x01, 0x00, 0x00, 0x3c, 0x00, 0x80, 0x02, 0x68, 0x01} },\n    { 0x50bbfe0, 16, 1, {{SLICE_165}}, {0x00, 0x00, 0x50, 0x00, 0x80, 0x02, 0x40, 0x01, 0x00, 0x00, 0x5a, 0x00, 0x80, 0x02, 0x2c, 0x01} },\n    { 0x50bbff0, 16, 1, {{SLICE_166}}, {0x00, 0x00, 0x26, 0x00, 0x80, 0x02, 0x94, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00} },\n    { 0x1f06594, 4, 1, {{SLICE_167}}, {0x33, 0xd5, 0xc6, 0x14, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00} },\n};\n"
+}

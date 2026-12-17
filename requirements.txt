@@ -1,0 +1,9 @@
+capstone==5.0.9
+cryptography
+dissect.extfs
+numpy
+pycryptodome
+pyelftools==0.33
+pyusb
+unicorn==2.1.4
+ziglang==0.13.0

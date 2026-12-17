@@ -1,0 +1,183 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_pball_v2.h",
+  "output_sha256": "ea6a735b56399a44b2d6d978572168491da1eed1350d2f41b1ce179b2b759160",
+  "slices": [
+    {
+      "fw": "libmpr.so",
+      "off": "0x0",
+      "len": 16,
+      "stock_sha256": "90bb64d566e41389f2637322b6d59b16feadd794f12e6b4b344249a22aae02bc",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cd90",
+      "len": 16,
+      "stock_sha256": "ab6aae72bb83d347cb3797a28896a1fcb55234b1c0b5aa2897fd82726e98ac20",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "3628bceb6141ea561980f9ce2a5053091b8370dc8125fd0ee702b0a8d1871fa1",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cda0",
+          "len": 8,
+          "stock_sha256": "5b6e8c69e9eb8f78e4054592b23d68b24973e8ec35658f1e21ed497813164f51"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cdb0",
+      "len": 16,
+      "stock_sha256": "34cba7fc27ea3a71abbe34b06c3a1e3b93be11949b6564da508b6fe44adc4ad3",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225770",
+      "len": 16,
+      "stock_sha256": "5a48ceaceb6aab25db2fe25a77a1619ac682cd0fda72b07b32ceaa071049df04",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225790",
+      "len": 16,
+      "stock_sha256": "bcef452c699acf2e4b7eef1505884db1e518ca63ea6172efd5304033fe8e80ac",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225b50",
+      "len": 16,
+      "stock_sha256": "ddc8735a3082ab7b6be80d0310346a994a4937f5d2022b7721cdae085d329473",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225b70",
+      "len": 16,
+      "stock_sha256": "58312ac60a790f1ee2934589b1def66931f5b37986be7c5612afb1f49095cdfe",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225ba0",
+      "len": 16,
+      "stock_sha256": "fb4ff63f5e8ad36df97b00a7f20540f2698fa0b781e0105e1c0175618ee19bf1",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225bc0",
+      "len": 16,
+      "stock_sha256": "57de8be85138adf1edb0eb98d6e3ad3ddd756e1f0cbceef093f1505e6bfb1366",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "dd0b8553d3a66bb4a7d8737d1e6eb90d5a3e1c34d6bcefc9804b8a825ead2c58",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cda8",
+          "len": 4,
+          "stock_sha256": "3a2a195a08c49f8f2097469db54d12403a7b732955edadeca160f65798bcaf2f"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "56bbe0f982594abe2fe337a5d12d88100171f13007a645d70a1eb43bbc1dbdb7",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x22578c",
+          "len": 4,
+          "stock_sha256": "916ba06aa666eb14b1a48ccfa633a911feb13a1077649efccfe715b5b1357b02"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "7e776c02b86d3f7aedbb938dff600a9ab52a9755252ffe7851eecc3bee271ca8",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x225b6c",
+          "len": 4,
+          "stock_sha256": "7ebb77a36c6c9c643bf2ea8d76b3818727022209c9fabd58b94be6723517863c"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "2eeae7cb2f75548545d608a198decffe1e7e1bae2bb4eacdac383d77fb742f47",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x225bb0",
+          "len": 4,
+          "stock_sha256": "f42ffaacefab1a20d9ddc23233f526bce5c33506b12dfd47ec52201c667f1fdb"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    }
+  ],
+  "template": "/* LOCAL design pball_v2 (2026-12-13), og-30p/pball/gen_v2.py: libmpr 0x10cda8, 0x22578c, 0x225b6c, 0x225bb0.\n   Universal wide AVC + HEVC (XAVC S + XAVC HS) playback. Uses the level 19/20 code of readcheck.c (Arcane Lantern, GPL-3.0-only). */\n#define MP_DESIGN \"pball_v2\"\n#define MP_LM_ORDERED 1\n#define MP_AV_FIRST 0x381000UL\n#define MP_AV_BYTES 0x3000UL\nstruct mp_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct mp_site mp_av[] = {\n};\nstatic const struct mp_site mp_lm[] = {\n    { 0x0, 16, 0, {{SLICE_0}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd90, 16, 0, {{SLICE_1}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cda0, 8, 0, {{SLICE_2}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cdb0, 16, 0, {{SLICE_3}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225770, 16, 0, {{SLICE_4}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225790, 16, 0, {{SLICE_5}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225b50, 16, 0, {{SLICE_6}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225b70, 16, 0, {{SLICE_7}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225ba0, 16, 0, {{SLICE_8}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225bc0, 16, 0, {{SLICE_9}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cda8, 4, 1, {{SLICE_10}}, { 0x68, 0xfb, 0xff, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x22578c, 4, 1, {{SLICE_11}}, { 0x02, 0x11, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225b6c, 4, 1, {{SLICE_12}}, { 0x22, 0x0a, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225bb0, 4, 1, {{SLICE_13}}, { 0xa2, 0x02, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\n"
+}

@@ -1,0 +1,40 @@
+{
+  "og5248cp_v1": {
+    "16": [
+      "libJit_level16_og5248cp_v1.so",
+      "6898f21e2bb9df562ee101e8fb493a1912bc2e353f4ba199ef8c6adda27bd959"
+    ],
+    "17": [
+      "libJit_level17_og5248cp_v1.so",
+      "773e84959a289094ccaae02c92ba46d4735bf31b0507159783d0f3e453a186a2"
+    ]
+  },
+  "og5248n880ntsc_v1": {
+    "5": [
+      "libJit_level5_og5248n880ntsc_v1.so",
+      "356bfc745c2df8406cf382eb4eb42ba11aabefbc195f26c9a423767650189fd1"
+    ],
+    "6": [
+      "libJit_level6_og5248n880ntsc_v1.so",
+      "66f3c98fa9001cd7f9478d741f166f1928766368e0ae978ed78165160354e086"
+    ],
+    "8": [
+      "libJit_level8_og5248n880ntsc_v1.so",
+      "91cac5cef4d4ab88913641acc222cda30d76fd015bbb8f76af344cde6f78b328"
+    ]
+  },
+  "ogfile5248_30_v1": {
+    "18": [
+      "libJit_level18_ogfile5248_30_v1.so",
+      "c6f21d997d492d5e828aab39d9966c6e0978301e25001f197e421b04e98dbbcc"
+    ],
+    "19": [
+      "libJit_level19_ogfile5248_30_v1.so",
+      "66f171ac86a2caac537597b9bc8b490b4e2cbbdfed139333cdd2638aa0707284"
+    ],
+    "20": [
+      "libJit_level20_ogfile5248_30_v1.so",
+      "bbbe2a1df165dd1e8483f548205f8eea2c06f4aa3ace885fdea21f458e68c918"
+    ]
+  }
+}

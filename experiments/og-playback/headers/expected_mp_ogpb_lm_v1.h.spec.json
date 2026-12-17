@@ -1,0 +1,533 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_ogpb_lm_v1.h",
+  "output_sha256": "22e7b09d0afb261319a5a20490d87161d63beeaf5c1e7d0ebf17306cf870ec91",
+  "slices": [
+    {
+      "fw": "libmpr.so",
+      "off": "0x0",
+      "len": 16,
+      "stock_sha256": "90bb64d566e41389f2637322b6d59b16feadd794f12e6b4b344249a22aae02bc",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cd10",
+      "len": 16,
+      "stock_sha256": "451a439318d4f5d88b375abfa0f4cbc5f7aa2d8d21d9ab8ae8c149778ef352f5",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cd50",
+      "len": 16,
+      "stock_sha256": "5a7f5580d18b42c8a7f48adf87ee8bc6ed12481c2df876ff68d97c704423e4a1",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cd90",
+      "len": 16,
+      "stock_sha256": "ab6aae72bb83d347cb3797a28896a1fcb55234b1c0b5aa2897fd82726e98ac20",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "3628bceb6141ea561980f9ce2a5053091b8370dc8125fd0ee702b0a8d1871fa1",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cda0",
+          "len": 8,
+          "stock_sha256": "5b6e8c69e9eb8f78e4054592b23d68b24973e8ec35658f1e21ed497813164f51"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cdb0",
+      "len": 16,
+      "stock_sha256": "34cba7fc27ea3a71abbe34b06c3a1e3b93be11949b6564da508b6fe44adc4ad3",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225730",
+      "len": 16,
+      "stock_sha256": "369dc2bd6fe801a85dc201692c11c5b1008bc6e04159b30926d909bcdffae530",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225780",
+      "len": 16,
+      "stock_sha256": "53beb7476b8d7ff6f994b53c4e62348a510f18e92b6b08030177512a5b12044c",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225b50",
+      "len": 16,
+      "stock_sha256": "ddc8735a3082ab7b6be80d0310346a994a4937f5d2022b7721cdae085d329473",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225b60",
+      "len": 16,
+      "stock_sha256": "df6c04878cee76857bb0dd6774135769d1185b00ea33d5e91a50883fabbb242a",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "127be975d644f31d5a6e91a7da4d33aa44621274788bcf73136a7a2d14a7f45b",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x225ba8",
+          "len": 12,
+          "stock_sha256": "fe2c1aa51e31b19686a6761f2c02e6414461c596e3cbab89cb8d18c63118d034"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225bc8",
+      "len": 16,
+      "stock_sha256": "09db924b0b10c2f69b0faa5db60cfcafbb9022b9bf330acd3a12e3238c5893ba",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225c6c",
+      "len": 16,
+      "stock_sha256": "b80855630fca790378512605ae30dd65fd2b9eb3af1b7937cdec79dad81523b3",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225cb0",
+      "len": 16,
+      "stock_sha256": "6485d5616aadbdf00354d50238be60b4c0a9f9580d0b99564c64f50766691ef3",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225c7c",
+      "len": 16,
+      "stock_sha256": "05fee685adbbe767194a3b7b60b3213b7ea0db13574944507e33352a7a320c45",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "06aaa3799ccee6e0abf6069f0b8208a5f6c54b38cd16577b637e03ed7d55e763",
+      "edits": [
+        [
+          0,
+          "041c8252"
+        ],
+        [
+          4,
+          "7f00046b"
+        ],
+        [
+          8,
+          "e8d4ff54"
+        ],
+        [
+          12,
+          "007c031b"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225c8c",
+      "len": 16,
+      "stock_sha256": "9a2cced6745afd8cdf076a8606ce9cf717cf5bda3db9260f1ba6fe0f1e405fcc",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "4cdcf465a7e40104d7e82897e2d1300c8c8ca3600861dfd168dc3a2cd7249ef2",
+      "edits": [
+        [
+          0,
+          "04c88852"
+        ],
+        [
+          4,
+          "042fa072"
+        ],
+        [
+          8,
+          "1f00046b"
+        ],
+        [
+          12,
+          "48d4ff54"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225c9c",
+      "len": 16,
+      "stock_sha256": "4fd1b1a3adef4c77fd9133a56253f77a3352e6f0c2f2d4a2e87b8eeafe0a407e",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "60fd55debbbf9e0438c35b9da3c1388273875ef4a629908962e907a4c2db0d60",
+      "edits": [
+        [
+          0,
+          "200c40b9"
+        ],
+        [
+          4,
+          "60e8df36"
+        ],
+        [
+          8,
+          "201840b9"
+        ],
+        [
+          12,
+          "e0fa0737"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "60c5aed11f70223a2096977d8c9cc5a8a647deb724aae12b2661cfcad53bc811",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x225cac",
+          "len": 4,
+          "stock_sha256": "52e10c35a37164ef21b349a30c99784b600443cee45602f5ab4f990b4779c3e0"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225b70",
+      "len": 16,
+      "stock_sha256": "58312ac60a790f1ee2934589b1def66931f5b37986be7c5612afb1f49095cdfe",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "62af45d03f8fd2f383e15ca245aaef83754c654d9188f15cc6b3036f991f33c5",
+      "edits": [
+        [
+          0,
+          "20544079"
+        ],
+        [
+          4,
+          "23504079"
+        ],
+        [
+          8,
+          "0400032a"
+        ],
+        [
+          12,
+          "24dd0737"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225b80",
+      "len": 16,
+      "stock_sha256": "a00a6d28817fd5158c8b1d91963dcdc4f4d9d25934f1f2f063791672a8aa0835",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "7c2581eb80ce49554f7e0aa176047b6b6f3c7ad46c64f97e40c6c8af54336e3e",
+      "edits": [
+        [
+          0,
+          "1f000171"
+        ],
+        [
+          4,
+          "e3dcff54"
+        ],
+        [
+          8,
+          "04c08352"
+        ],
+        [
+          12,
+          "1f00046b"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225b90",
+      "len": 16,
+      "stock_sha256": "9baad54f077b495076728b5e7a7af1486b636cdfe5e02485cbfb66ec52723cf4",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "0cedecd3451adc602f804bc061b04e9e98c59ac077b0955f5400501ee16d43cc",
+      "edits": [
+        [
+          0,
+          "88dcff54"
+        ],
+        [
+          4,
+          "7f000171"
+        ],
+        [
+          8,
+          "43dcff54"
+        ],
+        [
+          12,
+          "00fc0011"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "696f312080d172fc8318deff49f1bb70817fb0a51457caaef86b5ecb534c6f15",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x225ba0",
+          "len": 8,
+          "stock_sha256": "ca744bcb5bbaa73be4e84493893ad391a742bd7e6bcd13dec1106ea87bdcb7e2"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x225bb4",
+      "len": 16,
+      "stock_sha256": "72c1d053c8f2c831151d9a418fb86e69c7bdf9ce3bd96bfe57f32159d85a334b",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "fc86d615c69b75b09593731c507b4f24487c0b15dffa243cbd431ac73320f600",
+      "edits": [
+        [
+          0,
+          "1f001e71"
+        ],
+        [
+          4,
+          "80000054"
+        ],
+        [
+          8,
+          "edffff17"
+        ],
+        [
+          12,
+          "1f2003d5"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "9ce88ec282026f852b2a05154c98da05dfb70489b8396a570d13223cef38e263",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x22574c",
+          "len": 4,
+          "stock_sha256": "87d94e78431d491c841a91b39ee4fa5a56202a1c217648ae59e78a20fe8891e9"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "a32335e96bf16fc13a7856faca6ea465a724750ceaf6de540d577b840f530bc2",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x225794",
+          "len": 4,
+          "stock_sha256": "234671a29721319e3bbefffe1f5f863240b2b5164d6b56b9b720a04d1e1926ae"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "4b063ba44d20f5ab376d892516bd57987df9bf5a56bc9f071eb1d41d432611e9",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cd28",
+          "len": 4,
+          "stock_sha256": "964551c8dbb0ced06c4dd06018f160ad5baa2bdf52baed89611a892e571b0487"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c39e5ec842041c50766633c49ed61c330764ca3db53f0754467d3dd44cb63077",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cd68",
+          "len": 4,
+          "stock_sha256": "8be2e9df1a342751b157c2fcfc8b88be7fe8bc2e85a54c05e50c84411eb8f99a"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "dd0b8553d3a66bb4a7d8737d1e6eb90d5a3e1c34d6bcefc9804b8a825ead2c58",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cda8",
+          "len": 4,
+          "stock_sha256": "3a2a195a08c49f8f2097469db54d12403a7b732955edadeca160f65798bcaf2f"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    }
+  ],
+  "template": "/* LOCAL design ogpb_lm_v1 (2026-12-13), og-playback/gen.py: universal wide AVC/HEVC playback with 0x498 buffer guard.\n   Uses the level 19/20 code of readcheck.c (Arcane Lantern, GPL-3.0-only). */\n#define MP_DESIGN \"ogpb_lm_v1\"\n#define MP_LM_ORDERED 1\n#define MP_AV_FIRST 0x381000UL\n#define MP_AV_BYTES 0x3000UL\nstruct mp_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct mp_site mp_av[] = {\n};\nstatic const struct mp_site mp_lm[] = {\n    { 0x0, 16, 0, {{SLICE_0}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd10, 16, 0, {{SLICE_1}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd50, 16, 0, {{SLICE_2}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd90, 16, 0, {{SLICE_3}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cda0, 8, 0, {{SLICE_4}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cdb0, 16, 0, {{SLICE_5}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225730, 16, 0, {{SLICE_6}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225780, 16, 0, {{SLICE_7}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225b50, 16, 0, {{SLICE_8}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225b60, 16, 0, {{SLICE_9}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225ba8, 12, 0, {{SLICE_10}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225bc8, 16, 0, {{SLICE_11}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225c6c, 16, 0, {{SLICE_12}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225cb0, 16, 0, {{SLICE_13}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225c7c, 16, 1, {{SLICE_14}}, {{SLICE_15}} },\n    { 0x225c8c, 16, 1, {{SLICE_16}}, {{SLICE_17}} },\n    { 0x225c9c, 16, 1, {{SLICE_18}}, {{SLICE_19}} },\n    { 0x225cac, 4, 1, {{SLICE_20}}, { 0x1f, 0x20, 0x03, 0xd5, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225b70, 16, 1, {{SLICE_21}}, {{SLICE_22}} },\n    { 0x225b80, 16, 1, {{SLICE_23}}, {{SLICE_24}} },\n    { 0x225b90, 16, 1, {{SLICE_25}}, {{SLICE_26}} },\n    { 0x225ba0, 8, 1, {{SLICE_27}}, { 0x00, 0x64, 0x1a, 0x12, 0x36, 0x00, 0x00, 0x14, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225bb4, 16, 1, {{SLICE_28}}, {{SLICE_29}} },\n    { 0x22574c, 4, 1, {{SLICE_30}}, { 0x21, 0x21, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x225794, 4, 1, {{SLICE_31}}, { 0xe1, 0x1e, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd28, 4, 1, {{SLICE_32}}, { 0x21, 0x0f, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd68, 4, 1, {{SLICE_33}}, { 0xa1, 0x07, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cda8, 4, 1, {{SLICE_34}}, { 0x68, 0xfb, 0xff, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\n"
+}

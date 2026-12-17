@@ -1,0 +1,16 @@
+{
+  "hd100pal422_v2": {
+    "18": [
+      "libJit_level18_hd100pal422_v2.so",
+      "c57517e544279022f19da13eeb1e5cc2cc40b8ef895731cad4d8cc3633d5ca0b"
+    ],
+    "19": [
+      "libJit_level19_hd100pal422_v2.so",
+      "c030695e223d562f4cd8623af28364d7e4e54c7e9c912babd2771f8a4b3d4121"
+    ],
+    "20": [
+      "libJit_level20_hd100pal422_v2.so",
+      "1fa458fcf258ba16b89e0c399964b9b2e46c2e9baf38555ac48f47811c61d4e1"
+    ]
+  }
+}

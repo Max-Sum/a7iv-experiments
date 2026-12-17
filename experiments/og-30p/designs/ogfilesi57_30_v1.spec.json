@@ -1,0 +1,754 @@
+{
+  "schema": "json-fw-spec-v1",
+  "target": "ogfilesi57_30_v1.json",
+  "indent": 2,
+  "trailing_newline": "\n",
+  "output_sha256": "3eca75586108f5e345655c032242b31623323b8dee3493ddac2636a10081c4df",
+  "data": {
+    "design": "ogfilesi57_30_v1",
+    "based_on": "ogfilesi57_v1 (Arcane Lantern, https://github.com/ArcaneLantern; GPL-3.0-only)",
+    "local": "LOCAL TEST DESIGN 2026-12-12: adds the 29.97p descriptors/profiles (NTSC 30p) with the 25p rows' changes. Not an Arcane Lantern design. Built and checked offline only.",
+    "artifact_sha256": {
+      "av-cam.bin(carved 8 MiB from BODYDATA 6.02 plain.bin @0x1c64b400)": {
+        "$fw_ref": {
+          "len": 32,
+          "target_sha256": "2ad986194e279b9b5f0ed92ec39a4704f3e3aff8cc45f78530f8bd4376c79620",
+          "edits": [
+            [
+              0,
+              "1ed32ad6"
+            ],
+            [
+              4,
+              "637a437e"
+            ],
+            [
+              8,
+              "166673ca"
+            ],
+            [
+              12,
+              "d0918ec5"
+            ],
+            [
+              16,
+              "ca17bfb2"
+            ],
+            [
+              20,
+              "1add7c3f"
+            ],
+            [
+              24,
+              "f00c43b1"
+            ],
+            [
+              28,
+              "fb90c14a"
+            ]
+          ]
+        }
+      },
+      "libmpr.so": {
+        "$fw_ref": {
+          "len": 32,
+          "target_sha256": "156cb3e70331d0fd74f8855ec9ca54bafef6b38c239ec295715e868d0350f82c",
+          "edits": [
+            [
+              0,
+              "1a7a8007"
+            ],
+            [
+              4,
+              "828810f9"
+            ],
+            [
+              8,
+              "48eb4fb9"
+            ],
+            [
+              12,
+              "5b9a2691"
+            ],
+            [
+              16,
+              "76355553"
+            ],
+            [
+              20,
+              "a69977f6"
+            ],
+            [
+              24,
+              "d8f2ae59"
+            ],
+            [
+              28,
+              "516f5532"
+            ]
+          ]
+        }
+      }
+    },
+    "summary": {
+      "base_sites": 25,
+      "added_sites": 12,
+      "added_guards": 2
+    },
+    "descriptors_29_97p": [
+      {
+        "from": 113,
+        "to": 112,
+        "fmt": "0x18",
+        "chroma": 1,
+        "depth": 1,
+        "class": 12,
+        "key": 105204,
+        "profile": "0x3a2bcc",
+        "old_diff": []
+      },
+      {
+        "from": 116,
+        "to": 115,
+        "fmt": "0x18",
+        "chroma": 1,
+        "depth": 1,
+        "class": 15,
+        "key": 105207,
+        "profile": "0x3a2ecc",
+        "old_diff": []
+      }
+    ],
+    "patches": [
+      {
+        "binary": "libmpr.so",
+        "kind": "L1-comb",
+        "file_off": "0x2d3394",
+        "va": "0x2d3394",
+        "old": {
+          "$fw_ref": {
+            "fw": "libmpr.so",
+            "off": "0x2d3394",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "g_videoParamComb row 9 (XAVC S-I 4K, AVC intra 4:2:2 10-bit): 3840x2160 -> 5760x3840 (the encoder request's raster)",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A1-desc",
+        "file_off": "0x38794a",
+        "va": "0xffffffc00138794a",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x38794a",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "descriptor #113 (XAVC S-I 4K, 4:2:2 10-bit, 25p, quality class 13, key 105205, UseCore 2): raster +0x7e: 3840x2160 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2cd0",
+        "va": "0xffffffc0013a2cd0",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2cd0",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105205: raster +0x04 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2d00",
+        "va": "0xffffffc0013a2d00",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2d00",
+            "len": 8,
+            "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+          }
+        },
+        "new": "80160000000f0000",
+        "note": "profile key 105205: raster +0x34 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2d5a",
+        "va": "0xffffffc0013a2d5a",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2d5a",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105205: raster +0x8e -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2d18",
+        "va": "0xffffffc0013a2d18",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2d18",
+            "len": 12,
+            "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+          }
+        },
+        "new": "c02100000e00010101008007",
+        "note": "profile key 105205: +0x4c: 5760 -> 8640 (1.5 x the width, as every S-I profile); rows for the first core +0x56: 1072 -> 1920 (half the picture in whole macroblock rows; the eight bytes between are written as they are)",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-level",
+        "file_off": "0x3a2d73",
+        "va": "0xffffffc0013a2d73",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2d73",
+            "len": 1,
+            "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          }
+        },
+        "new": "3c",
+        "note": "profile key 105205: level 51 -> 60 (Level 6: the lowest level whose picture size limit holds 5760 by 3840; Sony's 7680-wide AVC profiles carry it)",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A1-desc",
+        "file_off": "0x3879da",
+        "va": "0xffffffc0013879da",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3879da",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "descriptor #114 (XAVC S-I 4K, 4:2:2 10-bit, 23.98p, quality class 14, key 105206, UseCore 2): raster +0x7e: 3840x2160 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2dd0",
+        "va": "0xffffffc0013a2dd0",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2dd0",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105206: raster +0x04 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2e00",
+        "va": "0xffffffc0013a2e00",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2e00",
+            "len": 8,
+            "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+          }
+        },
+        "new": "80160000000f0000",
+        "note": "profile key 105206: raster +0x34 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2e5a",
+        "va": "0xffffffc0013a2e5a",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2e5a",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105206: raster +0x8e -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2e18",
+        "va": "0xffffffc0013a2e18",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2e18",
+            "len": 12,
+            "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+          }
+        },
+        "new": "c02100000e00010101008007",
+        "note": "profile key 105206: +0x4c: 5760 -> 8640 (1.5 x the width, as every S-I profile); rows for the first core +0x56: 1072 -> 1920 (half the picture in whole macroblock rows; the eight bytes between are written as they are)",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-level",
+        "file_off": "0x3a2e73",
+        "va": "0xffffffc0013a2e73",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2e73",
+            "len": 1,
+            "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          }
+        },
+        "new": "3c",
+        "note": "profile key 105206: level 51 -> 60 (Level 6: the lowest level whose picture size limit holds 5760 by 3840; Sony's 7680-wide AVC profiles carry it)",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A1-desc",
+        "file_off": "0x387afa",
+        "va": "0xffffffc001387afa",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x387afa",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "descriptor #116 (XAVC S-I 4K, 4:2:2 10-bit, 25p, quality class 18, key 105208, UseCore 2): raster +0x7e: 3840x2160 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2fd0",
+        "va": "0xffffffc0013a2fd0",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2fd0",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105208: raster +0x04 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a3000",
+        "va": "0xffffffc0013a3000",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a3000",
+            "len": 8,
+            "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+          }
+        },
+        "new": "80160000000f0000",
+        "note": "profile key 105208: raster +0x34 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a305a",
+        "va": "0xffffffc0013a305a",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a305a",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105208: raster +0x8e -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a3018",
+        "va": "0xffffffc0013a3018",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a3018",
+            "len": 12,
+            "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+          }
+        },
+        "new": "c02100000e00010101008007",
+        "note": "profile key 105208: +0x4c: 5760 -> 8640 (1.5 x the width, as every S-I profile); rows for the first core +0x56: 1072 -> 1920 (half the picture in whole macroblock rows; the eight bytes between are written as they are)",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-level",
+        "file_off": "0x3a3073",
+        "va": "0xffffffc0013a3073",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a3073",
+            "len": 1,
+            "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          }
+        },
+        "new": "3c",
+        "note": "profile key 105208: level 51 -> 60 (Level 6: the lowest level whose picture size limit holds 5760 by 3840; Sony's 7680-wide AVC profiles carry it)",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A1-desc",
+        "file_off": "0x387b8a",
+        "va": "0xffffffc001387b8a",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x387b8a",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "descriptor #117 (XAVC S-I 4K, 4:2:2 10-bit, 23.98p, quality class 19, key 105209, UseCore 2): raster +0x7e: 3840x2160 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a30d0",
+        "va": "0xffffffc0013a30d0",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a30d0",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105209: raster +0x04 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a3100",
+        "va": "0xffffffc0013a3100",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a3100",
+            "len": 8,
+            "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+          }
+        },
+        "new": "80160000000f0000",
+        "note": "profile key 105209: raster +0x34 -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a315a",
+        "va": "0xffffffc0013a315a",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a315a",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105209: raster +0x8e -> 5760x3840",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a3118",
+        "va": "0xffffffc0013a3118",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a3118",
+            "len": 12,
+            "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+          }
+        },
+        "new": "c02100000e00010101008007",
+        "note": "profile key 105209: +0x4c: 5760 -> 8640 (1.5 x the width, as every S-I profile); rows for the first core +0x56: 1072 -> 1920 (half the picture in whole macroblock rows; the eight bytes between are written as they are)",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-level",
+        "file_off": "0x3a3173",
+        "va": "0xffffffc0013a3173",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a3173",
+            "len": 1,
+            "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          }
+        },
+        "new": "3c",
+        "note": "profile key 105209: level 51 -> 60 (Level 6: the lowest level whose picture size limit holds 5760 by 3840; Sony's 7680-wide AVC profiles carry it)",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A1-desc",
+        "file_off": "0x3878ba",
+        "va": "0xffffffc0013878ba",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3878ba",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "descriptor #112 (XAVC S-I 4K, 4:2:2 10-bit, 29.97p, quality class 13, key 105204, UseCore 2): raster +0x7e: 3840x2160 -> 5760x3840 [29.97p: moved from the 25p descriptor #113 / key 105205]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2bd0",
+        "va": "0xffffffc0013a2bd0",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2bd0",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105204: raster +0x04 -> 5760x3840 [29.97p: moved from the 25p profile #113 / key 105205]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2c00",
+        "va": "0xffffffc0013a2c00",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2c00",
+            "len": 8,
+            "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+          }
+        },
+        "new": "80160000000f0000",
+        "note": "profile key 105204: raster +0x34 -> 5760x3840 [29.97p: moved from the 25p profile #113 / key 105205]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2c5a",
+        "va": "0xffffffc0013a2c5a",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2c5a",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105204: raster +0x8e -> 5760x3840 [29.97p: moved from the 25p profile #113 / key 105205]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2c18",
+        "va": "0xffffffc0013a2c18",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2c18",
+            "len": 12,
+            "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+          }
+        },
+        "new": "c02100000e00010101008007",
+        "note": "profile key 105204: +0x4c: 5760 -> 8640 (1.5 x the width, as every S-I profile); rows for the first core +0x56: 1072 -> 1920 (half the picture in whole macroblock rows; the eight bytes between are written as they are) [29.97p: moved from the 25p profile #113 / key 105205]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-level",
+        "file_off": "0x3a2c73",
+        "va": "0xffffffc0013a2c73",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2c73",
+            "len": 1,
+            "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          }
+        },
+        "new": "3c",
+        "note": "profile key 105204: level 51 -> 60 (Level 6: the lowest level whose picture size limit holds 5760 by 3840; Sony's 7680-wide AVC profiles carry it) [29.97p: moved from the 25p profile #113 / key 105205]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A1-desc",
+        "file_off": "0x387a6a",
+        "va": "0xffffffc001387a6a",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x387a6a",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "descriptor #115 (XAVC S-I 4K, 4:2:2 10-bit, 29.97p, quality class 18, key 105207, UseCore 2): raster +0x7e: 3840x2160 -> 5760x3840 [29.97p: moved from the 25p descriptor #116 / key 105208]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2ed0",
+        "va": "0xffffffc0013a2ed0",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2ed0",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105207: raster +0x04 -> 5760x3840 [29.97p: moved from the 25p profile #116 / key 105208]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2f00",
+        "va": "0xffffffc0013a2f00",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2f00",
+            "len": 8,
+            "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+          }
+        },
+        "new": "80160000000f0000",
+        "note": "profile key 105207: raster +0x34 -> 5760x3840 [29.97p: moved from the 25p profile #116 / key 105208]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2f5a",
+        "va": "0xffffffc0013a2f5a",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2f5a",
+            "len": 4,
+            "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+          }
+        },
+        "new": "8016000f",
+        "note": "profile key 105207: raster +0x8e -> 5760x3840 [29.97p: moved from the 25p profile #116 / key 105208]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-profile",
+        "file_off": "0x3a2f18",
+        "va": "0xffffffc0013a2f18",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2f18",
+            "len": 12,
+            "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+          }
+        },
+        "new": "c02100000e00010101008007",
+        "note": "profile key 105207: +0x4c: 5760 -> 8640 (1.5 x the width, as every S-I profile); rows for the first core +0x56: 1072 -> 1920 (half the picture in whole macroblock rows; the eight bytes between are written as they are) [29.97p: moved from the 25p profile #116 / key 105208]",
+        "code": false
+      },
+      {
+        "binary": "av-cam.bin",
+        "kind": "A2-level",
+        "file_off": "0x3a2f73",
+        "va": "0xffffffc0013a2f73",
+        "old": {
+          "$fw_ref": {
+            "fw": "av-cam.image.bin",
+            "off": "0x3a2f73",
+            "len": 1,
+            "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          }
+        },
+        "new": "3c",
+        "note": "profile key 105207: level 51 -> 60 (Level 6: the lowest level whose picture size limit holds 5760 by 3840; Sony's 7680-wide AVC profiles carry it) [29.97p: moved from the 25p profile #116 / key 105208]",
+        "code": false
+      }
+    ]
+  }
+}

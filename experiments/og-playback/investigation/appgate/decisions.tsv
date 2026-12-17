@@ -1,0 +1,7 @@
+ts	phase	decision	why	evidence	result
+2026-12-12T16:10:49Z	discovery	Trace the local movie sequence separately	Both lead logs refer to PTP operations	appFw.so 0x34de978, 0x34dec90, 0x34dfdb8	Found local predicate call at 0x348ad3c
+2026-12-12T16:10:49Z	properties	Test the AVC profile selector before the resolution enum	The enum defaults to 3 even for a wide clip	libmpr.so 0x2256fc, 0x2223a8, 0x228e80	Found distinct return paths
+2026-12-12T16:26:02Z	input	Exercise both values of the repair flag	The camera SIDB was not supplied	replay.py play and reader, appFw.so 0x348c5d4	Only the reread produces zero fields
+2026-12-12T16:26:02Z	ui	Follow event 0x010000db through the controller table	Screen names alone did not show the transition	replay.txt lines 16-31	Dialog 0x41e selects Unable to display
+2026-12-12T16:26:02Z	reader	Replay registered error and completion callbacks	A valid cached record bypasses the MP4 reread	replay.py reader, finish_start and consume	Reader error 3 also gives reason 1 in preparation
+2026-12-12T16:26:02Z	patch	Test both sites alone and together	The profile and stream checks are independent	replay.txt	Only the profile change clears the earlier failure, both give a nonzero later property

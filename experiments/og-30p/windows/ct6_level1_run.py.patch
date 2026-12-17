@@ -1,0 +1,61 @@
+diff --git a/windows/tools/camera_tests/CT6_memory_read_check/ct6_level1_run.py b/windows/tools/camera_tests/CT6_memory_read_check/ct6_level1_run.py
+index 220274d..115578e 100644
+--- a/windows/tools/camera_tests/CT6_memory_read_check/ct6_level1_run.py
++++ b/windows/tools/camera_tests/CT6_memory_read_check/ct6_level1_run.py
+@@ -680,6 +680,31 @@ DESIGN_LIBS["dsqmenu_v6"] = {36: ("libJit_level36_dsqmenu_v6.so", "4417d10a680ad
+ DESIGN_LIBS["dsqmenu_v7"] = {36: ("libJit_level36_dsqmenu_v7.so", "7963e1ac4afd7972bd2b4ef943241d43a95664bc56315fac4ff5b4c9da20bcc1"),
+                              37: ("libJit_level37_dsqmenu_v7.so", "9039edd9c097095c0af505e417f7e3340f523f112f761e35d767a0c94d7f7367"),
+                              38: ("libJit_level38_dsqmenu_v7.so", "225d4951555564bfd8a0394882bcdfb59ca02c2654ca7bbd3d98490f19b5f04a")}
++# drv100p_read_v1 (LOCAL, 2026-12-12; not an Arcane Lantern build): level 7, READ-ONLY, from helper/readcheck.c of the FX2 kit with one change
++# (-DMODE_IDS: the wanted list) = stored drive-parameter records of 0xae0, 0xae1, 0xb20, 0xb21, 0xbc0, 0xa100. zig 0.13, the kit's flags.
++DESIGN_LIBS["drv100p_read_v1"] = {7: ("libJit_level7_drv100p_read_v1.so", "baaad112ad35c59cd035255c6dd0e697089767bfad9b49f410d1ec7753cea8f6")}
++# ae0c8pal_v1 (LOCAL, 2026-12-12; not an Arcane Lantern design): PAL 1080p 100p (drive mode 0xae0) on the 12-bit-type sensor column 8 of 0xb20,
++# PAL timing row of 0xae1 (489 x 1472). 6 table sites + 52 bytes of the 0xae0 stored record. Unchanged helper/readcheck.c (FX2 kit) with
++# -DSITES_H=expected_sites_ae0c8pal_v1.h; zig 0.13, the kit's flags. Emulated (local Unicorn harness): 14 of 14 checks passed.
++DESIGN_LIBS["ae0c8pal_v1"] = {5: ("libJit_level5_ae0c8pal_v1.so", "c8d58269535f8d9949448c72bc5e55d83fd4fe053d52ae473e64dfa033349de2"),
++                              6: ("libJit_level6_ae0c8pal_v1.so", "030137f47be54ad481ebfa64e799949d396a5f13ba902386edca9a22bede573f"),
++                              8: ("libJit_level8_ae0c8pal_v1.so", "8065ae9858a3ae602e498a54ed27ad8b79fce5abc860a2468f39838fab60bef6")}
++# ntscpal_v1 (LOCAL, 2026-12-12; not an Arcane Lantern design): appFw.so NTSC/PAL getter 0x290a420 made to return the read-only
++# word 0x3e80548 (= 1): every appFw reader sees PAL, the setting at 0x8003548 stays NTSC. One 4-byte site (adrp) + two guards.
++# Unchanged helper/readcheck.c (FX2 kit) with -DMP_H=expected_mp_ntscpal_v1.h -DAVCAM_PHYS=0x401000000; zig, the kit's flags.
++DESIGN_LIBS["ntscpal_v1"] = {18: ("libJit_level18_ntscpal_v1.so", "02e88dd8a3e91556399511a2c9dd274851c89aaed97e7bf4fe348b1d7ccc7caa"),
++                             19: ("libJit_level19_ntscpal_v1.so", "4524d9a1bbb0dce27e9f7f1dce0c5a7d52f150c89f0707533d10d6ce0f95131b"),
++                             20: ("libJit_level20_ntscpal_v1.so", "e0bfe36c638908db1185cb9d1f776016caedfb0d3f7b171e48f7f0a8e42392ae")}
++# ntscmix_v1 (LOCAL, 2026-12-12): NTSC menus offer 24/30/60/120 and 25/50/100 together; the NTSC/PAL getter (cave 0x50bba60,
++# shared with lcdcycle_v7) answers PAL only while the active format's frame rate is 50/25/100p. 37 lm entries, MP_LM_ORDERED.
++DESIGN_LIBS["ntscmix_v1"] = {18: ("libJit_level18_ntscmix_v1.so", "d8eb833032ad538fd835ebdd3f20cadb3130d7999a7dae79ed0f1e9f8cdfdc4b"),
++                             19: ("libJit_level19_ntscmix_v1.so", "4e446572f0367f56ae036b090a2ce35cd50e1a80b12792514ef2f54a472b15d6"),
++                             20: ("libJit_level20_ntscmix_v1.so", "96da73536eef7cec78dd3dac6aab22d47c81c4de8e1f5f79333e2a5759311385")}
++# ntscmix_v2 (LOCAL, 2026-12-12): NTSC menus offer 24/30/60/120 and 25/50/100 together; the NTSC/PAL getter (cave 0x50bba60,
++# shared with lcdcycle_v7) answers PAL only while the active format's frame rate is 50/25/100p. v1 plus other-family frame rates not greyed (29 disable predicates via a cave filter). 74 lm entries, MP_LM_ORDERED.
++DESIGN_LIBS["ntscmix_v2"] = {18: ("libJit_level18_ntscmix_v2.so", "bc2a2759975f363eea280df0c455be82145ac227db31138bc1f79f5249ab8366"),
++                             19: ("libJit_level19_ntscmix_v2.so", "50e4ed40a63a0817be555aaa5cc4edea3a449d60f1108c6ee65ca5506abd8b8b"),
++                             20: ("libJit_level20_ntscmix_v2.so", "3b92c79b53b80d512443920969c3457e8ce80c4a0fc9094acdd79ecd756d3582")}
+ # big6_v1 (2026-12-05): Sony's HOME custom-key function on the A7 IV's movie custom keys (three key-type bytes of the custom-key table), so
+ # a movie key opens Sony's Big 6 Home Screen as on the FX2. Three sites, no code block. The libraries print the design's build id, which
+ # must be DESIGN_BUILD's.
+@@ -1481,13 +1506,13 @@ def check_result(data):
+                             "as_expected": len(re.findall(rb"^site 0x[0-9a-f]{8} length \d+: as expected$", data, re.M)),
+                             "already": len(re.findall(rb"^site 0x[0-9a-f]{8} length \d+: already holds the target bytes$", data, re.M)),
+                             "written": len(re.findall(rb"^site 0x[0-9a-f]{8} length \d+: written and read back$", data, re.M)),
+-                            "done": re.search(rb"\nDONE: all (?:14|11) sites hold the target bytes \(", data) is not None, "nothing_to_do": b"\nNOTHING TO DO: " in data,
++                            "done": re.search(rb"\nDONE: all (?:14|11|7) sites hold the target bytes \(", data) is not None, "nothing_to_do": b"\nNOTHING TO DO: " in data,
+                             "undone": b"\nNOT DONE: a step failed; every site this run touched was put back\n" in data,
+                             "undo_incomplete": b"UNDO INCOMPLETE" in data, "released": data.count(b"\nbuffer released\n"),
+                             "problems": [m.decode() for m in re.findall(rb"^(?:site|undo) 0x[0-9a-f]{8} length \d+: (!! .*)$|^(!! (?:buffer|the stored record|a stored record|UNDO|mmap of the buffer|/dev/mem open failed).*)$", data, re.M) for m in m if m]}
+     if LEVEL == 7:
+         import json
+-        ref = json.loads(RECORDS.read_text(encoding="utf8"))
++        ref = json.loads(RECORDS.read_text(encoding="utf8")) if RECORDS.exists() else None     # local: evidence/ is not in the public kit
+         recs = re.findall(rb"^mode id 0x([0-9a-f]{8})\n  index (\d+)\n  record at 0x([0-9a-f]{8})\n  record: ([0-9a-f]{696})$", data, re.M)
+         one = lambda pat: (re.findall(pat, data, re.M) or [b""])[0].decode()
+         l7 = facts["level7"] = {"flags": one(rb"^frame-rate family flags, current then requested: ([0-9a-f]{4})$"),
+@@ -1497,7 +1522,7 @@ def check_result(data):
+                                 "problems": [m.decode() for m in re.findall(rb"^!! (?:buffer|address|transfer|not a usable|the object|mmap of the buffer|/dev/mem open failed).*$", data, re.M)]}
+         for mid, idx, at, hexrec in recs:
+             row = l7["records"]["0x%x" % int(mid, 16)] = {"index": int(idx), "address": "0x" + at.decode(), "record": hexrec.decode()}
+-            if int(mid, 16) == 0x8C0:
++            if int(mid, 16) == 0x8C0 and ref:
+                 got = bytes.fromhex(row["record"])
+                 for name in ("stock", "design"):
+                     want = bytes.fromhex(ref[name + "_record_10"])

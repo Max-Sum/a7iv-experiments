@@ -1,0 +1,1413 @@
+{
+  "schema": "json-fw-spec-v1",
+  "target": "ae0bin2wa_v1.json",
+  "indent": 2,
+  "trailing_newline": "\n",
+  "output_sha256": "db585a0760cce49072815e19ba5488484df34f23de473823407b5589e7584136",
+  "data": {
+    "design": "ae0bin2wa_v1",
+    "mode_id": "0xae0",
+    "note": "LOCAL design (2026-12-13), not Arcane Lantern's: PAL 1080p 100p (0xae0) on the 2x2 column of 0x5002, full width 3504 x 1190 binned rows (V offset 572), image record scaled to 1920x1080 (squeezed 1.129 horizontally). Record fitted from stock records and the full-width record of Erlla's sony-a7m4-custom-firmware v0.1.5. Based on Arcane Lantern's kit (https://github.com/ArcaneLantern), GPL-3.0-only.",
+    "window": {
+      "binned": [
+        3504,
+        1190
+      ],
+      "offset": [
+        0,
+        572
+      ]
+    },
+    "stored_record": {
+      "stock": {
+        "$fw_ref": {
+          "len": 348,
+          "target_sha256": "eb423cb441eff9cfa5cba2bfffa49a1e3f4c1b300099c1c8a6ec89c9dbe4ee5f",
+          "overlays": [
+            {
+              "dst_off": 20,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xaa71d8",
+              "len": 12,
+              "stock_sha256": "7b3b70304ea74bf607133d385b9d0df38077aaf895d4e6e910688bb8b14ccf66"
+            },
+            {
+              "dst_off": 36,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xb90d98",
+              "len": 24,
+              "stock_sha256": "e1b790c75f49c88f7436ccbebf86aa186ca14e59e07a6b6790a9df7f4e3d47aa"
+            },
+            {
+              "dst_off": 60,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xb909cc",
+              "len": 14,
+              "stock_sha256": "f3de4fa14690871674d3eaa3cb6e9b09eaa20653b7099503290d0c2e5dddec42"
+            },
+            {
+              "dst_off": 74,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8dc50",
+              "len": 38,
+              "stock_sha256": "0f0b5c555647bd3c1c5cfb6046533f43dafd778fbfac93bb1b235a8c7084821a"
+            },
+            {
+              "dst_off": 112,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8df22",
+              "len": 24,
+              "stock_sha256": "55beb4ab4ee8de63ab31f38df8862043e430a30ca46bc7652c655a32c2907001"
+            },
+            {
+              "dst_off": 136,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8e090",
+              "len": 14,
+              "stock_sha256": "3908fed5df082646938cc2bdb81bcdbd3af11c8a81f70cee3ab7f00aebf79b01"
+            },
+            {
+              "dst_off": 150,
+              "fw": "CPAPP-B.BIN",
+              "off": "0x29be2",
+              "len": 12,
+              "stock_sha256": "1e908ca4ffb9de2cd2bbc136888b0401c4f74be71efaffd06993dd1858158b0b"
+            },
+            {
+              "dst_off": 250,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xb90486",
+              "len": 18,
+              "stock_sha256": "e3cdbde724168f9ecab07b16fead0ac9199cadbf493d4633a155f3706ff93e70"
+            }
+          ],
+          "edits": [
+            [
+              4,
+              "03010301"
+            ],
+            [
+              16,
+              "01000b01"
+            ],
+            [
+              32,
+              "e00a0000"
+            ],
+            [
+              162,
+              "01000000"
+            ],
+            [
+              166,
+              "01000000"
+            ],
+            [
+              170,
+              "00006319"
+            ],
+            [
+              174,
+              "0000e709"
+            ],
+            [
+              178,
+              "0000f900"
+            ],
+            [
+              182,
+              "00002cab"
+            ],
+            [
+              186,
+              "02000000"
+            ],
+            [
+              190,
+              "02000200"
+            ],
+            [
+              194,
+              "f203f203"
+            ],
+            [
+              198,
+              "040c0010"
+            ],
+            [
+              202,
+              "00100010"
+            ],
+            [
+              206,
+              "27000000"
+            ],
+            [
+              210,
+              "fb0d0102"
+            ],
+            [
+              214,
+              "0000c409"
+            ],
+            [
+              218,
+              "00000100"
+            ],
+            [
+              222,
+              "02000200"
+            ],
+            [
+              226,
+              "0000000a"
+            ],
+            [
+              230,
+              "c6008106"
+            ],
+            [
+              234,
+              "c6008106"
+            ],
+            [
+              238,
+              "03020a00"
+            ],
+            [
+              242,
+              "69010200"
+            ],
+            [
+              246,
+              "00001200"
+            ],
+            [
+              272,
+              "63190000"
+            ],
+            [
+              276,
+              "e7090000"
+            ],
+            [
+              280,
+              "f9000000"
+            ],
+            [
+              284,
+              "b41d0000"
+            ],
+            [
+              288,
+              "00000200"
+            ],
+            [
+              292,
+              "0200f203"
+            ],
+            [
+              296,
+              "f203040c"
+            ],
+            [
+              300,
+              "00100010"
+            ],
+            [
+              304,
+              "00102700"
+            ],
+            [
+              308,
+              "0000fb0d"
+            ],
+            [
+              312,
+              "01020000"
+            ],
+            [
+              316,
+              "c409aa02"
+            ],
+            [
+              320,
+              "01000200"
+            ],
+            [
+              324,
+              "02000000"
+            ],
+            [
+              328,
+              "000a2900"
+            ],
+            [
+              332,
+              "67002900"
+            ],
+            [
+              336,
+              "67000101"
+            ],
+            [
+              340,
+              "01009301"
+            ],
+            [
+              344,
+              "ffff0000"
+            ]
+          ]
+        }
+      },
+      "new": {
+        "$fw_ref": {
+          "len": 348,
+          "target_sha256": "6097752218f0819abb8c85ac6274cb3e943496f9d402c4a29f6ca068449e3b69",
+          "overlays": [
+            {
+              "dst_off": 20,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xaa71d8",
+              "len": 12,
+              "stock_sha256": "7b3b70304ea74bf607133d385b9d0df38077aaf895d4e6e910688bb8b14ccf66"
+            },
+            {
+              "dst_off": 36,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xb90d98",
+              "len": 24,
+              "stock_sha256": "e1b790c75f49c88f7436ccbebf86aa186ca14e59e07a6b6790a9df7f4e3d47aa"
+            },
+            {
+              "dst_off": 72,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8db6a",
+              "len": 26,
+              "stock_sha256": "04d1cdce1609f9307691a368b5e79bfec64c187986ee5cf622287043153c996b"
+            },
+            {
+              "dst_off": 102,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8dd76",
+              "len": 12,
+              "stock_sha256": "b2c35fe997c527ec2e21fe061253ea004b68ec84d9cdbe90a84280ea2d804e8b"
+            },
+            {
+              "dst_off": 114,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8df24",
+              "len": 14,
+              "stock_sha256": "a5bf6d1c582c7729c09828b77596692326229c41041c89510b12567c5a038cdc"
+            },
+            {
+              "dst_off": 132,
+              "fw": "libmpr.so",
+              "off": "0x2d6084",
+              "len": 12,
+              "stock_sha256": "17f1239dbbffbc31ce49877c7abd836d0efbb9ca44c3cc96cd6c195d0affe32e"
+            },
+            {
+              "dst_off": 144,
+              "fw": "CPAPP-B.BIN",
+              "off": "0x4c99c",
+              "len": 12,
+              "stock_sha256": "4a703711c368bb9ea248151bb9be049ade4b87d4aad250ec2e87ec51904e3804"
+            },
+            {
+              "dst_off": 156,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc608d7",
+              "len": 13,
+              "stock_sha256": "78b20c9daf3b151a104427d957bb83664a74b29c773e5af81403128c0333d2e0"
+            },
+            {
+              "dst_off": 249,
+              "fw": "av-cam.image.bin",
+              "off": "0x32bed3",
+              "len": 13,
+              "stock_sha256": "6f36f737b0a69e704b55646e62e94f3a5528ba21cc38601028a7fb73322eb46e"
+            }
+          ],
+          "edits": [
+            [
+              0,
+              "02000000"
+            ],
+            [
+              4,
+              "02010201"
+            ],
+            [
+              16,
+              "01000b01"
+            ],
+            [
+              32,
+              "e00a0000"
+            ],
+            [
+              64,
+              "02000000"
+            ],
+            [
+              68,
+              "e0060000"
+            ],
+            [
+              98,
+              "a6040400"
+            ],
+            [
+              128,
+              "16000400"
+            ],
+            [
+              169,
+              "0000004a"
+            ],
+            [
+              173,
+              "230000e7"
+            ],
+            [
+              177,
+              "090000f9"
+            ],
+            [
+              181,
+              "0000008e"
+            ],
+            [
+              185,
+              "20020000"
+            ],
+            [
+              189,
+              "00030002"
+            ],
+            [
+              193,
+              "00f203f2"
+            ],
+            [
+              197,
+              "03040c00"
+            ],
+            [
+              201,
+              "10001000"
+            ],
+            [
+              205,
+              "10270000"
+            ],
+            [
+              209,
+              "00fb0d01"
+            ],
+            [
+              213,
+              "02000088"
+            ],
+            [
+              217,
+              "13000001"
+            ],
+            [
+              221,
+              "00020003"
+            ],
+            [
+              229,
+              "0aa600e4"
+            ],
+            [
+              233,
+              "05a600e4"
+            ],
+            [
+              237,
+              "05020200"
+            ],
+            [
+              241,
+              "00790402"
+            ],
+            [
+              245,
+              "00000012"
+            ],
+            [
+              262,
+              "0000ffff"
+            ],
+            [
+              266,
+              "08000000"
+            ],
+            [
+              270,
+              "00004a23"
+            ],
+            [
+              274,
+              "0000e709"
+            ],
+            [
+              278,
+              "0000f900"
+            ],
+            [
+              282,
+              "0000b41d"
+            ],
+            [
+              290,
+              "03000200"
+            ],
+            [
+              294,
+              "f203f203"
+            ],
+            [
+              298,
+              "040c0010"
+            ],
+            [
+              302,
+              "00100010"
+            ],
+            [
+              306,
+              "27000000"
+            ],
+            [
+              310,
+              "fb0d0102"
+            ],
+            [
+              314,
+              "00008813"
+            ],
+            [
+              318,
+              "6e020100"
+            ],
+            [
+              322,
+              "02000300"
+            ],
+            [
+              326,
+              "0000000a"
+            ],
+            [
+              330,
+              "2b003f00"
+            ],
+            [
+              334,
+              "2b003f00"
+            ],
+            [
+              338,
+              "01010100"
+            ],
+            [
+              342,
+              "8b04ffff"
+            ]
+          ]
+        }
+      }
+    },
+    "patches": [
+      {
+        "kind": "S",
+        "addr": "0xfb4048",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xeac048",
+            "len": 4,
+            "stock_sha256": "e8613f5a5bc9f9feeda32a8e7c80b69dd4878e47b6a91723fb15eb84236b6a2b"
+          }
+        },
+        "new": "02000000",
+        "note": "S0 register-matrix column of 0xae0 <- 0x5002 (2x2 full)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc98488",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb90488",
+            "len": 2,
+            "stock_sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+          }
+        },
+        "new": "0000",
+        "note": "0x14 f2 H offset (full width)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc9848a",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb9048a",
+            "len": 2,
+            "stock_sha256": "14f825b2bbc32dd8d196367fa8776873069c12a8954d8da7513aa7704ddd09eb"
+          }
+        },
+        "new": "3c02",
+        "note": "0x14 f3 V offset",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd95c50",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8dc50",
+            "len": 2,
+            "stock_sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+          }
+        },
+        "new": "0800",
+        "note": "0x18 f3 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd95c52",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8dc52",
+            "len": 2,
+            "stock_sha256": "e545d395bb3fd971f91bf9a2b6722831df704efae6c1aa9da0989ed0970b77bb"
+          }
+        },
+        "new": "0600",
+        "note": "0x18 f4 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd95c54",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8dc54",
+            "len": 2,
+            "stock_sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+          }
+        },
+        "new": "0600",
+        "note": "0x18 f5 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd95c56",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8dc56",
+            "len": 2,
+            "stock_sha256": "c2af9027bdd4ca217729bb92ac497987040466da00fb1834a3d1ed1d0ffc846c"
+          }
+        },
+        "new": "b00d",
+        "note": "0x18 f6 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd95c58",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8dc58",
+            "len": 2,
+            "stock_sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+          }
+        },
+        "new": "0600",
+        "note": "0x18 f7 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd95c5a",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8dc5a",
+            "len": 2,
+            "stock_sha256": "468a543031a2c89ed9e35f5757042e173946a96c1e2d41dcb5c1e3ef8f3af077"
+          }
+        },
+        "new": "0600",
+        "note": "0x18 f8 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd95c62",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8dc62",
+            "len": 2,
+            "stock_sha256": "e545d395bb3fd971f91bf9a2b6722831df704efae6c1aa9da0989ed0970b77bb"
+          }
+        },
+        "new": "0a00",
+        "note": "0x18 f12 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd95c64",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8dc64",
+            "len": 2,
+            "stock_sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+          }
+        },
+        "new": "0400",
+        "note": "0x18 f13 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd95c68",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8dc68",
+            "len": 2,
+            "stock_sha256": "01e7e93229efc53ffc8a90560dfe3b48d07cfd6822c680212408f05584d594c7"
+          }
+        },
+        "new": "a604",
+        "note": "0x18 f15 active rows",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc9936a",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb9136a",
+            "len": 2,
+            "stock_sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+          }
+        },
+        "new": "0300",
+        "note": "0x1c f3 binning code (3 in 2x2)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc9936c",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb9136c",
+            "len": 2,
+            "stock_sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+          }
+        },
+        "new": "0300",
+        "note": "0x1c f4 binning code",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd96430",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e430",
+            "len": 2,
+            "stock_sha256": "d4ea3fc5537ce615543ea44f074bff451fb6c9749e9e8692c111f7070b4780c7"
+          }
+        },
+        "new": "0202",
+        "note": "0x20 f1 (514 in 2x2 modes)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd96434",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e434",
+            "len": 2,
+            "stock_sha256": "102b51b9765a56a3e899f7cf0ee38e5251f9c503b357b330a49183eb7b155604"
+          }
+        },
+        "new": "0000",
+        "note": "0x20 f3 LC H offset (full width)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd96436",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e436",
+            "len": 2,
+            "stock_sha256": "e1b176810b95fc979337f2af23f89c507f40e10879cc117cb36934047d4c90bd"
+          }
+        },
+        "new": "7904",
+        "note": "0x20 f4 LC V offset: 2 x V + 1 (0x5002 1, 0x5004 777)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd9643a",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e43a",
+            "len": 2,
+            "stock_sha256": "6f24f66f8b73d739b1afcda7e11847db384cf157cb8587fafd9ffe180a39f6b6"
+          }
+        },
+        "new": "8b04",
+        "note": "0x20 f6: f4 + 18 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc98734",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb90734",
+            "len": 2,
+            "stock_sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+          }
+        },
+        "new": "0200",
+        "note": "0x24 f0 (2 in 2x2 modes)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc98738",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb90738",
+            "len": 2,
+            "stock_sha256": "8655173af1ec080de2dae0c6d0a7a2da5ade8b2cf8117645da18b90aaefd0ee2"
+          }
+        },
+        "new": "0202",
+        "note": "0x24 f2 binning 2x2",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc989d4",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb909d4",
+            "len": 2,
+            "stock_sha256": "03e765192d1fd7669678165cc365730004ee1859f0abde7661db883e882f2d10"
+          }
+        },
+        "new": "e006",
+        "note": "0x28 f4 = record read width / 2 (ae0 1184 = 2368 / 2)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd960d4",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e0d4",
+            "len": 2,
+            "stock_sha256": "5aeca385d8b781825b07bbec7c858b7170426c88088935850bc13dd6402368a5"
+          }
+        },
+        "new": "1600",
+        "note": "0x38 f9 (22 in 2x2 modes)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd960dc",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e0dc",
+            "len": 2,
+            "stock_sha256": "94e706dc7b0e756b561c8c4ad4d31b476077dbf9486f9787d8530fb67f91cff8"
+          }
+        },
+        "new": "3200",
+        "note": "0x38 f13 aux/PDAF rows",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd96606",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e606",
+            "len": 2,
+            "stock_sha256": "ac11339ffa8f270c4f781e0a3922bb1c80d9dee6e4b6911ca34538ed9ae03caa"
+          }
+        },
+        "new": "2400",
+        "note": "0x44 f4 sensor reg 0x19 = 59 - (4672 - rows) / 100",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd96608",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e608",
+            "len": 2,
+            "stock_sha256": "ceb827ad3d3884fd4d50ae6099d6d50c09a21e72ebd309708e8b69d93df19e55"
+          }
+        },
+        "new": "0800",
+        "note": "0x44 f5 (8 in 2x2 modes)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd9660a",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e60a",
+            "len": 2,
+            "stock_sha256": "d20fa3449f556711a3964ea0a3bc30f27f93823adccc5cc1ddff99803c042e22"
+          }
+        },
+        "new": "8813",
+        "note": "0x44 f6 (5000 in 2x2 modes)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd9660e",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e60e",
+            "len": 2,
+            "stock_sha256": "13c4ee829dd4e72f158c6e5450c79d12d94ad0fa8c674fae97e82400be91f4f6"
+          }
+        },
+        "new": "6e02",
+        "note": "0x44 f8 readout length (rows + 54) / 2 as 0x5002",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc3dc98",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb35c98",
+            "len": 2,
+            "stock_sha256": "50cff72c8e550546d661ec235431888fb2f9f7bada40c17020d47f6ccc117aae"
+          }
+        },
+        "new": "0101",
+        "note": "S4 geometry binning 2x2",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc3dc9e",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb35c9e",
+            "len": 2,
+            "stock_sha256": "14f825b2bbc32dd8d196367fa8776873069c12a8954d8da7513aa7704ddd09eb"
+          }
+        },
+        "new": "3c02",
+        "note": "S4 geometry V offset",
+        "where": "file"
+      },
+      {
+        "kind": "R",
+        "addr": "0xbfa518",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xaf2518",
+            "len": 3000,
+            "stock_sha256": "4e352365a125cc93366d75c4ebfab58708046db1eca6365dae73b74743503099"
+          }
+        },
+        "new": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xaf2518",
+            "len": 3000,
+            "stock_sha256": "4e352365a125cc93366d75c4ebfab58708046db1eca6365dae73b74743503099",
+            "target_sha256": "4cc6157e9006a83593843f1f59c0b7346ef858aa9c0460f373effb1a4e90522b",
+            "edits": [
+              [
+                4,
+                "100ebc04"
+              ],
+              [
+                10,
+                "0e"
+              ],
+              [
+                12,
+                "bc0dae0456"
+              ],
+              [
+                18,
+                "12"
+              ],
+              [
+                20,
+                "b00da604"
+              ],
+              [
+                26,
+                "08"
+              ],
+              [
+                28,
+                "48"
+              ],
+              [
+                30,
+                "04"
+              ],
+              [
+                32,
+                "bc0d0a"
+              ],
+              [
+                40,
+                "c00dae04"
+              ],
+              [
+                48,
+                "bc0dae0406"
+              ],
+              [
+                56,
+                "b00da604"
+              ],
+              [
+                66,
+                "04"
+              ],
+              [
+                68,
+                "bc0d"
+              ],
+              [
+                76,
+                "c20dae04"
+              ],
+              [
+                84,
+                "bc0dae0406"
+              ],
+              [
+                92,
+                "b00da604"
+              ],
+              [
+                100,
+                "c00dae04"
+              ],
+              [
+                108,
+                "bc0dae0406"
+              ],
+              [
+                116,
+                "b00da604"
+              ],
+              [
+                126,
+                "04"
+              ],
+              [
+                128,
+                "bc0d"
+              ],
+              [
+                136,
+                "100ebc04"
+              ],
+              [
+                142,
+                "0e"
+              ],
+              [
+                144,
+                "bc0dae0456"
+              ],
+              [
+                150,
+                "12"
+              ],
+              [
+                152,
+                "b00da604"
+              ],
+              [
+                158,
+                "08"
+              ],
+              [
+                160,
+                "48"
+              ],
+              [
+                162,
+                "04"
+              ],
+              [
+                164,
+                "bc0d0a"
+              ],
+              [
+                172,
+                "c00dae04"
+              ],
+              [
+                180,
+                "bc0dae0406"
+              ],
+              [
+                188,
+                "b00da604"
+              ],
+              [
+                196,
+                "c00dae04"
+              ],
+              [
+                204,
+                "bc0dae0406"
+              ],
+              [
+                212,
+                "b00da604"
+              ],
+              [
+                220,
+                "c00dae04"
+              ],
+              [
+                228,
+                "bc0dae0406"
+              ],
+              [
+                236,
+                "b00da604"
+              ],
+              [
+                252,
+                "c00dae04"
+              ],
+              [
+                260,
+                "bc0dae0406"
+              ],
+              [
+                268,
+                "b00da604"
+              ],
+              [
+                276,
+                "c00dae04"
+              ],
+              [
+                284,
+                "bc0dae0406"
+              ],
+              [
+                292,
+                "b00da604"
+              ],
+              [
+                300,
+                "c00dae04"
+              ],
+              [
+                308,
+                "bc0dae0406"
+              ],
+              [
+                316,
+                "b00da604"
+              ],
+              [
+                322,
+                "20"
+              ],
+              [
+                328,
+                "de0dae04"
+              ],
+              [
+                336,
+                "bc0dae0416"
+              ],
+              [
+                344,
+                "b00da604"
+              ],
+              [
+                352,
+                "be0dae04"
+              ],
+              [
+                360,
+                "bc0dae0406"
+              ],
+              [
+                368,
+                "b00da604"
+              ],
+              [
+                376,
+                "84"
+              ],
+              [
+                384,
+                "84"
+              ],
+              [
+                388,
+                "02"
+              ],
+              [
+                396,
+                "12"
+              ],
+              [
+                398,
+                "12"
+              ],
+              [
+                478,
+                "36"
+              ],
+              [
+                486,
+                "32"
+              ],
+              [
+                488,
+                "0c"
+              ],
+              [
+                494,
+                "32"
+              ],
+              [
+                520,
+                "32"
+              ],
+              [
+                528,
+                "32"
+              ],
+              [
+                530,
+                "04"
+              ],
+              [
+                536,
+                "32"
+              ],
+              [
+                562,
+                "00"
+              ],
+              [
+                568,
+                "000000"
+              ],
+              [
+                574,
+                "000000"
+              ],
+              [
+                656,
+                "4d"
+              ],
+              [
+                672,
+                "26"
+              ],
+              [
+                692,
+                "1a"
+              ],
+              [
+                694,
+                "77"
+              ],
+              [
+                768,
+                "25"
+              ],
+              [
+                780,
+                "24"
+              ],
+              [
+                784,
+                "69"
+              ],
+              [
+                788,
+                "76"
+              ],
+              [
+                792,
+                "77"
+              ],
+              [
+                796,
+                "24"
+              ],
+              [
+                800,
+                "69"
+              ],
+              [
+                814,
+                "24"
+              ],
+              [
+                826,
+                "07"
+              ],
+              [
+                828,
+                "0e"
+              ],
+              [
+                830,
+                "c90d"
+              ],
+              [
+                842,
+                "0e"
+              ],
+              [
+                850,
+                "07"
+              ],
+              [
+                852,
+                "0e"
+              ],
+              [
+                854,
+                "c90d"
+              ],
+              [
+                866,
+                "0e"
+              ],
+              [
+                900,
+                "bb048f03"
+              ],
+              [
+                908,
+                "0d"
+              ],
+              [
+                910,
+                "83030e"
+              ],
+              [
+                916,
+                "bb048303"
+              ],
+              [
+                924,
+                "bb048303bb048503"
+              ],
+              [
+                936,
+                "02"
+              ],
+              [
+                944,
+                "83038303"
+              ],
+              [
+                966,
+                "08"
+              ],
+              [
+                974,
+                "07"
+              ],
+              [
+                978,
+                "0b0e"
+              ],
+              [
+                990,
+                "08"
+              ],
+              [
+                998,
+                "07"
+              ],
+              [
+                1002,
+                "0b0e"
+              ],
+              [
+                1020,
+                "c204ab03"
+              ]
+            ]
+          }
+        },
+        "note": "HD image record of 0xae0: 3504x1190 (2x2) -> 1920x1080, built by scripts/sgc.py",
+        "where": "file"
+      }
+    ]
+  }
+}

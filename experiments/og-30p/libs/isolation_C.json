@@ -1,0 +1,43 @@
+{
+  "status": "offline only; unverified on hardware",
+  "front_end": [
+    5376,
+    3584
+  ],
+  "output": [
+    5376,
+    3584
+  ],
+  "steps": [
+    {
+      "level": 13,
+      "design": "dmmwb4688_v1",
+      "sha256": "938f9baf7d9d77a4163cc3568341614e1023dea1a4c4210bc85975ae437a6009"
+    },
+    {
+      "level": 5,
+      "design": "og5376n880ntsc_v1",
+      "sha256": "b12f088b801decb16b67422e27132e5ed7698a54acdb0af98e7b27ee7f7ed8d3"
+    },
+    {
+      "level": 16,
+      "design": "og5376cp_v1",
+      "sha256": "1cf81a07ba435355fea946f3af312f1af7bfe81ff19c61cfd6afb4bd5a5bb45d"
+    },
+    {
+      "level": 19,
+      "design": "ogfile5376_30_v1",
+      "sha256": "87bc130ff03a49237074c1d85e2ea1dfbe1799b4ccfe39c787c4160f5abd37d6"
+    },
+    {
+      "level": 16,
+      "design": "lcdfill_v2",
+      "sha256": "1393e38434ac21b2f1050cde5534fb06feed459bd9c837e0d5d69a0a0bd2f22c"
+    },
+    {
+      "level": 19,
+      "design": "lcdcycle_v7",
+      "sha256": "306b255606bd39454785e40e9244ab004db6646d362f524eb6c45008fbe748ae"
+    }
+  ]
+}

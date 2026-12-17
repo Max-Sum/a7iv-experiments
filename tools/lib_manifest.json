@@ -1,0 +1,1285 @@
+{
+  "schema": "lib-manifest-v1",
+  "libraries": [
+    {
+      "out": "experiments/fps-switch/libs/libJit_level18_fpsswitch_v1.so",
+      "header": "experiments/fps-switch/headers/expected_mp_fpsswitch_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "e042385abaebef5d4b1a64d832a469b81e6ef5467a476e270c00f89cfeba8483"
+    },
+    {
+      "out": "experiments/fps-switch/libs/libJit_level18_fpsswitch_v2.so",
+      "header": "experiments/fps-switch/headers/expected_mp_fpsswitch_v2.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "4be5e57969260ff7b3f58b72369fbce42bc90450d966598adeead13150b67a84"
+    },
+    {
+      "out": "experiments/fps-switch/libs/libJit_level19_fpsswitch_v1.so",
+      "header": "experiments/fps-switch/headers/expected_mp_fpsswitch_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "1030eee5a80f638b39c049c045671169f86376d7bf471738d5492116930717e0"
+    },
+    {
+      "out": "experiments/fps-switch/libs/libJit_level19_fpsswitch_v2.so",
+      "header": "experiments/fps-switch/headers/expected_mp_fpsswitch_v2.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "ae7e1fb474085dd05c8bd64242f33c89099812ee5e3490b0a1f563af46534440"
+    },
+    {
+      "out": "experiments/fps-switch/libs/libJit_level20_fpsswitch_v1.so",
+      "header": "experiments/fps-switch/headers/expected_mp_fpsswitch_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "614235773cf32b8408064a59f1b3f87d0eda1e2c87869636e83a1581fb83a331"
+    },
+    {
+      "out": "experiments/fps-switch/libs/libJit_level20_fpsswitch_v2.so",
+      "header": "experiments/fps-switch/headers/expected_mp_fpsswitch_v2.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "d9a4b7e28a09a284e27beb6e67feca600c066256109d92ed2cc4e3f80cac4a19"
+    },
+    {
+      "out": "experiments/og-30p/emu/pal/libJit_level5_og57n880_v1.so",
+      "header": "experiments/og-30p/emu/pal/expected_sites_og57n880_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "e2908a73cecab247d5d37be5d757beeb9a1c30fcf60f55aa0a481b93af527760"
+    },
+    {
+      "out": "experiments/og-30p/emu/pal/libJit_level5_ogsq880_v1.so",
+      "header": "experiments/og-30p/emu/pal/expected_sites_ogsq880_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "f7db0d936713a2a41acdfc7746828ea7d0a201b32fc58a166529bbf519620636"
+    },
+    {
+      "out": "experiments/og-30p/emu/pal/libJit_level6_og57n880_v1.so",
+      "header": "experiments/og-30p/emu/pal/expected_sites_og57n880_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "87f58556213a04d6bfa28865ddaa891b6b14e58e2229d46dee53009a7bcfe14e"
+    },
+    {
+      "out": "experiments/og-30p/emu/pal/libJit_level6_ogsq880_v1.so",
+      "header": "experiments/og-30p/emu/pal/expected_sites_ogsq880_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "b53856345106b9fd67a2871663ce25538721139f6e034a22a6d9d07118901b8a"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level13_dmmwb4688_v1.so",
+      "header": "experiments/og-30p/headers/expected_dmm_dmmwb4688_v1.h",
+      "level": 13,
+      "stub": false,
+      "sencore": false,
+      "sha256": "938f9baf7d9d77a4163cc3568341614e1023dea1a4c4210bc85975ae437a6009"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level14_dmmwb4688_v1.so",
+      "header": "experiments/og-30p/headers/expected_dmm_dmmwb4688_v1.h",
+      "level": 14,
+      "stub": false,
+      "sencore": false,
+      "sha256": "ae578b454c255bfb3219824f2a1d87c3083f52310846eec9d2fb1de71ea65147"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level16_lcdfill_v2.so",
+      "header": "experiments/og-30p/headers/words_lcdfill_v2.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "1393e38434ac21b2f1050cde5534fb06feed459bd9c837e0d5d69a0a0bd2f22c"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level16_og6144x3968cp_v1.so",
+      "header": "experiments/og-30p/headers/words_og6144x3968cp_v1.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "09d6f463f768978bb22bec855aedc4ea6b3114e35c24af8a04f894a2643fa282"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level17_lcdfill_v2.so",
+      "header": "experiments/og-30p/headers/words_lcdfill_v2.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "468a2a922726da4bd870f4e5a5ba6e5022ef36fc833234f64d3eac124f2dda9f"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level17_og6144x3968cp_v1.so",
+      "header": "experiments/og-30p/headers/words_og6144x3968cp_v1.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "26f04fac17918ebf6b3948d9160a07f3fa64b4372050fd2415aef1b06b2a6b44"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level19_lcdcycle_v7.so",
+      "header": "experiments/og-30p/headers/expected_mp_lcdcycle_v7.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "306b255606bd39454785e40e9244ab004db6646d362f524eb6c45008fbe748ae"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level19_ogfile6144x3968_v1.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile6144x3968_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "8a960593f90982c91d84111788d9ecc840c45310915a47b5773bb20bbd7c973d"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level20_lcdcycle_v7.so",
+      "header": "experiments/og-30p/headers/expected_mp_lcdcycle_v7.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "873d09d93f9ceba9ac0ee6edc646b4ecaef08265128d4d82f1d2b2c104d55381"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level20_ogfile6144x3968_v1.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile6144x3968_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "ed5da8a370ca93599b4966abd6df0b7f1b695064778cd813fc31f33c75cc0cda"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level5_og6144x3968n880_v1.so",
+      "header": "experiments/og-30p/headers/expected_sites_og6144x3968n880_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "1d05e419e9925f5599ab573af45504240025ddd38d8b05c22fb2607d155a2aae"
+    },
+    {
+      "out": "experiments/og-30p/libs/libJit_level6_og6144x3968n880_v1.so",
+      "header": "experiments/og-30p/headers/expected_sites_og6144x3968n880_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "1efcf14bc8331e8205cd8a26b41a3132d23e64d084a80931473070674dd0b718"
+    },
+    {
+      "out": "experiments/og-30p/libs/og4992cp_v1_L16.so",
+      "header": "experiments/og-30p/headers/words_og4992cp_v1.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "5ea8031baf36a9abf8240438969d143f467df1b04cc8cf6056c4bf4a890e0e90"
+    },
+    {
+      "out": "experiments/og-30p/libs/og4992cp_v1_L17.so",
+      "header": "experiments/og-30p/headers/words_og4992cp_v1.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "073ffe7045dc148c773337e66e69cf3ffbf3d568da783502259c35cd069545e9"
+    },
+    {
+      "out": "experiments/og-30p/libs/og4992n880ntsc_v1_L5.so",
+      "header": "experiments/og-30p/headers/expected_sites_og4992n880ntsc_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "e98f80cc6e0121fcfe979c1555cc66653334be01a342a9ea9e0892b92f11734d"
+    },
+    {
+      "out": "experiments/og-30p/libs/og4992n880ntsc_v1_L6.so",
+      "header": "experiments/og-30p/headers/expected_sites_og4992n880ntsc_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "76b855f48ac76ce6c34f6b6ee2a0fbb75707fa35e9fadb63a223dd3f352d83cc"
+    },
+    {
+      "out": "experiments/og-30p/libs/og4992n880ntsc_v1_L8.so",
+      "header": "experiments/og-30p/headers/expected_sites_og4992n880ntsc_v1.h",
+      "level": 8,
+      "stub": false,
+      "sencore": false,
+      "sha256": "eb967af75efc4109444918dd3bb82ac9fcac57edff2c2e600a907016ea919d40"
+    },
+    {
+      "out": "experiments/og-30p/libs/og51cp_v1_L16.so",
+      "header": "experiments/og-30p/headers/words_og51cp_v1.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "3993b0834ee58b0646b944b2ca64359a39a0cd72d2b6c789a10902903145c41f"
+    },
+    {
+      "out": "experiments/og-30p/libs/og51cp_v1_L17.so",
+      "header": "experiments/og-30p/headers/words_og51cp_v1.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "884a94aacdadf6e17d2c0d52187d462da0bff86946f7052685bfe909cccf18f7"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248cp_v1_L16.so",
+      "header": "experiments/og-30p/headers/words_og5248cp_v1.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "6898f21e2bb9df562ee101e8fb493a1912bc2e353f4ba199ef8c6adda27bd959"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248cp_v1_L17.so",
+      "header": "experiments/og-30p/headers/words_og5248cp_v1.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "773e84959a289094ccaae02c92ba46d4735bf31b0507159783d0f3e453a186a2"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248n880ntsc_v1_L5.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5248n880ntsc_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "356bfc745c2df8406cf382eb4eb42ba11aabefbc195f26c9a423767650189fd1"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248n880ntsc_v1_L6.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5248n880ntsc_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "66f3c98fa9001cd7f9478d741f166f1928766368e0ae978ed78165160354e086"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248n880ntsc_v1_L8.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5248n880ntsc_v1.h",
+      "level": 8,
+      "stub": false,
+      "sencore": false,
+      "sha256": "91cac5cef4d4ab88913641acc222cda30d76fd015bbb8f76af344cde6f78b328"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3520cp_v1_L16.so",
+      "header": "experiments/og-30p/headers/words_og5248x3520cp_v1.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "a3b390dbe300d587246657b8d2782129c5854d662f883701988074f806a52695"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3520cp_v1_L17.so",
+      "header": "experiments/og-30p/headers/words_og5248x3520cp_v1.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "01a26ddb15ba65d7f3d5008089084e8e969b11df367b6e3055e7973899ff6a20"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3520n880ntsc_v1_L5.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5248x3520n880ntsc_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "6bcfdc19e31bfd51d7e4db4f286bf91de9003b9b31297f7d1874074c1e845929"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3520n880ntsc_v1_L6.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5248x3520n880ntsc_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "23f97646fd6cfc94dacc94fe01b792c6d1493689aee7aab2d830a73035961745"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3520n880ntsc_v1_L8.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5248x3520n880ntsc_v1.h",
+      "level": 8,
+      "stub": false,
+      "sencore": false,
+      "sha256": "c9c8da816da880d52cc06fdfaca5ed1a6022eab6c0535f08a9f4001aaa3d58b8"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3648cp_v1_L16.so",
+      "header": "experiments/og-30p/headers/words_og5248x3648cp_v1.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "a5fb476ef9eab3e9b74e5cfd50dadab9b12a1bae28fe1bc3c487c88e6a3f3062"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3648cp_v1_L17.so",
+      "header": "experiments/og-30p/headers/words_og5248x3648cp_v1.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "60254e10ab37afc5013cefe7780f490310ad5e528369ea249a39d7f5a7e55496"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3648n880ntsc_v1_L5.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5248x3648n880ntsc_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "a3b4705169ebcb8aa999d81df85a90f00d3ce9c65cd549e87d8394b74ed8ad8d"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3648n880ntsc_v1_L6.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5248x3648n880ntsc_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "3b63e3eaef9ab7efb78c52f325b334872ba5534f202ac6a3d9e16b51cbf1ac41"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5248x3648n880ntsc_v1_L8.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5248x3648n880ntsc_v1.h",
+      "level": 8,
+      "stub": false,
+      "sencore": false,
+      "sha256": "9a3012802e4e9bcae525c5b6cee4669e4b250233344882e8f461113facd6906c"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376cp_v1_L16.so",
+      "header": "experiments/og-30p/headers/words_og5376cp_v1.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "1cf81a07ba435355fea946f3af312f1af7bfe81ff19c61cfd6afb4bd5a5bb45d"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376cp_v1_L17.so",
+      "header": "experiments/og-30p/headers/words_og5376cp_v1.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "7b1febdbdba26740a04ab0b514b5d0a1ea5d351c1e8f54c8a0e4ff26f4781040"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376n880ntsc_v1_L5.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5376n880ntsc_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "b12f088b801decb16b67422e27132e5ed7698a54acdb0af98e7b27ee7f7ed8d3"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376n880ntsc_v1_L6.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5376n880ntsc_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "b3398cc1aa58a330b2af97e5334dabb4f1deb3d2ae9f7bc4c9509f1d32e0802e"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376n880ntsc_v1_L8.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5376n880ntsc_v1.h",
+      "level": 8,
+      "stub": false,
+      "sencore": false,
+      "sha256": "385aa18b798bcb79c43a43f70557270beebcf71c4efade0d1f3ad36a3269dcb6"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376x3520cp_v1_L16.so",
+      "header": "experiments/og-30p/headers/words_og5376x3520cp_v1.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "a1aed3bc214e48481025b57a824e41bccb8b7dbb3d308c9ed7ff508b9afcfc1d"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376x3520cp_v1_L17.so",
+      "header": "experiments/og-30p/headers/words_og5376x3520cp_v1.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "da1e3141eaf50e65a561215070b6a5e4d6a9ba5208f8957aee2694708d79aa1c"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376x3520n880ntsc_v1_L5.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5376x3520n880ntsc_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "8ea915a62ebdbfa2be9dcf6e178dc186215c66d80d1192a50b69ca800bc122dc"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376x3520n880ntsc_v1_L6.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5376x3520n880ntsc_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "8333c056f0d768343b5f8b7b580f1e738334e95a88532c563ef36294b41c1358"
+    },
+    {
+      "out": "experiments/og-30p/libs/og5376x3520n880ntsc_v1_L8.so",
+      "header": "experiments/og-30p/headers/expected_sites_og5376x3520n880ntsc_v1.h",
+      "level": 8,
+      "stub": false,
+      "sencore": false,
+      "sha256": "8273deb36c4711c665208a0c3d742f9019d1535a10acfefc375b29d98b9fd51f"
+    },
+    {
+      "out": "experiments/og-30p/libs/og57cp_v3_L16.so",
+      "header": "experiments/og-30p/headers/words_og57cp_v3.h",
+      "level": 16,
+      "stub": false,
+      "sencore": false,
+      "sha256": "eb14cbfff320dd8b23e5fd70326a115fc23350029e7dbe187b9979301dd6d599"
+    },
+    {
+      "out": "experiments/og-30p/libs/og57cp_v3_L17.so",
+      "header": "experiments/og-30p/headers/words_og57cp_v3.h",
+      "level": 17,
+      "stub": false,
+      "sencore": false,
+      "sha256": "5cf92e5debd2400bc9440e5859436394f8fccbc90c290a1a8e9f75a407fe8a32"
+    },
+    {
+      "out": "experiments/og-30p/libs/og57n880ntsc_v1_L5.so",
+      "header": "experiments/og-30p/headers/expected_sites_og57n880ntsc_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "efc5d49415e62a54ecd029e0e8d6cb14af09d2a9caaa09b751d9d9fb1009835b"
+    },
+    {
+      "out": "experiments/og-30p/libs/og57n880ntsc_v1_L6.so",
+      "header": "experiments/og-30p/headers/expected_sites_og57n880ntsc_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "1458ffd0a7bdd55a8bb63ef173e8585ee2f9aa138af5847b3ef1b62363a5f909"
+    },
+    {
+      "out": "experiments/og-30p/libs/og57n880ntsc_v1_L8.so",
+      "header": "experiments/og-30p/headers/expected_sites_og57n880ntsc_v1.h",
+      "level": 8,
+      "stub": false,
+      "sencore": false,
+      "sha256": "a1b5fcf5f78a89a218b899b001ba7e500636547fc763b3eb8311fb852a91305c"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile2560_hs_s_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile2560_hs_s_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "8692d000b732cd97499f7cdcf229e31f5af7c40e3ad34c7a9bb5c7d725875a9c"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile2560_hs_s_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile2560_hs_s_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "b49ebe63eb04e93f74d6271449ad5d43ab0df7f3a265d37b8de8dd02644e0a97"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile2560_hs_s_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile2560_hs_s_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "65052b6c5a03c3307875f197818eb2e983f9b3c1b55aa1390f3f7a81fdce3c0e"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile4992_30_r140_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile4992_30_r140_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "70b22c26190bada50f368d4ae09d14d7b52b45cd93f51a7de311bd6e548fd708"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile4992_30_r140_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile4992_30_r140_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "f792834979ff245e2bb9beb7940c1f74b02bc1d3559d439863f3629cf05af4d0"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile4992_30_r140_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile4992_30_r140_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "83bab5f630c495714931751d33f282f4ded759096f8873712025b10839bcd97a"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile4992_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile4992_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "6f985e55a0e62fd567b18125bcd9f16ac2031824f54f2172317f271a34e73804"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile4992_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile4992_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "e2d4c56fed9dec003c1c5ae113ffba3a2feee3df9ded5b858d0037cf098804b7"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile4992_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile4992_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "da837657194271982bf906395fe99f32033797ae5cac02ad61e6da116f53742d"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile51_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile51_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "5ed97424854086e9644578fff511cabeb623199e2b0398ce5353b3f361cc9394"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile51_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile51_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "e613250135870e4d61d75c6c070393ce03b7d0fe48fa16ba5ccc9ea5f37df65f"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile51_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile51_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "7cd289811efcb38dbbcc76d51a2c1a57336efbb178f9539c1e0e9d7a4ac978f9"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5248_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5248_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "c6f21d997d492d5e828aab39d9966c6e0978301e25001f197e421b04e98dbbcc"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5248_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5248_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "66f171ac86a2caac537597b9bc8b490b4e2cbbdfed139333cdd2638aa0707284"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5248_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5248_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "bbbe2a1df165dd1e8483f548205f8eea2c06f4aa3ace885fdea21f458e68c918"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5248x3520_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5248x3520_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "77e7cdbf22271de6b62e3ff13cc9770b92e2a46624916c7938a11aee8620ecd8"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5248x3520_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5248x3520_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "b362db5ccd0397ac17abaef0ba1cdbc268399cd4f45b71046466b476954117c0"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5248x3520_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5248x3520_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "c8f4d2348e9e260fd414808cc5bcf8788036d9d506290d39bbc219263e16f00d"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5248x3648_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5248x3648_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "608d4ea852961ec9f933ce9f2a7fda2c85fde1c5233c161668531d0d77fd7389"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5248x3648_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5248x3648_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "de64a9badcc0c9acdaf2c529efe0801b8609ca05edeb4e6d192df12f98fdbcd0"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5248x3648_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5248x3648_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "44715c3a42e2f87171f5770915a7dace88adf76359a0a03a4f5fa7031e1afc4f"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5376_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5376_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "fff5e8e78a0cd6479da78cce6031a6675184020203173224ccc8fa8243b1d441"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5376_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5376_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "87bc130ff03a49237074c1d85e2ea1dfbe1799b4ccfe39c787c4160f5abd37d6"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5376_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5376_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "26037e2335f7af03e2b287835fc444b341778c6391da70221d9dfdbc9b2ca90a"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5376x3520_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5376x3520_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "cf2de675cd29d8f91148e9c75bf4c8dfdec7687cce1cb1d7d5d4c008f6c6c1fb"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5376x3520_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5376x3520_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "50b7ee890f547264d6128f19036a5a33b43905e2af5bdb2b8cacfaa8984aa42d"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile5376x3520_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile5376x3520_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "fb22627fab5032b5e08aab0a46765970d8b72ce520c9705e9f6a0b7e7dc9d8a3"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile57r300m1_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile57r300m1_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "c65aaf5863d8c943ee50dc58adcaf3c559b3d97a9eab626277da65731680fdbd"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile57r300m1_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile57r300m1_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "afb87fc29f6d459a165d09760deb6ab9e1b7d477d416bc1dba128540679da661"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfile57r300m1_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfile57r300m1_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "dd3a33481827275134f9bddc405e3d2eec9909c3a9df095d99d4989ca693567c"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfilesi57_30_v1_L18.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfilesi57_30_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "9e82efd04fb810e19b74cfd17fd08a07471d5f4bdd28a121d007fda9028323c3"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfilesi57_30_v1_L19.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfilesi57_30_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "e651e4a52571c59c51d6128e544bc79760831aa6404ddb07832566416a267051"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogfilesi57_30_v1_L20.so",
+      "header": "experiments/og-30p/headers/expected_mp_ogfilesi57_30_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "e41e415fe8682db587121baa47cc462b9175c4175a3c77b9a5d542cb1466cf20"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogsq880ntsc_v1_L5.so",
+      "header": "experiments/og-30p/headers/expected_sites_ogsq880ntsc_v1.h",
+      "level": 5,
+      "stub": false,
+      "sencore": false,
+      "sha256": "30de938c89b8b1229ce9e31a836a438f2e94d0035c3db361643789d73d2a9e49"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogsq880ntsc_v1_L6.so",
+      "header": "experiments/og-30p/headers/expected_sites_ogsq880ntsc_v1.h",
+      "level": 6,
+      "stub": false,
+      "sencore": false,
+      "sha256": "fac5b7086339e688a803d34c788e9e58e076968b866811fcff76c4fc20ab24ce"
+    },
+    {
+      "out": "experiments/og-30p/libs/ogsq880ntsc_v1_L8.so",
+      "header": "experiments/og-30p/headers/expected_sites_ogsq880ntsc_v1.h",
+      "level": 8,
+      "stub": false,
+      "sencore": false,
+      "sha256": "5993982b4d101debd117fe60284361c2436b4c41aa579d1e850e23bf28ecff15"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb4992/libJit_level18_pb4992_v1.so",
+      "header": "experiments/og-playback/investigation/pb4992/expected_mp_pb4992_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "e4e05f618cba708f0e7b54239836047377c929283f91cca0dc5f1ef71c0d92de"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb4992/libJit_level19_pb4992_v1.so",
+      "header": "experiments/og-playback/investigation/pb4992/expected_mp_pb4992_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "fca68fe3772e1170248155c3ed22a5a78db4444a3c697cef59ccc97bc0355617"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb4992/libJit_level20_pb4992_v1.so",
+      "header": "experiments/og-playback/investigation/pb4992/expected_mp_pb4992_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "fa1db78f92ec07dd5d40694cf5e5c4f9269b7e4ce6b717c45edac6099aa61d52"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb57/libJit_level18_pb57map_v1.so",
+      "header": "experiments/og-playback/investigation/pb57/expected_mp_pb57map_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "bc0312618e65ee4282a180f9f6cf4fd2bd740423c0b9968e96517bb21df68852"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb57/libJit_level19_pb57map_v1.so",
+      "header": "experiments/og-playback/investigation/pb57/expected_mp_pb57map_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "3ba4488697e0b0422ae71ca93607ad4f0f28b9e7fd41418bf3ebf6138249924e"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb57/libJit_level20_pb57map_v1.so",
+      "header": "experiments/og-playback/investigation/pb57/expected_mp_pb57map_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "85410bc9ad6cdcd69a22dce304856d79ee3d3f3412a8e8d44d8ff631e8d4689f"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb8bit/libJit_level29_pb8fmt_v1.so",
+      "header": "experiments/og-playback/investigation/pb8bit/expected_ad_pb8fmt_v1.h",
+      "level": 29,
+      "stub": false,
+      "sencore": false,
+      "sha256": "b80924b8c4122148e906fcb26f0b4d6e2a477860b52180ee344ce1f2caa60578"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb8bit/libJit_level29_pb8meta_v1.so",
+      "header": "experiments/og-playback/investigation/pb8bit/expected_ad_pb8meta_v1.h",
+      "level": 29,
+      "stub": false,
+      "sencore": false,
+      "sha256": "92c5d438b11525d8f4dfd56fbd8e142aeb1546c702463727a8936599c7701d79"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb8bit/libJit_level30_pb8fmt_v1.so",
+      "header": "experiments/og-playback/investigation/pb8bit/expected_ad_pb8fmt_v1.h",
+      "level": 30,
+      "stub": false,
+      "sencore": false,
+      "sha256": "249938db024fc01974a616dfeb2aacfdc16a9becc57fc3bad13548c8b2cac1a5"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pb8bit/libJit_level30_pb8meta_v1.so",
+      "header": "experiments/og-playback/investigation/pb8bit/expected_ad_pb8meta_v1.h",
+      "level": 30,
+      "stub": false,
+      "sencore": false,
+      "sha256": "ceae8bc1dede89588c90360a74842d1d5ff8e85af18183e37f6716212a2e0600"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pball/libJit_level18_pball_v1.so",
+      "header": "experiments/og-playback/investigation/pball/expected_mp_pball_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "18d3f3a6b2f16a9093fccc4a9dcd7a0ff2cb5479f929a5691e6f2073b4a9eb59"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pball/libJit_level18_pball_v2.so",
+      "header": "experiments/og-playback/investigation/pball/expected_mp_pball_v2.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "7860bddcf35ecf407bce3a96b0ce0d6cca248d9a7c0935e33af78b86ef98226d"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pball/libJit_level19_pball_v1.so",
+      "header": "experiments/og-playback/investigation/pball/expected_mp_pball_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "a37ddd9193693c8765b37817e8720283b741fa52910301ceabe4970a971605db"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pball/libJit_level19_pball_v2.so",
+      "header": "experiments/og-playback/investigation/pball/expected_mp_pball_v2.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "a9e84d996802a5addafe05b9fd9a171be4e331bed4b06a3e9c3f0633c8524373"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pball/libJit_level20_pball_v1.so",
+      "header": "experiments/og-playback/investigation/pball/expected_mp_pball_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "d207b49a94a7e8359d90a5767002ca6701d99d5e005220260ef4064c430cf106"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pball/libJit_level20_pball_v2.so",
+      "header": "experiments/og-playback/investigation/pball/expected_mp_pball_v2.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "e4094ad89b4971b4946bac67c9b7106a3c539e10ef1afe8a8b36a8134114ad6a"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbctl/libJit_level18_pb57ctl_v1.so",
+      "header": "experiments/og-playback/investigation/pbctl/expected_mp_pb57ctl_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "74c81c2e9943884eaa0a7406052c6990d9957688e3408caaeeabc2e0e42b074f"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbctl/libJit_level19_pb57ctl_v1.so",
+      "header": "experiments/og-playback/investigation/pbctl/expected_mp_pb57ctl_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "755f8e4b6007e6da370aa63269bc01beb82a706e1ba8865638c3123d6c3452c4"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbctl/libJit_level20_pb57ctl_v1.so",
+      "header": "experiments/og-playback/investigation/pbctl/expected_mp_pb57ctl_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "7c54f4edc85df61f1cd7dcdf213ac85af6824bb0b2651c42932c700a548954c9"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbdisp/libJit_level29_pb57disp_v1.so",
+      "header": "experiments/og-playback/investigation/pbdisp/expected_ad_pb57disp_v1.h",
+      "level": 29,
+      "stub": false,
+      "sencore": false,
+      "sha256": "52a29f66d9bf34ddbff19e28b658e3734e1b2e671a016ff0bfe5695f77d3ce71"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbdisp/libJit_level30_pb57disp_v1.so",
+      "header": "experiments/og-playback/investigation/pbdisp/expected_ad_pb57disp_v1.h",
+      "level": 30,
+      "stub": false,
+      "sencore": false,
+      "sha256": "9607f822fb51457ca72af8ab1be52900d4f87d3a4739933475c9de075c35aa63"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbdump/libJit_level31_avheapa_v1.so",
+      "header": "experiments/og-playback/investigation/pbdump/expected_dump_avheapa_v1.h",
+      "level": 31,
+      "stub": false,
+      "sencore": false,
+      "sha256": "eda7a54f3d13161bb335c28c6e25e1db98f3b4ccf038838d8a8bd078de57b633"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbdump/libJit_level31_avheapb_v1.so",
+      "header": "experiments/og-playback/investigation/pbdump/expected_dump_avheapb_v1.h",
+      "level": 31,
+      "stub": false,
+      "sencore": false,
+      "sha256": "8bd8d2003cbb308601bd53b9cf3f2cab428926f7c25e0b9e1286a33ae8964a57"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbdump/libJit_level31_avstate_v1.so",
+      "header": "experiments/og-playback/investigation/pbdump/expected_dump_avstate_v1.h",
+      "level": 31,
+      "stub": false,
+      "sencore": false,
+      "sha256": "1378126b11e7e9ff3b3a5dd2a0564a9552442b3b1e2dbeb0828e4bb9a68ad392"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbdump/libJit_level31_stream2_v1.so",
+      "header": "experiments/og-playback/investigation/pbdump/expected_dump_stream2_v1.h",
+      "level": 31,
+      "stub": false,
+      "sencore": false,
+      "sha256": "b8ab8ceceb6414bdccc0045ec14f4af9979f0fd45a1edc8c9b12d28e05a70747"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbprof/libJit_level18_pbprof_v1.so",
+      "header": "experiments/og-playback/investigation/pbprof/expected_mp_pbprof_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "f5010d16c829be5acc1be3c03cca58ba5c0ebd15b36870ff5a7d0c90d7b1a51d"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbprof/libJit_level19_pbprof_v1.so",
+      "header": "experiments/og-playback/investigation/pbprof/expected_mp_pbprof_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "ce9f782fe9df1ad6c835d1573042e2b7d1beda36d4169e26dcfbf847bd74804c"
+    },
+    {
+      "out": "experiments/og-playback/investigation/pbprof/libJit_level20_pbprof_v1.so",
+      "header": "experiments/og-playback/investigation/pbprof/expected_mp_pbprof_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "7df26659ec5c0862bd28d0f6f91b2e0c88b5542bc57699185ccdb5f7eb34976c"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level18_ogpb_lm_v1.so",
+      "header": "experiments/og-playback/headers/expected_mp_ogpb_lm_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "a0bea1979c2293536dd2ea8447f6d90f4c697835b1943dfd31f77d21e070d6ad"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level18_ogpb_reg_v1.so",
+      "header": "experiments/og-playback/headers/expected_mp_ogpb_reg_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "8ca806b44b9bba9daff83a44f67cc63c1f66faa04e650e8efc7c4f0cd173cb3b"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level19_ogpb_lm_v1.so",
+      "header": "experiments/og-playback/headers/expected_mp_ogpb_lm_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "11987227ec2cbbbdefffd0c3e3e248cfdc7b6e594c3e7219215b0402a785d1a6"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level19_ogpb_reg_v1.so",
+      "header": "experiments/og-playback/headers/expected_mp_ogpb_reg_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "c043b5b310d5802ad5967f6ac2e33fa99919a0689f68330b4292046fa8ce8664"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level20_ogpb_lm_v1.so",
+      "header": "experiments/og-playback/headers/expected_mp_ogpb_lm_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "eb628bd8ba12d9ee7cc077947df733b33f78fea60b4110a42a63dee12ccffc0c"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level20_ogpb_reg_v1.so",
+      "header": "experiments/og-playback/headers/expected_mp_ogpb_reg_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "b8ef3a301b49cd74386a2c06f14db7837b6ca6d5672c5789f7a1a32c37181a2b"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level29_ogpb_fmt_v1.so",
+      "header": "experiments/og-playback/headers/expected_ad_ogpb_fmt_v1.h",
+      "level": 29,
+      "stub": false,
+      "sencore": false,
+      "sha256": "7c81d8efd3cb006c9c36a8a32329f8139d0dadb08e70eeff79bc7c261e28bbbb"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level29_ogpb_meta_v1.so",
+      "header": "experiments/og-playback/headers/expected_ad_ogpb_meta_v1.h",
+      "level": 29,
+      "stub": false,
+      "sencore": false,
+      "sha256": "1868915b22a5f3bc2c5376171fda32bcf9446dc99d4f78240cfeda3f33f4437d"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level30_ogpb_fmt_v1.so",
+      "header": "experiments/og-playback/headers/expected_ad_ogpb_fmt_v1.h",
+      "level": 30,
+      "stub": false,
+      "sencore": false,
+      "sha256": "c8c54b2b2a9780ef7ffd1804895d0bc446c56528b0447b88e2c72a510491907e"
+    },
+    {
+      "out": "experiments/og-playback/libs/libJit_level30_ogpb_meta_v1.so",
+      "header": "experiments/og-playback/headers/expected_ad_ogpb_meta_v1.h",
+      "level": 30,
+      "stub": false,
+      "sencore": false,
+      "sha256": "3d7fc487445efd2f25d3c7551da44f02ff73f30f21b739378523a3c8b7d57d9f"
+    },
+    {
+      "out": "experiments/pal-100p-10bit/libs/hd100pal422_v1_L18.so",
+      "header": "experiments/pal-100p-10bit/headers/expected_mp_hd100pal422_v1.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "7f8caeeb09d57e6e47e443cc5404b0bf624160c2c67c625b5331ab8ec210e187"
+    },
+    {
+      "out": "experiments/pal-100p-10bit/libs/hd100pal422_v1_L19.so",
+      "header": "experiments/pal-100p-10bit/headers/expected_mp_hd100pal422_v1.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "f269a2727c13dc74528cbd0a4f78414f60db0ba0cf1ba916e16e0076f73fadd5"
+    },
+    {
+      "out": "experiments/pal-100p-10bit/libs/hd100pal422_v1_L20.so",
+      "header": "experiments/pal-100p-10bit/headers/expected_mp_hd100pal422_v1.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "d35b6ecb2d4f68302968fb62d62ea6b538832fc3577ba2e2c12015e63770ed93"
+    },
+    {
+      "out": "experiments/pal-100p-10bit/libs/hd100pal422_v2_L18.so",
+      "header": "experiments/pal-100p-10bit/headers/expected_mp_hd100pal422_v2.h",
+      "level": 18,
+      "stub": false,
+      "sencore": false,
+      "sha256": "c57517e544279022f19da13eeb1e5cc2cc40b8ef895731cad4d8cc3633d5ca0b"
+    },
+    {
+      "out": "experiments/pal-100p-10bit/libs/hd100pal422_v2_L19.so",
+      "header": "experiments/pal-100p-10bit/headers/expected_mp_hd100pal422_v2.h",
+      "level": 19,
+      "stub": false,
+      "sencore": false,
+      "sha256": "c030695e223d562f4cd8623af28364d7e4e54c7e9c912babd2771f8a4b3d4121"
+    },
+    {
+      "out": "experiments/pal-100p-10bit/libs/hd100pal422_v2_L20.so",
+      "header": "experiments/pal-100p-10bit/headers/expected_mp_hd100pal422_v2.h",
+      "level": 20,
+      "stub": false,
+      "sencore": false,
+      "sha256": "1fa458fcf258ba16b89e0c399964b9b2e46c2e9baf38555ac48f47811c61d4e1"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level5_ae0bin2c_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2c_v1.h",
+      "level": 5,
+      "stub": true,
+      "sencore": false,
+      "sha256": "33ba730512cc4400ee6907e12436202d071c401be5b86c4af6512a960a83635d"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level5_ae0bin2w_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2w_v1.h",
+      "level": 5,
+      "stub": true,
+      "sencore": false,
+      "sha256": "46970ac2d3a0a203a9fc4be818d371ca48dc216e3d664a6274361a05583a27a8"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level5_ae0bin2w_v2.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2w_v2.h",
+      "level": 5,
+      "stub": true,
+      "sencore": false,
+      "sha256": "effa84211ebb3b9b38224aaf3955060ab295d64bd2b53b466e6a6014b8bae5ce"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level5_ae0bin2wa_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2wa_v1.h",
+      "level": 5,
+      "stub": true,
+      "sencore": false,
+      "sha256": "78de0f0e8ffe14021c02f4b3a870e768173cb7120ede90cab1015c8ac903e532"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level5_ae0bin2wb_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2wb_v1.h",
+      "level": 5,
+      "stub": true,
+      "sencore": false,
+      "sha256": "47250e2b64b1afc3d74599b9e435e42bf631648292845511fb44f0b44dbde9cf"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level5_ae0bin2ws_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2ws_v1.h",
+      "level": 5,
+      "stub": true,
+      "sencore": false,
+      "sha256": "a2ec4c3b28d3e94ca4b7050c676e92f89892a02823d41da396df2a3649815e31"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level6_ae0bin2c_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2c_v1.h",
+      "level": 6,
+      "stub": true,
+      "sencore": false,
+      "sha256": "36341bb5d632ed7481b2c05bfc72cc40da780f0d96298c72fe8fef24ee082abd"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level6_ae0bin2w_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2w_v1.h",
+      "level": 6,
+      "stub": true,
+      "sencore": false,
+      "sha256": "77ae23c8f4cc0eca4b63fce976de223de2d0205c96cc2deccfa932ebedb083da"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level6_ae0bin2w_v2.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2w_v2.h",
+      "level": 6,
+      "stub": true,
+      "sencore": false,
+      "sha256": "9326d396f5e2b75ae150f0121c53bbc053514d157c6d0cd47a438df9deaa284b"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level6_ae0bin2wa_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2wa_v1.h",
+      "level": 6,
+      "stub": true,
+      "sencore": false,
+      "sha256": "e53d3f792e446736e8681e5110fb31d6acee68ff3f9dbee954c10506a8849ec9"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level6_ae0bin2wb_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2wb_v1.h",
+      "level": 6,
+      "stub": true,
+      "sencore": false,
+      "sha256": "a1530c25c5384ba41d11dc93280015b5e666f477f14a141cc62c07cc341f76da"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level6_ae0bin2ws_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2ws_v1.h",
+      "level": 6,
+      "stub": true,
+      "sencore": false,
+      "sha256": "7402d0680af35a181c46ba5d110e807ebb1907af192c311c66931b6d41f07bd6"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level8_ae0bin2c_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2c_v1.h",
+      "level": 8,
+      "stub": true,
+      "sencore": false,
+      "sha256": "2b3d150e051d7acc1a0aeccfec6a67b3df84af04ed5e448b7e35ca34c14fd933"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level8_ae0bin2w_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2w_v1.h",
+      "level": 8,
+      "stub": true,
+      "sencore": false,
+      "sha256": "daa85f3efc778768419621eacf5a6eeb9f07438b1d48c5827b3fa6b5e8477e07"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level8_ae0bin2w_v2.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2w_v2.h",
+      "level": 8,
+      "stub": true,
+      "sencore": false,
+      "sha256": "c4cc7e44a3e6cb22941122dece333f5cb61ea044754df825124df99d85e9b165"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level8_ae0bin2wa_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2wa_v1.h",
+      "level": 8,
+      "stub": true,
+      "sencore": false,
+      "sha256": "1019dd91ff95ed46c7775ace6ca4a0aad3dee4a64310530988ea14ac76935c29"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level8_ae0bin2wb_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2wb_v1.h",
+      "level": 8,
+      "stub": true,
+      "sencore": false,
+      "sha256": "90cdebc57c959d9e131ec953a0ed9e84f9acfa64f72fd2d3325e4b431d21d7ef"
+    },
+    {
+      "out": "experiments/pal-100p-bin2/libs/libJit_level8_ae0bin2ws_v1.so",
+      "header": "experiments/pal-100p-bin2/headers/expected_sites_ae0bin2ws_v1.h",
+      "level": 8,
+      "stub": true,
+      "sencore": false,
+      "sha256": "9240d64cff90a3d1dab46b6eb9655080962358ca0d78183200e4e33d69bb75d4"
+    },
+    {
+      "out": "experiments/pal-100p-readout/libs/libJit_level5_ae0c8pal_v1.so",
+      "header": "experiments/pal-100p-readout/headers/expected_sites_ae0c8pal_v1.h",
+      "level": 5,
+      "stub": true,
+      "sencore": false,
+      "sha256": "c8d58269535f8d9949448c72bc5e55d83fd4fe053d52ae473e64dfa033349de2"
+    },
+    {
+      "out": "experiments/pal-100p-readout/libs/libJit_level6_ae0c8pal_v1.so",
+      "header": "experiments/pal-100p-readout/headers/expected_sites_ae0c8pal_v1.h",
+      "level": 6,
+      "stub": true,
+      "sencore": false,
+      "sha256": "030137f47be54ad481ebfa64e799949d396a5f13ba902386edca9a22bede573f"
+    },
+    {
+      "out": "experiments/pal-100p-readout/libs/libJit_level8_ae0c8pal_v1.so",
+      "header": "experiments/pal-100p-readout/headers/expected_sites_ae0c8pal_v1.h",
+      "level": 8,
+      "stub": true,
+      "sencore": false,
+      "sha256": "8065ae9858a3ae602e498a54ed27ad8b79fce5abc860a2468f39838fab60bef6"
+    }
+  ]
+}

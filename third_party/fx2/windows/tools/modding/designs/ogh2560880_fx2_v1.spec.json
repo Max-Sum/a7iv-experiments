@@ -1,0 +1,2863 @@
+{
+  "schema": "json-fw-spec-v1",
+  "target": "ogh2560880_fx2_v1.json",
+  "indent": 2,
+  "trailing_newline": "\n",
+  "output_sha256": "296c00af683aec491869bd5d5ac63238967584f0737ad0c79073e0473827a1e1",
+  "data": {
+    "artifact": "cpapp-b.bin",
+    "summary": {
+      "sites": 13,
+      "bytes": 6024,
+      "stage_height": 4688,
+      "first_active_row": 0,
+      "last_active_row": 4671,
+      "scaler_rows": 4672,
+      "scaler_vertical_step": 7849,
+      "stock_scaler_vertical_step": 6623,
+      "largest_changed_first_stage_block_value": 4703,
+      "record_fields_changed": {
+        "L": 180,
+        "R": 180
+      },
+      "plus": "26 bytes of the stored drive-parameter record: the 24 of fhband_v1 and ogsq_v1, and the vertical sampling ratio 27/32 at +6, +7 (stock 1/1)",
+      "expected_working_state": {
+        "readout": [
+          7032,
+          4688
+        ],
+        "crop": [
+          7008,
+          4672
+        ],
+        "front_end": [
+          4336,
+          2438
+        ],
+        "size_source": [
+          3840,
+          2160
+        ]
+      },
+      "resize_reference": {
+        "first_stage_window": [
+          7008,
+          4672
+        ],
+        "vertical_sampling_ratio": [
+          27,
+          32
+        ],
+        "window_as_counted": [
+          7008,
+          3942
+        ],
+        "pixel_aspect_q12": 3456,
+        "aspect_fitted": [
+          16,
+          9
+        ],
+        "fit_keeps_every_row": true,
+        "expected_second_scaler_window": {
+          "start": [
+            0,
+            0
+          ],
+          "size": [
+            4336,
+            2438
+          ]
+        }
+      }
+    },
+    "model": "fitted on fhband_v1 and ogsq_v1; reproduces ogsq_v1 exactly and fhband_v1 except the four fields 0xb1c, 0xb40, 0xb48, 0xb58",
+    "lrc": {
+      "L": {
+        "input": [
+          3572,
+          4688
+        ],
+        "output": [
+          2204,
+          2446
+        ],
+        "step": [
+          6620,
+          7849
+        ],
+        "start_v": 3573,
+        "last_sample_v": 4686.13
+      },
+      "R": {
+        "input": [
+          3544,
+          4688
+        ],
+        "output": [
+          2188,
+          2446
+        ],
+        "step": [
+          6620,
+          7849
+        ],
+        "start_v": 3573,
+        "last_sample_v": 4686.13
+      }
+    },
+    "cas_packer_check_left_record": {
+      "words": 25,
+      "packer_misses_on_stock": [
+        "0x8450"
+      ],
+      "design_words_that_differ_from_packer": []
+    },
+    "stored_record_extra": [
+      {
+        "offset": "0x6",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x8",
+            "len": 1,
+            "stock_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+          }
+        },
+        "new": "1b",
+        "note": "vertical sampling ratio, numerator"
+      },
+      {
+        "offset": "0x7",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x8",
+            "len": 1,
+            "stock_sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+          }
+        },
+        "new": "20",
+        "note": "vertical sampling ratio, denominator"
+      }
+    ],
+    "build": "fx2_101",
+    "artifact_sha256": "eba723db657117a36d9593dacf640840aca893c0d6ee5d728de9d1996b8c5e29",
+    "mode_id": "0x880",
+    "mode_index": 9,
+    "record_size": 368,
+    "stored_record": {
+      "bytes": 368,
+      "offsets_that_differ": [
+        "0x6",
+        "0x7",
+        "0x62",
+        "0x66",
+        "0x67",
+        "0x6a",
+        "0x8c",
+        "0xbc",
+        "0xbd",
+        "0xbe",
+        "0xe8",
+        "0xe9",
+        "0xea",
+        "0xf2",
+        "0xf4",
+        "0xf5",
+        "0xf6",
+        "0xf8",
+        "0xf9",
+        "0xfe",
+        "0xff",
+        "0x10a",
+        "0x10b",
+        "0x148",
+        "0x149",
+        "0x154",
+        "0x155",
+        "0x160",
+        "0x164",
+        "0x16a",
+        "0x16b"
+      ],
+      "address": "0x24de61c",
+      "address_note": "records base 0x24dd92c (the table map's +0x10, constructor caller 0xa0fa1c) + index x 0x170; RAM, filled by the camera at start-up; level 5 finds it through the pointer chain",
+      "stock": {
+        "$fw_ref": {
+          "len": 368,
+          "target_sha256": "314fe8feddb5f4fee7cb1d97507b6515efcb2d6526accc62e081de0ce5630a99",
+          "overlays": [
+            {
+              "dst_off": 0,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xe4d2a4",
+              "len": 16,
+              "stock_sha256": "0c7d5520cb32934df511301cce71f8da4533e0f1efc8c2887ab512269ccfb1c0"
+            },
+            {
+              "dst_off": 20,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xaa71d8",
+              "len": 12,
+              "stock_sha256": "7b3b70304ea74bf607133d385b9d0df38077aaf895d4e6e910688bb8b14ccf66"
+            },
+            {
+              "dst_off": 56,
+              "fw": "av-cam.image.bin",
+              "off": "0x3d0a04",
+              "len": 12,
+              "stock_sha256": "4d6933d94335dee0f3090366a36e53d6de62b252d4626a7025b7da21da0d73bc"
+            },
+            {
+              "dst_off": 76,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8dbb6",
+              "len": 22,
+              "stock_sha256": "0bfafff23e6c30add77e5bdbf5fc461ce68a232e29c3ff76c91db29f43d4e5d8"
+            },
+            {
+              "dst_off": 98,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8dc18",
+              "len": 18,
+              "stock_sha256": "eacdc18e7d631c0bf0867b2aba90f9b75c1bbb9abeaf439be199fcf0c4427575"
+            },
+            {
+              "dst_off": 116,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8df22",
+              "len": 14,
+              "stock_sha256": "d6790347b1672c83932dab34158622f13e9cf17a6ea1a125565191b667cf4857"
+            },
+            {
+              "dst_off": 130,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8e086",
+              "len": 24,
+              "stock_sha256": "af22e108769479d21394d2f015dc40daae242148204b61b558cfc6969b781f5e"
+            },
+            {
+              "dst_off": 154,
+              "fw": "CPAPP-B.BIN",
+              "off": "0x29be2",
+              "len": 12,
+              "stock_sha256": "1e908ca4ffb9de2cd2bbc136888b0401c4f74be71efaffd06993dd1858158b0b"
+            },
+            {
+              "dst_off": 258,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xb9045a",
+              "len": 22,
+              "stock_sha256": "1aea4c2ad8443b3dd1d4a3906e2f37e784c2c32c493f3185c062d688f20f9dc0"
+            }
+          ],
+          "edits": [
+            [
+              16,
+              "02000c01"
+            ],
+            [
+              32,
+              "00010100"
+            ],
+            [
+              36,
+              "80080000"
+            ],
+            [
+              40,
+              "f4010000"
+            ],
+            [
+              44,
+              "400b0000"
+            ],
+            [
+              52,
+              "f4010000"
+            ],
+            [
+              68,
+              "02000000"
+            ],
+            [
+              72,
+              "e00d0000"
+            ],
+            [
+              166,
+              "01000000"
+            ],
+            [
+              170,
+              "01000000"
+            ],
+            [
+              174,
+              "0000f922"
+            ],
+            [
+              178,
+              "0000e40d"
+            ],
+            [
+              182,
+              "0000f900"
+            ],
+            [
+              186,
+              "0000c880"
+            ],
+            [
+              190,
+              "04000000"
+            ],
+            [
+              194,
+              "02000100"
+            ],
+            [
+              198,
+              "400b400b"
+            ],
+            [
+              202,
+              "060a0010"
+            ],
+            [
+              206,
+              "00100040"
+            ],
+            [
+              210,
+              "9c000000"
+            ],
+            [
+              214,
+              "fb0d0100"
+            ],
+            [
+              218,
+              "40060000"
+            ],
+            [
+              222,
+              "01000200"
+            ],
+            [
+              226,
+              "02000102"
+            ],
+            [
+              230,
+              "000000ef"
+            ],
+            [
+              234,
+              "6a00400b"
+            ],
+            [
+              238,
+              "00000028"
+            ],
+            [
+              242,
+              "4401601b"
+            ],
+            [
+              246,
+              "4401601b"
+            ],
+            [
+              250,
+              "01010000"
+            ],
+            [
+              254,
+              "6e010200"
+            ],
+            [
+              284,
+              "f9220000"
+            ],
+            [
+              288,
+              "e40d0000"
+            ],
+            [
+              292,
+              "f9000000"
+            ],
+            [
+              296,
+              "8fb40000"
+            ],
+            [
+              300,
+              "00000200"
+            ],
+            [
+              304,
+              "0100400b"
+            ],
+            [
+              308,
+              "400b060a"
+            ],
+            [
+              312,
+              "00100010"
+            ],
+            [
+              316,
+              "00409c00"
+            ],
+            [
+              320,
+              "0000fb0d"
+            ],
+            [
+              324,
+              "01004006"
+            ],
+            [
+              328,
+              "db070100"
+            ],
+            [
+              332,
+              "02000200"
+            ],
+            [
+              336,
+              "01020000"
+            ],
+            [
+              340,
+              "80320200"
+            ],
+            [
+              344,
+              "400b0000"
+            ],
+            [
+              348,
+              "00283900"
+            ],
+            [
+              352,
+              "90003900"
+            ],
+            [
+              356,
+              "90000101"
+            ],
+            [
+              360,
+              "01009301"
+            ],
+            [
+              364,
+              "ffff0000"
+            ]
+          ]
+        }
+      },
+      "design": {
+        "$fw_ref": {
+          "len": 368,
+          "target_sha256": "1150388a48c2ca8a046cba21eb7b7f8a0744b5a21a6f45fc6598feada97ea33e",
+          "overlays": [
+            {
+              "dst_off": 20,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xaa71d8",
+              "len": 12,
+              "stock_sha256": "7b3b70304ea74bf607133d385b9d0df38077aaf895d4e6e910688bb8b14ccf66"
+            },
+            {
+              "dst_off": 56,
+              "fw": "av-cam.image.bin",
+              "off": "0x3d0a04",
+              "len": 12,
+              "stock_sha256": "4d6933d94335dee0f3090366a36e53d6de62b252d4626a7025b7da21da0d73bc"
+            },
+            {
+              "dst_off": 76,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8dbb6",
+              "len": 40,
+              "stock_sha256": "a92111fe3dfb1bd93203bc045d133032da133a48a296f78302266f5918c46ed8"
+            },
+            {
+              "dst_off": 116,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8df22",
+              "len": 14,
+              "stock_sha256": "d6790347b1672c83932dab34158622f13e9cf17a6ea1a125565191b667cf4857"
+            },
+            {
+              "dst_off": 130,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xc8e03a",
+              "len": 24,
+              "stock_sha256": "9fa78eab1cd65704333f4d52b99ac03386039ce5bc0fba4b985eec60b2fd8077"
+            },
+            {
+              "dst_off": 154,
+              "fw": "CPAPP-B.BIN",
+              "off": "0x29be2",
+              "len": 12,
+              "stock_sha256": "1e908ca4ffb9de2cd2bbc136888b0401c4f74be71efaffd06993dd1858158b0b"
+            },
+            {
+              "dst_off": 254,
+              "fw": "CPAPP-B.BIN",
+              "off": "0x29bbe",
+              "len": 14,
+              "stock_sha256": "5d39327d7e233ebe840b2dfdd0a17e9fed5cf412d567629aed55497360125685"
+            },
+            {
+              "dst_off": 268,
+              "fw": "CPAPP-B.BIN",
+              "off": "0xb90464",
+              "len": 12,
+              "stock_sha256": "368aa910c614f4c4086a7ed3f6b7cd95210b22502b9ae801b1734f154bff47c3"
+            }
+          ],
+          "edits": [
+            [
+              4,
+              "01011b20"
+            ],
+            [
+              16,
+              "02000c01"
+            ],
+            [
+              32,
+              "00010100"
+            ],
+            [
+              36,
+              "80080000"
+            ],
+            [
+              40,
+              "f4010000"
+            ],
+            [
+              44,
+              "400b0000"
+            ],
+            [
+              52,
+              "f4010000"
+            ],
+            [
+              68,
+              "02000000"
+            ],
+            [
+              72,
+              "e00d0000"
+            ],
+            [
+              166,
+              "01000000"
+            ],
+            [
+              170,
+              "01000000"
+            ],
+            [
+              174,
+              "0000f922"
+            ],
+            [
+              178,
+              "0000e40d"
+            ],
+            [
+              182,
+              "0000f900"
+            ],
+            [
+              186,
+              "00008f19"
+            ],
+            [
+              190,
+              "05000000"
+            ],
+            [
+              194,
+              "02000100"
+            ],
+            [
+              198,
+              "400b400b"
+            ],
+            [
+              202,
+              "060a0010"
+            ],
+            [
+              206,
+              "00100040"
+            ],
+            [
+              210,
+              "9c000000"
+            ],
+            [
+              214,
+              "fb0d0100"
+            ],
+            [
+              218,
+              "40060000"
+            ],
+            [
+              222,
+              "01000200"
+            ],
+            [
+              226,
+              "02000102"
+            ],
+            [
+              230,
+              "000072bc"
+            ],
+            [
+              234,
+              "7e00400b"
+            ],
+            [
+              238,
+              "00000028"
+            ],
+            [
+              242,
+              "6b017220"
+            ],
+            [
+              246,
+              "6b017220"
+            ],
+            [
+              250,
+              "01010000"
+            ],
+            [
+              284,
+              "f9220000"
+            ],
+            [
+              288,
+              "e40d0000"
+            ],
+            [
+              292,
+              "f9000000"
+            ],
+            [
+              296,
+              "8fb40000"
+            ],
+            [
+              300,
+              "00000200"
+            ],
+            [
+              304,
+              "0100400b"
+            ],
+            [
+              308,
+              "400b060a"
+            ],
+            [
+              312,
+              "00100010"
+            ],
+            [
+              316,
+              "00409c00"
+            ],
+            [
+              320,
+              "0000fb0d"
+            ],
+            [
+              324,
+              "01004006"
+            ],
+            [
+              328,
+              "4e090100"
+            ],
+            [
+              332,
+              "02000200"
+            ],
+            [
+              336,
+              "01020000"
+            ],
+            [
+              340,
+              "9ca10200"
+            ],
+            [
+              344,
+              "400b0000"
+            ],
+            [
+              348,
+              "00283900"
+            ],
+            [
+              352,
+              "ac003900"
+            ],
+            [
+              356,
+              "ac000101"
+            ],
+            [
+              360,
+              "01001300"
+            ],
+            [
+              364,
+              "ffff0000"
+            ]
+          ]
+        }
+      },
+      "evidence": "evidence/fx2/ogsq880_fx2_v1_drvparam_records_emu.json"
+    },
+    "design": "ogh2560880_fx2_v1",
+    "title": "Full-height frame (ogsq_v3), first-stage scaler picture 4336x2560 instead of 4336x2438 - PAL, mode 0x880, 25p (FX2 1.01 port)",
+    "generated_by": "build/build_og_fx2.py combine(ogsq880_fx2_v1, ogh2560_fx2_v1)",
+    "ported_from": {
+      "sensor_cells_and_stored_record": "ogsq880_fx2_v1",
+      "records": "ogh2560_fx2_v1",
+      "a7iv": {
+        "sensor": {
+          "design": "ogsq880_v1",
+          "build": "a7iv_602"
+        },
+        "records": {
+          "design": "ogh2560_v1",
+          "build": "a7iv_602"
+        }
+      }
+    },
+    "patches": [
+      {
+        "kind": "S",
+        "addr": "0xe40746",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x25d5f",
+            "len": 2,
+            "stock_sha256": "d0cb910a610a995c8ea4f790aea5a47b9c56b4929c9ff6f92d0eb6a351d44ee5"
+          }
+        },
+        "new": "0000",
+        "note": "S4 geometry row V offset [moved from 0xc3dc92 of mode 0x8c0] [A7 IV 0xc3dc86; geometry rows row 5]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xe945ea",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x25d5f",
+            "len": 2,
+            "stock_sha256": "d0cb910a610a995c8ea4f790aea5a47b9c56b4929c9ff6f92d0eb6a351d44ee5"
+          }
+        },
+        "new": "0000",
+        "note": "S2 crop V offset [moved from 0xc98476 of mode 0x8c0] [A7 IV 0xc98462; crop row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xf99090",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x124",
+            "len": 2,
+            "stock_sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+          }
+        },
+        "new": "0800",
+        "note": "S5 window field 11 [moved from 0xd95c3e of mode 0x8c0] [A7 IV 0xd95c18; stream-0 window row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xf99094",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x6b659",
+            "len": 2,
+            "stock_sha256": "e73e712db758d82e8189547cc6f7082c67bb29556f3b4ff1ff90a6b21c94f51c"
+          }
+        },
+        "new": "4012",
+        "note": "S1 stream-0 active height [moved from 0xd95c42 of mode 0x8c0] [A7 IV 0xd95c1c; stream-0 window row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xf99098",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x124",
+            "len": 2,
+            "stock_sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+          }
+        },
+        "new": "0800",
+        "note": "S6 window field 15 [moved from 0xd95c46 of mode 0x8c0] [A7 IV 0xd95c20; stream-0 window row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xf99554",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x78",
+            "len": 2,
+            "stock_sha256": "94e706dc7b0e756b561c8c4ad4d31b476077dbf9486f9787d8530fb67f91cff8"
+          }
+        },
+        "new": "6100",
+        "note": "S10 aux/PDAF stream-1 rows [moved from 0xd960b6 of mode 0x8c0] [A7 IV 0xd96090; stream-1 (aux) window row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xf9992a",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x25d5f",
+            "len": 2,
+            "stock_sha256": "d0cb910a610a995c8ea4f790aea5a47b9c56b4929c9ff6f92d0eb6a351d44ee5"
+          }
+        },
+        "new": "0000",
+        "note": "S7 LC table V offset [moved from 0xd96428 of mode 0x8c0] [A7 IV 0xd9641a; LC row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xf9992e",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x2291d",
+            "len": 2,
+            "stock_sha256": "6f24f66f8b73d739b1afcda7e11847db384cf157cb8587fafd9ffe180a39f6b6"
+          }
+        },
+        "new": "1300",
+        "note": "S8 LC field 6 (DrvParam+0x156) [moved from 0xd9642c of mode 0x8c0] [A7 IV 0xd9641e; LC row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xf99b20",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x2da66",
+            "len": 2,
+            "stock_sha256": "ac11339ffa8f270c4f781e0a3922bb1c80d9dee6e4b6911ca34538ed9ae03caa"
+          }
+        },
+        "new": "3b00",
+        "note": "S9 0xd96538 field 4 (sensor reg 0x19) [moved from 0xd965f4 of mode 0x8c0] [A7 IV 0xd965e2; readout row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xf99b28",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x3e391",
+            "len": 2,
+            "stock_sha256": "d5a939a8ea37cfb2e062fd750531779ae9b24a197588cec83f99d7f9cf07ebea"
+          }
+        },
+        "new": "4e09",
+        "note": "S3 readout length (line periods) [moved from 0xd965fc of mode 0x8c0] [A7 IV 0xd965ea; readout row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0x11eb1b4",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0x4b41c",
+            "len": 4,
+            "stock_sha256": "7aa8ca4a02506da9133d8f889678b76f716ce45d02e22fdb7b70a15e56a0eff8"
+          }
+        },
+        "new": "05000000",
+        "note": "S0 register-matrix column (sensor mode 16 -> 2) [moved from 0xfb4044 of mode 0x8c0] [A7 IV 0xfb4040; sensor column map row 9]",
+        "where": "file"
+      },
+      {
+        "kind": "R",
+        "addr": "0xdf9958",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xaedec8",
+            "len": 3000,
+            "stock_sha256": "d78d256e473b2bed2abf00413ff1ff1044e5712f0344bd09f03790eee81fc63e",
+            "target_sha256": "6b7cf15fdf2da2495796ca84ea3388ba0baa8e0a69fc03ee163b0893d5de350c",
+            "edits": [
+              [
+                808,
+                "ffff03"
+              ],
+              [
+                952,
+                "0000"
+              ],
+              [
+                2376,
+                "1033e1"
+              ],
+              [
+                2380,
+                "5c35e1"
+              ],
+              [
+                2384,
+                "a837e1"
+              ]
+            ]
+          }
+        },
+        "new": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xaedec8",
+            "len": 3000,
+            "stock_sha256": "d78d256e473b2bed2abf00413ff1ff1044e5712f0344bd09f03790eee81fc63e",
+            "target_sha256": "dd06bb33b6059a4b74b367390eb287b8a9ca544e62670864f01d13faa6f4677d",
+            "edits": [
+              [
+                6,
+                "7012"
+              ],
+              [
+                10,
+                "20"
+              ],
+              [
+                14,
+                "5012"
+              ],
+              [
+                18,
+                "28"
+              ],
+              [
+                22,
+                "4012"
+              ],
+              [
+                42,
+                "5012"
+              ],
+              [
+                50,
+                "5012"
+              ],
+              [
+                58,
+                "4012"
+              ],
+              [
+                78,
+                "5012"
+              ],
+              [
+                86,
+                "5012"
+              ],
+              [
+                94,
+                "4012"
+              ],
+              [
+                102,
+                "5012"
+              ],
+              [
+                110,
+                "5012"
+              ],
+              [
+                118,
+                "4012"
+              ],
+              [
+                138,
+                "7012"
+              ],
+              [
+                142,
+                "20"
+              ],
+              [
+                146,
+                "5012"
+              ],
+              [
+                150,
+                "28"
+              ],
+              [
+                154,
+                "4012"
+              ],
+              [
+                174,
+                "5012"
+              ],
+              [
+                182,
+                "5012"
+              ],
+              [
+                190,
+                "4012"
+              ],
+              [
+                198,
+                "5012"
+              ],
+              [
+                206,
+                "5012"
+              ],
+              [
+                214,
+                "4012"
+              ],
+              [
+                222,
+                "5012"
+              ],
+              [
+                230,
+                "5012"
+              ],
+              [
+                238,
+                "4012"
+              ],
+              [
+                254,
+                "5012"
+              ],
+              [
+                262,
+                "5012"
+              ],
+              [
+                270,
+                "4012"
+              ],
+              [
+                278,
+                "5012"
+              ],
+              [
+                286,
+                "5012"
+              ],
+              [
+                294,
+                "4012"
+              ],
+              [
+                302,
+                "5012"
+              ],
+              [
+                310,
+                "5012"
+              ],
+              [
+                318,
+                "4012"
+              ],
+              [
+                330,
+                "5012"
+              ],
+              [
+                338,
+                "5012"
+              ],
+              [
+                346,
+                "4012"
+              ],
+              [
+                354,
+                "5012"
+              ],
+              [
+                362,
+                "5012"
+              ],
+              [
+                370,
+                "4012"
+              ],
+              [
+                378,
+                "080a"
+              ],
+              [
+                386,
+                "080a"
+              ],
+              [
+                394,
+                "000a"
+              ],
+              [
+                406,
+                "000a"
+              ],
+              [
+                414,
+                "000a"
+              ],
+              [
+                422,
+                "000a"
+              ],
+              [
+                430,
+                "80"
+              ],
+              [
+                438,
+                "80"
+              ],
+              [
+                446,
+                "80"
+              ],
+              [
+                454,
+                "80"
+              ],
+              [
+                462,
+                "80"
+              ],
+              [
+                470,
+                "80"
+              ],
+              [
+                478,
+                "65"
+              ],
+              [
+                486,
+                "61"
+              ],
+              [
+                494,
+                "61"
+              ],
+              [
+                520,
+                "61"
+              ],
+              [
+                528,
+                "61"
+              ],
+              [
+                536,
+                "61"
+              ],
+              [
+                568,
+                "7012"
+              ],
+              [
+                656,
+                "7a"
+              ],
+              [
+                672,
+                "1313"
+              ],
+              [
+                694,
+                "bc"
+              ],
+              [
+                768,
+                "0c13"
+              ],
+              [
+                780,
+                "0b13"
+              ],
+              [
+                784,
+                "9c"
+              ],
+              [
+                788,
+                "bb"
+              ],
+              [
+                792,
+                "bc"
+              ],
+              [
+                796,
+                "0b13"
+              ],
+              [
+                800,
+                "9c"
+              ],
+              [
+                808,
+                "ffff03"
+              ],
+              [
+                814,
+                "0b13"
+              ],
+              [
+                900,
+                "6f12"
+              ],
+              [
+                908,
+                "1f"
+              ],
+              [
+                912,
+                "20"
+              ],
+              [
+                916,
+                "6f12"
+              ],
+              [
+                924,
+                "6f12"
+              ],
+              [
+                928,
+                "6f12"
+              ],
+              [
+                952,
+                "0000"
+              ],
+              [
+                1020,
+                "7612"
+              ],
+              [
+                1028,
+                "6f12"
+              ],
+              [
+                1032,
+                "20"
+              ],
+              [
+                1036,
+                "6f12"
+              ],
+              [
+                1040,
+                "20"
+              ],
+              [
+                1044,
+                "6f12"
+              ],
+              [
+                1048,
+                "20"
+              ],
+              [
+                1052,
+                "6f12"
+              ],
+              [
+                1056,
+                "20"
+              ],
+              [
+                1060,
+                "6f12"
+              ],
+              [
+                1068,
+                "7612"
+              ],
+              [
+                1072,
+                "7612"
+              ],
+              [
+                1076,
+                "7112"
+              ],
+              [
+                1080,
+                "7112"
+              ],
+              [
+                1084,
+                "7112"
+              ],
+              [
+                1088,
+                "7112"
+              ],
+              [
+                1092,
+                "20"
+              ],
+              [
+                1096,
+                "6f12"
+              ],
+              [
+                1100,
+                "7612"
+              ],
+              [
+                1104,
+                "7612"
+              ],
+              [
+                1166,
+                "4c12"
+              ],
+              [
+                1176,
+                "10"
+              ],
+              [
+                1180,
+                "3809"
+              ],
+              [
+                1192,
+                "10"
+              ],
+              [
+                1196,
+                "3809"
+              ],
+              [
+                1208,
+                "10"
+              ],
+              [
+                1212,
+                "3809"
+              ],
+              [
+                1216,
+                "5012"
+              ],
+              [
+                1224,
+                "4f12"
+              ],
+              [
+                1232,
+                "4f12"
+              ],
+              [
+                1240,
+                "5012"
+              ],
+              [
+                1248,
+                "4f12"
+              ],
+              [
+                1256,
+                "4f12"
+              ],
+              [
+                1272,
+                "5012"
+              ],
+              [
+                1276,
+                "5012"
+              ],
+              [
+                1360,
+                "5f12"
+              ],
+              [
+                1368,
+                "4f12"
+              ],
+              [
+                1376,
+                "4f12"
+              ],
+              [
+                1380,
+                "5212"
+              ],
+              [
+                1384,
+                "5112"
+              ],
+              [
+                1388,
+                "5112"
+              ],
+              [
+                1392,
+                "5f12"
+              ],
+              [
+                1410,
+                "4212"
+              ],
+              [
+                1424,
+                "9404"
+              ],
+              [
+                1428,
+                "9404"
+              ],
+              [
+                1580,
+                "5012"
+              ],
+              [
+                1588,
+                "4f12"
+              ],
+              [
+                1596,
+                "4f12"
+              ],
+              [
+                1604,
+                "4f12"
+              ],
+              [
+                1612,
+                "4f12"
+              ],
+              [
+                1616,
+                "5012"
+              ],
+              [
+                1624,
+                "5012"
+              ],
+              [
+                1632,
+                "5012"
+              ],
+              [
+                1640,
+                "4f12"
+              ],
+              [
+                1688,
+                "2d09"
+              ],
+              [
+                1716,
+                "2809"
+              ],
+              [
+                1724,
+                "2809"
+              ],
+              [
+                1736,
+                "5d12"
+              ],
+              [
+                1744,
+                "4f12"
+              ],
+              [
+                1752,
+                "4f12"
+              ],
+              [
+                1756,
+                "5412"
+              ],
+              [
+                1760,
+                "5112"
+              ],
+              [
+                1764,
+                "5012"
+              ],
+              [
+                1802,
+                "5012"
+              ],
+              [
+                1818,
+                "5012"
+              ],
+              [
+                1828,
+                "5612"
+              ],
+              [
+                1836,
+                "4f12"
+              ],
+              [
+                1844,
+                "4f12"
+              ],
+              [
+                1848,
+                "5012"
+              ],
+              [
+                1852,
+                "5212"
+              ],
+              [
+                1874,
+                "5012"
+              ],
+              [
+                1886,
+                "5012"
+              ],
+              [
+                1916,
+                "5012"
+              ],
+              [
+                1920,
+                "080a"
+              ],
+              [
+                1924,
+                "331d"
+              ],
+              [
+                1932,
+                "cd12"
+              ],
+              [
+                1936,
+                "0d0a"
+              ],
+              [
+                1944,
+                "070a"
+              ],
+              [
+                1952,
+                "030a"
+              ],
+              [
+                1960,
+                "030a"
+              ],
+              [
+                1976,
+                "030a"
+              ],
+              [
+                1996,
+                "0c0a"
+              ],
+              [
+                2004,
+                "0c0a"
+              ],
+              [
+                2008,
+                "0c0a"
+              ],
+              [
+                2012,
+                "0a0a"
+              ],
+              [
+                2032,
+                "0d0a"
+              ],
+              [
+                2074,
+                "060a"
+              ],
+              [
+                2106,
+                "030a"
+              ],
+              [
+                2116,
+                "0d0a"
+              ],
+              [
+                2124,
+                "070a"
+              ],
+              [
+                2132,
+                "030a"
+              ],
+              [
+                2140,
+                "030a"
+              ],
+              [
+                2156,
+                "030a"
+              ],
+              [
+                2176,
+                "0c0a"
+              ],
+              [
+                2184,
+                "0c0a"
+              ],
+              [
+                2188,
+                "0c0a"
+              ],
+              [
+                2192,
+                "0a0a"
+              ],
+              [
+                2212,
+                "0d0a"
+              ],
+              [
+                2254,
+                "060a"
+              ],
+              [
+                2286,
+                "030a"
+              ],
+              [
+                2296,
+                "86"
+              ],
+              [
+                2304,
+                "7f"
+              ],
+              [
+                2312,
+                "7f"
+              ],
+              [
+                2316,
+                "81"
+              ],
+              [
+                2320,
+                "80"
+              ],
+              [
+                2330,
+                "7a"
+              ],
+              [
+                2350,
+                "80"
+              ],
+              [
+                2354,
+                "000a"
+              ],
+              [
+                2376,
+                "1033e1"
+              ],
+              [
+                2380,
+                "5c35e1"
+              ],
+              [
+                2384,
+                "a837e1"
+              ],
+              [
+                2398,
+                "0000"
+              ],
+              [
+                2524,
+                "5a12"
+              ],
+              [
+                2532,
+                "4f12"
+              ],
+              [
+                2540,
+                "4f12"
+              ],
+              [
+                2548,
+                "4f12"
+              ],
+              [
+                2556,
+                "4f12"
+              ],
+              [
+                2560,
+                "5a12"
+              ],
+              [
+                2568,
+                "5a12"
+              ],
+              [
+                2576,
+                "5012"
+              ],
+              [
+                2584,
+                "5912"
+              ],
+              [
+                2632,
+                "2d09"
+              ],
+              [
+                2660,
+                "2809"
+              ],
+              [
+                2668,
+                "2809"
+              ],
+              [
+                2684,
+                "5a12"
+              ],
+              [
+                2692,
+                "4f12"
+              ],
+              [
+                2700,
+                "4f12"
+              ],
+              [
+                2708,
+                "4f12"
+              ],
+              [
+                2716,
+                "4f12"
+              ],
+              [
+                2720,
+                "5a12"
+              ],
+              [
+                2728,
+                "5a12"
+              ],
+              [
+                2736,
+                "5012"
+              ],
+              [
+                2744,
+                "5912"
+              ],
+              [
+                2792,
+                "2d09"
+              ],
+              [
+                2820,
+                "2809"
+              ],
+              [
+                2828,
+                "2809"
+              ],
+              [
+                2844,
+                "6c12"
+              ],
+              [
+                2852,
+                "4f12"
+              ],
+              [
+                2860,
+                "4f12"
+              ],
+              [
+                2868,
+                "4f12"
+              ],
+              [
+                2876,
+                "4f12"
+              ],
+              [
+                2880,
+                "6c12"
+              ],
+              [
+                2884,
+                "6112"
+              ],
+              [
+                2888,
+                "6c12"
+              ],
+              [
+                2896,
+                "5012"
+              ],
+              [
+                2904,
+                "6b12"
+              ],
+              [
+                2952,
+                "2d09"
+              ],
+              [
+                2980,
+                "2809"
+              ],
+              [
+                2988,
+                "2809"
+              ]
+            ]
+          }
+        },
+        "note": "0x8c0 left record: ogsq_v3's full-height first stage, Lrc picture 4336x2560 (seam at 2176); 225 fields differ from stock [A7 IV 0xbf7638; on the FX2 this pair serves modes 0x8c0 and 0x880; words 0x328, 0x3b8, 0x948, 0x94c, 0x950 kept as the FX2's] [the real-rows record, for mode 0x880 too: the pair is shared]",
+        "where": "file"
+      },
+      {
+        "kind": "R",
+        "addr": "0xdfa510",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xaeea80",
+            "len": 3000,
+            "stock_sha256": "fc1cfcb12526acc43fbd89735d0fbff34ae5aa2062f8a09aef4c7def254e534b",
+            "target_sha256": "5fa04bab898ed1ed153e23d3b3633da2796cc84cce9b4caf33d840bce82c5dde",
+            "edits": [
+              [
+                808,
+                "ffff03"
+              ],
+              [
+                952,
+                "0000"
+              ],
+              [
+                2376,
+                "1033e1"
+              ],
+              [
+                2380,
+                "5c35e1"
+              ],
+              [
+                2384,
+                "a837e1"
+              ]
+            ]
+          }
+        },
+        "new": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xaeea80",
+            "len": 3000,
+            "stock_sha256": "fc1cfcb12526acc43fbd89735d0fbff34ae5aa2062f8a09aef4c7def254e534b",
+            "target_sha256": "5860748b93e27284f953bc4ba6fb64c10e54615e858472ca73c0b77d17bdf78c",
+            "edits": [
+              [
+                6,
+                "7012"
+              ],
+              [
+                10,
+                "20"
+              ],
+              [
+                14,
+                "5012"
+              ],
+              [
+                18,
+                "28"
+              ],
+              [
+                22,
+                "4012"
+              ],
+              [
+                42,
+                "5012"
+              ],
+              [
+                50,
+                "5012"
+              ],
+              [
+                58,
+                "4012"
+              ],
+              [
+                78,
+                "5012"
+              ],
+              [
+                86,
+                "5012"
+              ],
+              [
+                94,
+                "4012"
+              ],
+              [
+                102,
+                "5012"
+              ],
+              [
+                110,
+                "5012"
+              ],
+              [
+                118,
+                "4012"
+              ],
+              [
+                138,
+                "7012"
+              ],
+              [
+                142,
+                "20"
+              ],
+              [
+                146,
+                "5012"
+              ],
+              [
+                150,
+                "28"
+              ],
+              [
+                154,
+                "4012"
+              ],
+              [
+                174,
+                "5012"
+              ],
+              [
+                182,
+                "5012"
+              ],
+              [
+                190,
+                "4012"
+              ],
+              [
+                198,
+                "5012"
+              ],
+              [
+                206,
+                "5012"
+              ],
+              [
+                214,
+                "4012"
+              ],
+              [
+                222,
+                "5012"
+              ],
+              [
+                230,
+                "5012"
+              ],
+              [
+                238,
+                "4012"
+              ],
+              [
+                254,
+                "5012"
+              ],
+              [
+                262,
+                "5012"
+              ],
+              [
+                270,
+                "4012"
+              ],
+              [
+                278,
+                "5012"
+              ],
+              [
+                286,
+                "5012"
+              ],
+              [
+                294,
+                "4012"
+              ],
+              [
+                302,
+                "5012"
+              ],
+              [
+                310,
+                "5012"
+              ],
+              [
+                318,
+                "4012"
+              ],
+              [
+                330,
+                "5012"
+              ],
+              [
+                338,
+                "5012"
+              ],
+              [
+                346,
+                "4012"
+              ],
+              [
+                354,
+                "5012"
+              ],
+              [
+                362,
+                "5012"
+              ],
+              [
+                370,
+                "4012"
+              ],
+              [
+                378,
+                "080a"
+              ],
+              [
+                386,
+                "080a"
+              ],
+              [
+                394,
+                "000a"
+              ],
+              [
+                406,
+                "000a"
+              ],
+              [
+                414,
+                "000a"
+              ],
+              [
+                422,
+                "000a"
+              ],
+              [
+                430,
+                "80"
+              ],
+              [
+                438,
+                "80"
+              ],
+              [
+                446,
+                "80"
+              ],
+              [
+                454,
+                "80"
+              ],
+              [
+                462,
+                "80"
+              ],
+              [
+                470,
+                "80"
+              ],
+              [
+                478,
+                "65"
+              ],
+              [
+                486,
+                "61"
+              ],
+              [
+                494,
+                "61"
+              ],
+              [
+                520,
+                "61"
+              ],
+              [
+                528,
+                "61"
+              ],
+              [
+                536,
+                "61"
+              ],
+              [
+                568,
+                "7012"
+              ],
+              [
+                656,
+                "7a"
+              ],
+              [
+                672,
+                "1313"
+              ],
+              [
+                694,
+                "bc"
+              ],
+              [
+                768,
+                "0c13"
+              ],
+              [
+                780,
+                "0b13"
+              ],
+              [
+                784,
+                "9c"
+              ],
+              [
+                788,
+                "bb"
+              ],
+              [
+                792,
+                "bc"
+              ],
+              [
+                796,
+                "0b13"
+              ],
+              [
+                800,
+                "9c"
+              ],
+              [
+                808,
+                "ffff03"
+              ],
+              [
+                814,
+                "0b13"
+              ],
+              [
+                900,
+                "6f12"
+              ],
+              [
+                908,
+                "1f"
+              ],
+              [
+                912,
+                "20"
+              ],
+              [
+                916,
+                "6f12"
+              ],
+              [
+                924,
+                "6f12"
+              ],
+              [
+                928,
+                "6f12"
+              ],
+              [
+                952,
+                "0000"
+              ],
+              [
+                1020,
+                "7612"
+              ],
+              [
+                1028,
+                "6f12"
+              ],
+              [
+                1032,
+                "20"
+              ],
+              [
+                1036,
+                "6f12"
+              ],
+              [
+                1040,
+                "20"
+              ],
+              [
+                1044,
+                "6f12"
+              ],
+              [
+                1048,
+                "20"
+              ],
+              [
+                1052,
+                "6f12"
+              ],
+              [
+                1056,
+                "20"
+              ],
+              [
+                1060,
+                "6f12"
+              ],
+              [
+                1068,
+                "7612"
+              ],
+              [
+                1072,
+                "7612"
+              ],
+              [
+                1076,
+                "7112"
+              ],
+              [
+                1080,
+                "7112"
+              ],
+              [
+                1084,
+                "7112"
+              ],
+              [
+                1088,
+                "7112"
+              ],
+              [
+                1092,
+                "20"
+              ],
+              [
+                1096,
+                "6f12"
+              ],
+              [
+                1100,
+                "7612"
+              ],
+              [
+                1104,
+                "7612"
+              ],
+              [
+                1166,
+                "4c12"
+              ],
+              [
+                1176,
+                "10"
+              ],
+              [
+                1180,
+                "3809"
+              ],
+              [
+                1192,
+                "10"
+              ],
+              [
+                1196,
+                "3809"
+              ],
+              [
+                1208,
+                "10"
+              ],
+              [
+                1212,
+                "3809"
+              ],
+              [
+                1216,
+                "5012"
+              ],
+              [
+                1224,
+                "4f12"
+              ],
+              [
+                1232,
+                "4f12"
+              ],
+              [
+                1240,
+                "5012"
+              ],
+              [
+                1248,
+                "4f12"
+              ],
+              [
+                1256,
+                "4f12"
+              ],
+              [
+                1272,
+                "5012"
+              ],
+              [
+                1276,
+                "5012"
+              ],
+              [
+                1360,
+                "5f12"
+              ],
+              [
+                1368,
+                "4f12"
+              ],
+              [
+                1376,
+                "4f12"
+              ],
+              [
+                1380,
+                "5212"
+              ],
+              [
+                1384,
+                "5112"
+              ],
+              [
+                1388,
+                "5112"
+              ],
+              [
+                1392,
+                "5f12"
+              ],
+              [
+                1410,
+                "4212"
+              ],
+              [
+                1424,
+                "9404"
+              ],
+              [
+                1428,
+                "9404"
+              ],
+              [
+                1580,
+                "5012"
+              ],
+              [
+                1588,
+                "4f12"
+              ],
+              [
+                1596,
+                "4f12"
+              ],
+              [
+                1604,
+                "4f12"
+              ],
+              [
+                1612,
+                "4f12"
+              ],
+              [
+                1616,
+                "5012"
+              ],
+              [
+                1624,
+                "5012"
+              ],
+              [
+                1632,
+                "5012"
+              ],
+              [
+                1640,
+                "4f12"
+              ],
+              [
+                1688,
+                "2d09"
+              ],
+              [
+                1716,
+                "2809"
+              ],
+              [
+                1724,
+                "2809"
+              ],
+              [
+                1736,
+                "5d12"
+              ],
+              [
+                1744,
+                "4f12"
+              ],
+              [
+                1752,
+                "4f12"
+              ],
+              [
+                1756,
+                "5412"
+              ],
+              [
+                1760,
+                "5112"
+              ],
+              [
+                1764,
+                "5012"
+              ],
+              [
+                1802,
+                "5012"
+              ],
+              [
+                1818,
+                "5012"
+              ],
+              [
+                1828,
+                "5612"
+              ],
+              [
+                1836,
+                "4f12"
+              ],
+              [
+                1844,
+                "4f12"
+              ],
+              [
+                1848,
+                "5012"
+              ],
+              [
+                1852,
+                "5212"
+              ],
+              [
+                1874,
+                "5012"
+              ],
+              [
+                1886,
+                "5012"
+              ],
+              [
+                1916,
+                "5012"
+              ],
+              [
+                1920,
+                "080a"
+              ],
+              [
+                1924,
+                "331d"
+              ],
+              [
+                1932,
+                "cd12"
+              ],
+              [
+                1936,
+                "0d0a"
+              ],
+              [
+                1944,
+                "070a"
+              ],
+              [
+                1952,
+                "030a"
+              ],
+              [
+                1960,
+                "030a"
+              ],
+              [
+                1976,
+                "030a"
+              ],
+              [
+                1996,
+                "0c0a"
+              ],
+              [
+                2004,
+                "0c0a"
+              ],
+              [
+                2008,
+                "0c0a"
+              ],
+              [
+                2012,
+                "0a0a"
+              ],
+              [
+                2032,
+                "0d0a"
+              ],
+              [
+                2074,
+                "060a"
+              ],
+              [
+                2106,
+                "030a"
+              ],
+              [
+                2116,
+                "0d0a"
+              ],
+              [
+                2124,
+                "070a"
+              ],
+              [
+                2132,
+                "030a"
+              ],
+              [
+                2140,
+                "030a"
+              ],
+              [
+                2156,
+                "030a"
+              ],
+              [
+                2176,
+                "0c0a"
+              ],
+              [
+                2184,
+                "0c0a"
+              ],
+              [
+                2188,
+                "0c0a"
+              ],
+              [
+                2192,
+                "0a0a"
+              ],
+              [
+                2212,
+                "0d0a"
+              ],
+              [
+                2254,
+                "060a"
+              ],
+              [
+                2286,
+                "030a"
+              ],
+              [
+                2296,
+                "86"
+              ],
+              [
+                2304,
+                "7f"
+              ],
+              [
+                2312,
+                "7f"
+              ],
+              [
+                2316,
+                "81"
+              ],
+              [
+                2320,
+                "80"
+              ],
+              [
+                2330,
+                "7a"
+              ],
+              [
+                2350,
+                "80"
+              ],
+              [
+                2354,
+                "000a"
+              ],
+              [
+                2376,
+                "1033e1"
+              ],
+              [
+                2380,
+                "5c35e1"
+              ],
+              [
+                2384,
+                "a837e1"
+              ],
+              [
+                2398,
+                "0000"
+              ],
+              [
+                2524,
+                "5a12"
+              ],
+              [
+                2532,
+                "4f12"
+              ],
+              [
+                2540,
+                "4f12"
+              ],
+              [
+                2548,
+                "4f12"
+              ],
+              [
+                2556,
+                "4f12"
+              ],
+              [
+                2560,
+                "5a12"
+              ],
+              [
+                2568,
+                "5a12"
+              ],
+              [
+                2576,
+                "5012"
+              ],
+              [
+                2584,
+                "5912"
+              ],
+              [
+                2632,
+                "2d09"
+              ],
+              [
+                2660,
+                "2809"
+              ],
+              [
+                2668,
+                "2809"
+              ],
+              [
+                2684,
+                "5a12"
+              ],
+              [
+                2692,
+                "4f12"
+              ],
+              [
+                2700,
+                "4f12"
+              ],
+              [
+                2708,
+                "4f12"
+              ],
+              [
+                2716,
+                "4f12"
+              ],
+              [
+                2720,
+                "5a12"
+              ],
+              [
+                2728,
+                "5a12"
+              ],
+              [
+                2736,
+                "5012"
+              ],
+              [
+                2744,
+                "5912"
+              ],
+              [
+                2792,
+                "2d09"
+              ],
+              [
+                2820,
+                "2809"
+              ],
+              [
+                2828,
+                "2809"
+              ],
+              [
+                2844,
+                "6c12"
+              ],
+              [
+                2852,
+                "4f12"
+              ],
+              [
+                2860,
+                "4f12"
+              ],
+              [
+                2868,
+                "4f12"
+              ],
+              [
+                2876,
+                "4f12"
+              ],
+              [
+                2880,
+                "6c12"
+              ],
+              [
+                2884,
+                "6112"
+              ],
+              [
+                2888,
+                "6c12"
+              ],
+              [
+                2896,
+                "5012"
+              ],
+              [
+                2904,
+                "6b12"
+              ],
+              [
+                2952,
+                "2d09"
+              ],
+              [
+                2980,
+                "2809"
+              ],
+              [
+                2988,
+                "2809"
+              ]
+            ]
+          }
+        },
+        "note": "0x8c0 right record: ogsq_v3's full-height first stage, Lrc picture 4336x2560 (seam at 2176); 225 fields differ from stock [A7 IV 0xbf81f0; on the FX2 this pair serves modes 0x8c0 and 0x880; words 0x328, 0x3b8, 0x948, 0x94c, 0x950 kept as the FX2's] [the real-rows record, for mode 0x880 too: the pair is shared]",
+        "where": "file"
+      }
+    ]
+  }
+}

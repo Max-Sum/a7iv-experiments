@@ -1,0 +1,116 @@
+libmpr.so VA=0x22578c offset=0x22578c 00110054 b.eq #0x2259ac
+libmpr.so VA=0x22578c offset=0x22578c 02110054 b.hs #0x2259ac
+libmpr.so VA=0x10cda8 offset=0x10cda8 61fbff54 b.ne #0x10cd14
+libmpr.so VA=0x10cda8 offset=0x10cda8 68fbff54 b.hi #0x10cd14
+predicate, format 2, rate columns 0..12
+  selector=0 setting=0 mode=0: [0, 2, 4, 0, 4, 4, 0, 0, 4, 0, 4, 0, 1]
+  selector=1 setting=0 mode=0: [5, 2, 0, 5, 0, 0, 5, 5, 0, 5, 0, 5, 1]
+  selector=0 setting=8 mode=1: [3, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1]
+  selector=1 setting=8 mode=1: [3, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1]
+  selector=0 setting=8 mode=2: [0, 0, 4, 0, 4, 4, 0, 0, 4, 0, 4, 0, 1]
+  options=(0, 0) NTSC rate 3, formats 0..7: [1, 0, 0, 0, 0, 0, 1, 1]
+  options=(0, 1) NTSC rate 3, formats 0..7: [1, 0, 0, 0, 0, 0, 1, 0]
+  options=(1, 0) NTSC rate 3, formats 0..7: [1, 0, 0, 0, 0, 0, 0, 1]
+  options=(1, 1) NTSC rate 3, formats 0..7: [1, 0, 0, 0, 0, 0, 0, 0]
+  movie reads (offset, bytes): [(0, 4), (20, 4)]
+event 0x10000db MODEL_MOVIE_PLAY_START_FAILED
+  reason 1 screen=0x41e dlg_ply034 data=0x4364490 resource=0x200a052
+    plain.bin 0xb9d64d4 'Unable to display.'
+    plain.bin 0xbf44ce4 '无法显示。'
+  reason 2 screen=0x41f dlg_ply231_001 data=0x4364ea0 resource=0x200a886
+    plain.bin 0xb9e8fc4 'Movies recorded in recording\nframe rate 24.00p cannot be\nplayed back in the current setting.\nPlayback available if the shooting\nmode is switched to movie mode\nand the recording frame rate is\nset to 24.00p.'
+    plain.bin 0xbf55f7c '在当前设置下，以记录帧速率\n24.00p以外的帧速率录制的\n动态影像无法播放。\n将拍摄模式切换至动态影像模式\n且将记录帧速率设为24.00p时\n可以播放。'
+  reason 3 screen=0x420 dlg_ply231_002 data=0x4364ea8 resource=0x200a992
+    plain.bin 0xb9ea9c4 'Movies recorded in a recording\nframe rate other than 24.00p\ncannot be played back in the\ncurrent setting.'
+    plain.bin 0xbf5788c '以记录帧速率24.00p以外的帧速率\n录制的动态影像无法播放。'
+  reason 4 screen=0x421 dlg_ply232_001 data=0x4364eb0 resource=0x200a9b9
+    plain.bin 0xb9eaec8 'Movies recorded while PAL is\noperating cannot be played back\nin the current setting.\nCan be played back if "NTSC/PAL\nSelector" is changed.'
+    plain.bin 0xbf57d64 '在当前设置下，PAL运行状态下\n录制的动态影像无法播放。\n更改"NTSC/PAL选择器"后可以进行\n播放。'
+  reason 5 screen=0x422 dlg_ply232_002 data=0x4364eb8 resource=0x200a8c1
+    plain.bin 0xb9e96f4 'Movies recorded while NTSC is\noperating cannot be played back\nin the current setting.\nCan be played back if "NTSC/PAL\nSelector" is changed.'
+    plain.bin 0xbf5662c '在当前设置下，NTSC运行状态下\n录制的动态影像无法播放。\n更改"NTSC/PAL选择器"后可以进行\n播放。'
+profile patch=False, stream patch=False
+  size depth kbps | profile_rc/output resolution mpr model (rate,format) decision | reader_rc separate_stream
+  3840x2160 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  3840x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  3840x3328 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  4095x2560 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  4096x2160 10 140000 | 0/0x17a0033 6 0 0x0 (3, 0) 1 | 0 0x29
+  4096x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x29
+  4097x2560 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  4992x2560 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  4992x3328 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  4992x3328 10 301000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  5248x3456 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  5376x3584 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  5760x3840 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  5760x3840 8 100000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  7680x4320 10 140000 | 3/- 4 2 0xbd (0, 0) 1 | 3 0x3b
+  7681x4320 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  Cached nominal record passed the predicate. PAL control sent reason 5.
+  For every reader error 3: callback 3, completion (0x1010, 2), model 0xbd, event (0x010000db, 1).
+profile patch=False, stream patch=True
+  size depth kbps | profile_rc/output resolution mpr model (rate,format) decision | reader_rc separate_stream
+  3840x2160 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  3840x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  3840x3328 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  4095x2560 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  4096x2160 10 140000 | 0/0x17a0033 6 0 0x0 (3, 0) 1 | 0 0x29
+  4096x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x29
+  4097x2560 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  4992x2560 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  4992x3328 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  4992x3328 10 301000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  5248x3456 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  5376x3584 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  5760x3840 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  5760x3840 8 100000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  7680x4320 10 140000 | 3/- 4 2 0xbd (0, 0) 1 | 3 0x3b
+  7681x4320 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  Cached nominal record passed the predicate. PAL control sent reason 5.
+  For every reader error 3: callback 3, completion (0x1010, 2), model 0xbd, event (0x010000db, 1).
+profile patch=True, stream patch=False
+  size depth kbps | profile_rc/output resolution mpr model (rate,format) decision | reader_rc separate_stream
+  3840x2160 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  3840x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  3840x3328 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  4095x2560 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x0
+  4096x2160 10 140000 | 0/0x17a0033 6 0 0x0 (3, 0) 1 | 0 0x29
+  4096x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x29
+  4097x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x0
+  4992x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x0
+  4992x3328 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x0
+  4992x3328 10 301000 | 0/0x1640033 3 0 0x0 (3, 2) 0 | 0 0x0
+  5248x3456 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x0
+  5376x3584 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x0
+  5760x3840 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x0
+  5760x3840 8 100000 | 0/0x1640033 3 0 0x0 (3, 2) 0 | 0 0x0
+  7680x4320 10 140000 | 0/0x17a0033 4 0 0x0 (3, 0) 1 | 0 0x3b
+  7681x4320 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x0
+  Cached nominal record passed the predicate. PAL control sent reason 5.
+  For every reader error 3: callback 3, completion (0x1010, 2), model 0xbd, event (0x010000db, 1).
+profile patch=True, stream patch=True
+  size depth kbps | profile_rc/output resolution mpr model (rate,format) decision | reader_rc separate_stream
+  3840x2160 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  3840x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  3840x3328 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x1c
+  4095x2560 10 140000 | 3/- 3 2 0xbd (0, 0) 1 | 3 0x3b
+  4096x2160 10 140000 | 0/0x17a0033 6 0 0x0 (3, 0) 1 | 0 0x29
+  4096x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x29
+  4097x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x3b
+  4992x2560 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x3b
+  4992x3328 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x3b
+  4992x3328 10 301000 | 0/0x1640033 3 0 0x0 (3, 2) 0 | 0 0x3b
+  5248x3456 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x3b
+  5376x3584 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x3b
+  5760x3840 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x3b
+  5760x3840 8 100000 | 0/0x1640033 3 0 0x0 (3, 2) 0 | 0 0x3b
+  7680x4320 10 140000 | 0/0x17a0033 4 0 0x0 (3, 0) 1 | 0 0x3b
+  7681x4320 10 140000 | 0/0x17a0033 3 0 0x0 (3, 2) 0 | 0 0x0
+  Cached nominal record passed the predicate. PAL control sent reason 5.
+  For every reader error 3: callback 3, completion (0x1010, 2), model 0xbd, event (0x010000db, 1).
+pb4992_v1 + profile=False: decision=1, reader=3, separate stream=0x1c
+pb4992_v1 + profile=True: decision=0, reader=0, separate stream=0x1c
+pb57map_v1 + profile=False: decision=1, reader=3, separate stream=0x3b
+pb57map_v1 + profile=True: decision=0, reader=0, separate stream=0x3b
+All assertions passed.

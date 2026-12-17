@@ -1,0 +1,72 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_pb4992_v1.h",
+  "output_sha256": "b3c618a8885abc73f86f1942808c10349c81edcf58a32ccb10000fe414679fbe",
+  "slices": [
+    {
+      "fw": "libmpr.so",
+      "off": "0x0",
+      "len": 16,
+      "stock_sha256": "90bb64d566e41389f2637322b6d59b16feadd794f12e6b4b344249a22aae02bc",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cd90",
+      "len": 16,
+      "stock_sha256": "ab6aae72bb83d347cb3797a28896a1fcb55234b1c0b5aa2897fd82726e98ac20",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cdb0",
+      "len": 16,
+      "stock_sha256": "34cba7fc27ea3a71abbe34b06c3a1e3b93be11949b6564da508b6fe44adc4ad3",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "984d527e06d7069f89c708447d9d07fe65ee2a950ac7f024a1ea8959200604e3",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cda0",
+          "len": 4,
+          "stock_sha256": "b9b7c84175faf89d5e022788ba57350b23040f7d64504a8ea23134950c46b062"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "f725bfce35d9d9f8fe7f236455fb606d2ad07ada96078b394ade953da48d8bb5",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cdac",
+          "len": 4,
+          "stock_sha256": "1bd9020d8a1ac57ea55d791cf425b6fdef9275cf7262d39407a89e4e9a8b381f"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    }
+  ],
+  "template": "/* LOCAL design pb4992_v1 (2026-12-12), og-30p/pb4992/gen.py: libmpr 0x10cda0 mov w0,#0x1e00 -> #0x1380; 0x10cdac cmp -> b 0x10ce5c.\n   4992-wide clips get the 3840 branch's stream properties. Uses the level 19/20 code of readcheck.c (Arcane Lantern, GPL-3.0-only). */\n#define MP_DESIGN \"pb4992_v1\"\n#define MP_LM_ORDERED 1\n#define MP_AV_FIRST 0x381000UL\n#define MP_AV_BYTES 0x3000UL\nstruct mp_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct mp_site mp_av[] = {\n};\nstatic const struct mp_site mp_lm[] = {\n    { 0x0, 16, 0, {{SLICE_0}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd90, 16, 0, {{SLICE_1}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cdb0, 16, 0, {{SLICE_2}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cda0, 4, 1, {{SLICE_3}}, { 0x00, 0x70, 0x82, 0x52, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cdac, 4, 1, {{SLICE_4}}, { 0x2c, 0x00, 0x00, 0x14, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\n"
+}

@@ -1,0 +1,616 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_fpsswitch_v2.h",
+  "output_sha256": "c47f02acfe62517df67c9761043e1fd744c2d1a5df49fd5ec2918920e6896663",
+  "slices": [
+    {
+      "fw": "appFw.so",
+      "off": "0x2583340",
+      "len": 16,
+      "stock_sha256": "56903a921993020ddea95074acd9b3c4c4bc0df4663888c08d04ee740c9acf23",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x2583340",
+      "len": 16,
+      "stock_sha256": "56903a921993020ddea95074acd9b3c4c4bc0df4663888c08d04ee740c9acf23",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x2583340",
+      "len": 16,
+      "stock_sha256": "56903a921993020ddea95074acd9b3c4c4bc0df4663888c08d04ee740c9acf23",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x2583340",
+      "len": 16,
+      "stock_sha256": "56903a921993020ddea95074acd9b3c4c4bc0df4663888c08d04ee740c9acf23",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x258272c",
+      "len": 16,
+      "stock_sha256": "5ca7431dc062b41294b347b7af8a06f79b0ab8dffdc93b73867de55909c43a03",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x258272c",
+      "len": 16,
+      "stock_sha256": "5ca7431dc062b41294b347b7af8a06f79b0ab8dffdc93b73867de55909c43a03",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x1bdf694",
+      "len": 16,
+      "stock_sha256": "adce868f567336a6b52ed45dbd07ffdfdebc387f684cd48910ccd7ed70563e76",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x1bdf694",
+      "len": 16,
+      "stock_sha256": "adce868f567336a6b52ed45dbd07ffdfdebc387f684cd48910ccd7ed70563e76",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x276c510",
+      "len": 16,
+      "stock_sha256": "106437032717f95e49948d3fb442104399aff767f5768df523bf38d7cc5c780e",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x276c510",
+      "len": 16,
+      "stock_sha256": "106437032717f95e49948d3fb442104399aff767f5768df523bf38d7cc5c780e",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x1b57d54",
+      "len": 16,
+      "stock_sha256": "6798ad956ccc822a97c26959b4f4bdb7366d8d83540db406f21e140eebd060ea",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x1b57d54",
+      "len": 16,
+      "stock_sha256": "6798ad956ccc822a97c26959b4f4bdb7366d8d83540db406f21e140eebd060ea",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x1bc4698",
+      "len": 16,
+      "stock_sha256": "96976d2aedc226f35476f4b060b086a04c909f23083e9b9681ae52a837eda701",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x1bc4698",
+      "len": 16,
+      "stock_sha256": "96976d2aedc226f35476f4b060b086a04c909f23083e9b9681ae52a837eda701",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "ac5f03dbc2aa82b261dc7eddccc943e5fe620aa7bf8961cf0348dc14abba5a60",
+      "edits": [
+        [
+          0,
+          "3f100071"
+        ],
+        [
+          4,
+          "28020054"
+        ],
+        [
+          8,
+          "697901f0"
+        ],
+        [
+          12,
+          "2ad14eb9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "d416f94bb4db99e474de39768c418414d21a27d0d2052965a5fa4b0e649c4547",
+      "edits": [
+        [
+          0,
+          "5f1d0071"
+        ],
+        [
+          4,
+          "a1010054"
+        ],
+        [
+          8,
+          "497a0190"
+        ],
+        [
+          12,
+          "2a4945b9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "8b7e039730fceaa9792cf14f3da6325958920130c76fb16867966c50c2883c6f",
+      "edits": [
+        [
+          0,
+          "c0000054"
+        ],
+        [
+          4,
+          "e17bbfa9"
+        ],
+        [
+          8,
+          "e1030b2a"
+        ],
+        [
+          12,
+          "86c25a97"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "376f54c72747557b8cf5d88a7e4af9075b855264172efee41bb790f94d3825da",
+      "edits": [
+        [
+          0,
+          "e17bc1a8"
+        ],
+        [
+          4,
+          "c0035fd6"
+        ],
+        [
+          8,
+          "83495617"
+        ],
+        [
+          12,
+          "e94f40f9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c8715b79ca5b3e698b6b35df4522096890a7dfa0a6a83f098024035bfc8e9d8c",
+      "edits": [
+        [
+          0,
+          "8affff10"
+        ],
+        [
+          4,
+          "3f010aeb"
+        ],
+        [
+          8,
+          "61020054"
+        ],
+        [
+          12,
+          "ebf340b9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "dcfcaed9c031f1c327fdfcdfb1baa805096f3cdba4125406b6fb616c90c141bc",
+      "edits": [
+        [
+          0,
+          "7f110071"
+        ],
+        [
+          4,
+          "08020054"
+        ],
+        [
+          8,
+          "497a0190"
+        ],
+        [
+          12,
+          "2a4945b9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "b1ee2223deeecccef9844431dc0c1b6909be3629ca99b69ad53db84b1bd01408",
+      "edits": [
+        [
+          0,
+          "6c010012"
+        ],
+        [
+          4,
+          "5f010c6b"
+        ],
+        [
+          8,
+          "61010054"
+        ],
+        [
+          12,
+          "697901f0"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "55c3689e902c052481bdeda3024c83d0f3618af6cd9c17eb89736b81ea5d4290",
+      "edits": [
+        [
+          0,
+          "2ad14eb9"
+        ],
+        [
+          4,
+          "5f1d0071"
+        ],
+        [
+          8,
+          "e1000054"
+        ],
+        [
+          12,
+          "e007bea9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "5bd1e0c5307d5714e6576ca29fb147453684e4e4cc1fbb7ca72a92793563c6a1",
+      "edits": [
+        [
+          0,
+          "fe0b00f9"
+        ],
+        [
+          4,
+          "e1030b2a"
+        ],
+        [
+          8,
+          "ee385697"
+        ],
+        [
+          12,
+          "fe0b40f9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "31afe1fc4261d375d96a334891e8372eff7a3d904463cd4b3006f136f85d8157",
+      "edits": [
+        [
+          0,
+          "e007c2a8"
+        ],
+        [
+          4,
+          "cfbf5a17"
+        ],
+        [
+          8,
+          "20008052"
+        ],
+        [
+          12,
+          "c0035fd6"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "23aa2107b4325bc9d4372cb8ee18232e3873ecdc567336eff0aacda6a50ad3ff",
+      "edits": [
+        [
+          0,
+          "507a0190"
+        ],
+        [
+          4,
+          "104a45b9"
+        ],
+        [
+          8,
+          "14544039"
+        ],
+        [
+          12,
+          "1f060071"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "da6298afcc5159db27f9b49fb768bcc30663e7eae7175c3f08e9930fa761be88",
+      "edits": [
+        [
+          0,
+          "41000054"
+        ],
+        [
+          4,
+          "14584039"
+        ],
+        [
+          8,
+          "c0035fd6"
+        ],
+        [
+          12,
+          "507a0190"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "6a8554c7e27ca301774fc7e376be24b0afd915f40d21eb562d053155b51175a9",
+      "edits": [
+        [
+          0,
+          "104a45b9"
+        ],
+        [
+          4,
+          "14584039"
+        ],
+        [
+          8,
+          "1f020071"
+        ],
+        [
+          12,
+          "41000054"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "9f0b59b987e3ca6416731bb75fa8fc7c11e0593ff3334af2d24f5a948e4ee96b",
+      "edits": [
+        [
+          0,
+          "14544039"
+        ],
+        [
+          4,
+          "c0035fd6"
+        ],
+        [
+          8,
+          "507a0190"
+        ],
+        [
+          12,
+          "104a45b9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "8251aa2e00fe5b6206569529d776820e0ddd2dee87b682700696b7dc74c3af59",
+      "edits": [
+        [
+          0,
+          "145c4039"
+        ],
+        [
+          4,
+          "1f060071"
+        ],
+        [
+          8,
+          "41000054"
+        ],
+        [
+          12,
+          "14604039"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "e97531dce64bc971f9db91649671e1f55a3f4cd29cec43d3d99fd77b973a743f",
+      "edits": [
+        [
+          0,
+          "c0035fd6"
+        ],
+        [
+          4,
+          "507a0190"
+        ],
+        [
+          8,
+          "104a45b9"
+        ],
+        [
+          12,
+          "14604039"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "ec6ff3cf775440b4dace402d7c6553da4497cc2c2e1e70e3b2f1e57e40b23e32",
+      "edits": [
+        [
+          0,
+          "1f020071"
+        ],
+        [
+          4,
+          "41000054"
+        ],
+        [
+          8,
+          "145c4039"
+        ],
+        [
+          12,
+          "c0035fd6"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "1ce14ef9c542243a05f1c3fb01ebd1a6ece7c466c2375bb0fce54eaea3d247f4",
+      "edits": [
+        [
+          0,
+          "507a0190"
+        ],
+        [
+          4,
+          "104a45b9"
+        ],
+        [
+          8,
+          "14644039"
+        ],
+        [
+          12,
+          "1f060071"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    }
+  ],
+  "template": "/* Generated by scripts/gen.py for Arcane Lantern CT6, GPL-3.0-only. */\n#define MP_DESIGN \"fpsswitch_v2\"\n#define MP_LIB \"appFw.so\"\n#define MP_LM_ORDERED 1\n#define MP_AV_FIRST 0x381000UL\n#define MP_AV_BYTES 0x1000UL\nstruct mp_site { u64 off; u32 len; u32 kind; const u8 *stock; const u8 *changed; };\nstatic const struct mp_site mp_av[] = { };\nstatic const struct mp_site mp_lm[] = {\n    { 0x290a420, 16, 0, (const u8[]){0x00, 0xb6, 0x02, 0xf0, 0x00, 0x80, 0x34, 0x91, 0x00, 0xd4, 0x40, 0x91, 0x00, 0xa0, 0x20, 0x91}, (const u8[]){0x00, 0xb6, 0x02, 0xf0, 0x00, 0x80, 0x34, 0x91, 0x00, 0xd4, 0x40, 0x91, 0x00, 0xa0, 0x20, 0x91} }, /* stock API */\n    { 0x276c4b4, 16, 0, (const u8[]){{SLICE_0}}, (const u8[]){{SLICE_1}} }, /* stock API */\n    { 0x264e0b4, 16, 0, (const u8[]){{SLICE_2}}, (const u8[]){{SLICE_3}} }, /* stock API */\n    { 0x258272c, 16, 0, (const u8[]){{SLICE_4}}, (const u8[]){{SLICE_5}} }, /* stock API */\n    { 0x276c2f8, 16, 0, (const u8[]){{SLICE_6}}, (const u8[]){{SLICE_7}} }, /* stock call chain */\n    { 0x276c510, 16, 0, (const u8[]){{SLICE_8}}, (const u8[]){{SLICE_9}} }, /* stock call chain */\n    { 0x2649eb0, 16, 0, (const u8[]){{SLICE_10}}, (const u8[]){{SLICE_11}} }, /* stock call chain */\n    { 0x276ba40, 16, 0, (const u8[]){{SLICE_12}}, (const u8[]){{SLICE_13}} }, /* stock call chain */\n    { 0x50bba60, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_14}} }, /* switch_v2.S */\n    { 0x50bba70, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_15}} }, /* switch_v2.S */\n    { 0x50bba80, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){0x5f, 0x05, 0x00, 0x71, 0x08, 0x01, 0x00, 0x54, 0x2b, 0x00, 0x00, 0x12, 0x5f, 0x01, 0x0b, 0x6b} }, /* switch_v2.S */\n    { 0x50bba90, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_16}} }, /* switch_v2.S */\n    { 0x50bbaa0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_17}} }, /* switch_v2.S */\n    { 0x50bbab0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_18}} }, /* switch_v2.S */\n    { 0x50bbac0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_19}} }, /* switch_v2.S */\n    { 0x50bbad0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_20}} }, /* switch_v2.S */\n    { 0x50bbae0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_21}} }, /* switch_v2.S */\n    { 0x50bbaf0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_22}} }, /* switch_v2.S */\n    { 0x50bbb00, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_23}} }, /* switch_v2.S */\n    { 0x50bbb10, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_24}} }, /* switch_v2.S */\n    { 0x50bbb20, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_25}} }, /* switch_v2.S */\n    { 0x50bbb30, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_26}} }, /* switch_v2.S */\n    { 0x50bbb40, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_27}} }, /* switch_v2.S */\n    { 0x50bbb50, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_28}} }, /* switch_v2.S */\n    { 0x50bbb60, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_29}} }, /* switch_v2.S */\n    { 0x50bbb70, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_30}} }, /* switch_v2.S */\n    { 0x50bbb80, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_31}} }, /* switch_v2.S */\n    { 0x50bbb90, 12, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){0x41, 0x00, 0x00, 0x54, 0x14, 0x60, 0x40, 0x39, 0xc0, 0x03, 0x5f, 0xd6} }, /* switch_v2.S */\n    { 0x276c48c, 4, 1, (const u8[]){0x6d, 0xfd, 0xff, 0x97}, (const u8[]){0x88, 0x3d, 0xa5, 0x94} }, /* before_off */\n    { 0x1cd71b8, 4, 1, (const u8[]){0xbf, 0xdb, 0x25, 0x94}, (const u8[]){0x2a, 0x92, 0xcf, 0x94} }, /* submit */\n    { 0x1c83310, 4, 1, (const u8[]){0x14, 0x54, 0x40, 0x39}, (const u8[]){0x00, 0xe2, 0xd0, 0x94} }, /* S4K disable 0 */\n    { 0x1c832d8, 4, 1, (const u8[]){0x14, 0x58, 0x40, 0x39}, (const u8[]){0x15, 0xe2, 0xd0, 0x94} }, /* S4K disable 1 */\n    { 0x1c832a0, 4, 1, (const u8[]){0x14, 0x5c, 0x40, 0x39}, (const u8[]){0x2a, 0xe2, 0xd0, 0x94} }, /* S4K disable 2 */\n    { 0x1c83268, 4, 1, (const u8[]){0x14, 0x60, 0x40, 0x39}, (const u8[]){0x3f, 0xe2, 0xd0, 0x94} }, /* S4K disable 3 */\n    { 0x1c83230, 4, 1, (const u8[]){0x14, 0x64, 0x40, 0x39}, (const u8[]){0x54, 0xe2, 0xd0, 0x94} }, /* S4K disable 4 */\n    { 0x1c9e9c0, 4, 1, (const u8[]){0x34, 0x19, 0xfe, 0x17}, (const u8[]){0x52, 0x74, 0xd0, 0x14} }, /* S4K visibility 0 */\n    { 0x1c9df2c, 4, 1, (const u8[]){0xc9, 0x1b, 0xfe, 0x17}, (const u8[]){0xf7, 0x76, 0xd0, 0x14} }, /* S4K visibility 1 */\n    { 0x1c9e9bc, 4, 1, (const u8[]){0x35, 0x19, 0xfe, 0x17}, (const u8[]){0x53, 0x74, 0xd0, 0x14} }, /* S4K visibility 2 */\n    { 0x1c9df28, 4, 1, (const u8[]){0xca, 0x1b, 0xfe, 0x17}, (const u8[]){0xf8, 0x76, 0xd0, 0x14} }, /* S4K visibility 3 */\n    { 0x1c9e9b8, 4, 1, (const u8[]){0x36, 0x19, 0xfe, 0x17}, (const u8[]){0x54, 0x74, 0xd0, 0x14} }, /* S4K visibility 4 */\n};\n"
+}

@@ -1,0 +1,28 @@
+Sony USB devices Windows shows (start):
+  USB\VID_054C&PID_0DA5\***XX        class=libusb-win32 devices driver=libusb0      ILCE-7M4
+Sony DSC is a camera in mass storage mode (054c:0da5)
+Switching to service mode
+Waiting for the camera to switch
+Sony USB devices Windows shows (after the switch):
+  USB\VID_054C&PID_0336\***&1        class=libusb-win32 devices driver=libusb0      Sony USB Device
+Found a camera in service mode
+Authenticating
+Known-answer read: DeviceInfo.xml equals the 6.02 file
+An earlier result is on the RAM disk and is the one already saved here (631501 bytes). Deleting it.
+Delete request: status 0x00000000 (ok); result file now gone
+Checks passed: no library, no result, not busy
+Sending the library (12496 bytes)
+Write and load: status 0x00000000 (ok)
+Remove request: status 0x00000000 (ok)
+Confirmed: /tmp/jiritsu/libJit.so is not on the camera
+Result saved: 517783 bytes, header ok, effective user id 0, 26 sections, 10 problem lines, complete
+Level 31: 2 of 2 spans read; 2 spans, 425984 bytes; spans holding anything but zeros: 1
+  span  0 stream2 0x410200000    0x410200000  262144 bytes,    4228 non-zero,   143 distinct 16-bit words in the first 8 KB
+  span  1 stream2 0x410240000    0x410240000  163840 bytes,       0 non-zero,     1 distinct 16-bit words in the first 8 KB
+Stop request sent
+Sony USB devices Windows shows (after the stop request):
+  none
+Library sent: yes. On the camera now: no (confirmed).
+When this test sequence is over, cold boot the camera (battery out for 10 seconds). A cold boot, or a restart, also undoes whatever levels 5, 13, 16, 19 and 37 wrote, and ends a level 40 producer: do not cold boot between the steps of one test.
+Session folder: windows\camera_private\CT6_20261212_level31_run_stream2_v1
+Stage level31_run_stream2_v1: completed

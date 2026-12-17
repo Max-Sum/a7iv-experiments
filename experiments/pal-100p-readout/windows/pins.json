@@ -1,0 +1,16 @@
+{
+ "ae0c8pal_v1": {
+  "5": [
+   "libJit_level5_ae0c8pal_v1.so",
+   "c8d58269535f8d9949448c72bc5e55d83fd4fe053d52ae473e64dfa033349de2"
+  ],
+  "6": [
+   "libJit_level6_ae0c8pal_v1.so",
+   "030137f47be54ad481ebfa64e799949d396a5f13ba902386edca9a22bede573f"
+  ],
+  "8": [
+   "libJit_level8_ae0c8pal_v1.so",
+   "8065ae9858a3ae602e498a54ed27ad8b79fce5abc860a2468f39838fab60bef6"
+  ]
+ }
+}

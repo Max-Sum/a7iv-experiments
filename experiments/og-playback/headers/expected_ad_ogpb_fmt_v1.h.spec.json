@@ -1,0 +1,171 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_ad_ogpb_fmt_v1.h",
+  "output_sha256": "1b278173731b222d86e38f8d09f652e096db5013b1fd4433e9db950ce6e28961",
+  "slices": [
+    {
+      "len": 16,
+      "target_sha256": "5a840d9ff90a81b73a8dc1d48f7f7bcb4cdc294eb2e6cd83f3dd565021d7c22b",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x32388",
+          "len": 4,
+          "stock_sha256": "fa3bc3b6cfa91202e91a06464a0aa8ff6d47012b7762428f58053d9b99dbd3a3"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "7837d7eb2d74d873da2e4f91ba843e908cf1cfb494e75b4907b4739db3cb48c5",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x303f4",
+          "len": 4,
+          "stock_sha256": "211b1176dc5f130fd724e21f6e4e268e5cb56ff30d22bcfae438c980439b6776"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "990e94f8642be7bcebb4c8eeb982cdab3bb7001e7eb399d6d4fe06aa55fa0d3b",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "CPAPP-B.BIN",
+          "off": "0xb1a605",
+          "len": 4,
+          "stock_sha256": "bae1ecaa1b1ac03f0e9d6ce576c9bb57eef2204134344dcb6fa8796f739b4e44"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "f73eb7530663850c7a6c29f245279cbc61765eee43305b6a3fff032df3452264",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "CPAPP-B.BIN",
+          "off": "0xb6b6b5",
+          "len": 4,
+          "stock_sha256": "97c0d78bcb6a21560a8c215f4d5397de4070aac14e85db8ab89fca63827d9c46"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "372a326407a3fbaa1aca63da674702bbbe5a59be9c98c0e4c5621fc45fca96d6",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0xd49c",
+          "len": 4,
+          "stock_sha256": "d1a5cc7e480a36b8cbe8aae133160352e307c061d8a9e73caf90e2a641b1c171"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "6881799d4c676b94d7c9463103d0d39a7ba65c29302c686fa970e7771a61995e",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x382a0",
+          "len": 4,
+          "stock_sha256": "1e46cc239459873c34e86831aa15d4f5f4b49a575d27d06a6749a6f091b173f3"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "da9aba095251817c3b1cbac14c007f4f480fc06516c7474d790c910e1b647fbc",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "CPAPP-B.BIN",
+          "off": "0xbf0a4d",
+          "len": 4,
+          "stock_sha256": "09be61573c4e807c5b61fefaca53a21d753e074a976836436206fab944aab640"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "a6ffbae7ce0cf48404bef1a0160d89d8ffad63109fdbf402ed2f17a834625307",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x4a034",
+          "len": 4,
+          "stock_sha256": "213bbad46c190b948c8b1a3960f352401ad7af0610170ae56e2f8e7e604fb3d8"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "919821673e988102075b1769a7c7533ff59526de6a1b1039e7a7c47128ce6a48",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0xbaceec",
+          "len": 4,
+          "stock_sha256": "b0ebb7d4eac0f2cef8468da0360e2705d837dd3d68ccc5fb69ccca1c6c470043"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "av-cam.image.bin",
+      "off": "0x20f000",
+      "len": 4096,
+      "stock_sha256": "51386f3eda2364605c50cc335724312f9e4301e7a2dde06e27c86fac0ed91033",
+      "fmt": "c_lines",
+      "indent": "    ",
+      "cols": 16,
+      "trailing_comma": true
+    }
+  ],
+  "template": "/* LOCAL design ogpb_fmt_v1 (2026-12-13), og-playback/gen.py: av-cam 0x20fbc8..0x20fc0c: 8K-class 8-bit->0x9, 10-bit->0xd; non-8K 8-bit->0xa, 10-bit->0xe.\n   Data guard: decoder capability row 3 (7690x4320). Uses levels 29/30 of readcheck.c (Arcane Lantern, GPL-3.0-only). */\n#define AD_DESIGN \"ogpb_fmt_v1\"\n#define AD_KVA 0xffffffc001000000UL\n#define AD_ALIGN 0x200000UL\n#define AD_CODE_PAGE 0x20f000UL\n#define AD_DATA_PAGE 0xbac000UL\nstruct ad_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct ad_site ad_code[] = {\n    { 0x20fbc8, 4, 1, {{SLICE_0}}, { 0x1f, 0x05, 0x00, 0x71, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x20fbcc, 4, 1, {{SLICE_1}}, { 0x28, 0x02, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x20fbd0, 4, 1, {{SLICE_2}}, { 0x4b, 0x01, 0x80, 0x52, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x20fbec, 4, 1, {{SLICE_3}}, { 0xc1, 0x00, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x20fbfc, 4, 1, {{SLICE_4}}, { 0x41, 0x00, 0x00, 0x54, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x20fc00, 4, 1, {{SLICE_5}}, { 0x2b, 0x01, 0x80, 0x52, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x20fc04, 4, 1, {{SLICE_6}}, { 0xe8, 0x4a, 0x40, 0xb9, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x20fc08, 4, 1, {{SLICE_7}}, { 0x68, 0x09, 0x08, 0x0b, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\nstatic const struct ad_site ad_data[] = {\n    { 0xbaceec, 4, 0, {{SLICE_8}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\nstatic const u8 ad_code_file[0x1000] = {{SLICE_9}};\n"
+}

@@ -1,0 +1,611 @@
+{
+  "schema": "json-fw-spec-v1",
+  "target": "ntscmix_v1.json",
+  "indent": 2,
+  "trailing_newline": "\n",
+  "output_sha256": "d634c70b5af55057d5ef273dbfb3bc87ada6ba5ebdbd76d39b7afaa64b22654a",
+  "data": {
+    "design": "ntscmix_v1",
+    "patches": [
+      {
+        "binary": "appFw.so",
+        "va": "0x3e80548",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x14",
+            "len": 4,
+            "stock_sha256": "67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450"
+          }
+        },
+        "new": "01000000",
+        "code": true,
+        "guard": true,
+        "note": "guard: the constant 1"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x290a424",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x290a424",
+            "len": 16,
+            "stock_sha256": "a01be177013abc80498b725b4a1aab76f877fa00f5a8b69ef89b9c489fabc8b9"
+          }
+        },
+        "new": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x290a424",
+            "len": 16,
+            "stock_sha256": "a01be177013abc80498b725b4a1aab76f877fa00f5a8b69ef89b9c489fabc8b9"
+          }
+        },
+        "code": true,
+        "guard": true,
+        "note": "guard: getter tail"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bba60",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "ff8300d1e10b00a902423bd5e20b00f9",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bba70",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "817801d0218034912174409122b041b9",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bba80",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "421800515f1000716801005400058052",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bba90",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "427c001b42a00891226862b85f040071",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bbaa0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "400100545f0c0071000100545f180071",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bbab0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "c0000054807801d00080349100d44091",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bbac0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "00a0209103000014206effb000201591",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bbad0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "e20b40f902421bd5e10b40a9ff830091",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bbae0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "c0035fd61f2003d51f2003d51f2003d5",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x50bbaf0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x45",
+            "len": 16,
+            "stock_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          }
+        },
+        "new": "20008052c0035fd61f2003d51f2003d5",
+        "code": true,
+        "guard": false,
+        "note": "cave code"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9cc",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9cc",
+            "len": 4,
+            "stock_sha256": "594f3aeb2f3324df0ed171858ecfd834b3e552cb4e53201d849d7fcda2597b62"
+          }
+        },
+        "new": "4974d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x1f: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9c8",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9c8",
+            "len": 4,
+            "stock_sha256": "ef531d94fb5b256849eec1223553d5ef9b9c57fe514a1f3cd4dfc74f0afe4b98"
+          }
+        },
+        "new": "4a74d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x22: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9c4",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9c4",
+            "len": 4,
+            "stock_sha256": "6d72699938f61dcec29bfbbbb31de911c07c9c429c196fdca23439dca70767dc"
+          }
+        },
+        "new": "4b74d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x23: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9c0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9c0",
+            "len": 4,
+            "stock_sha256": "99f92b3f1b371ba123c2a84f8045c1875eda55364f1a29112476443e64b1f1c3"
+          }
+        },
+        "new": "4c74d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x26: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9df2c",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9df2c",
+            "len": 4,
+            "stock_sha256": "40ae68f0f5123bd22f009e931df9f4782c53bcaecc235e1d2e881ef67dd2da12"
+          }
+        },
+        "new": "f176d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x27: b is_pal -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9bc",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9bc",
+            "len": 4,
+            "stock_sha256": "ddd351130e493ce4ca5d67e696e8c8c3f28eb65358b5939e9dcccd6e5df3f588"
+          }
+        },
+        "new": "4d74d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x28: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9df28",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9df28",
+            "len": 4,
+            "stock_sha256": "63b48bb236e8d945cc74c59f386e6e07d18d38e0c49aae768a464b2cb242bd77"
+          }
+        },
+        "new": "f276d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x29: b is_pal -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9b8",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9b8",
+            "len": 4,
+            "stock_sha256": "60ceb89af5ef7ab37f867112616a20dc5bb2c0def88c88bc6780f35b1d547b07"
+          }
+        },
+        "new": "4e74d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x2a: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9b4",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9b4",
+            "len": 4,
+            "stock_sha256": "29fb2f362bd7a5d78ce9e0ae09d7965d4c6ae37355b6a1cfa77efb5469b2c9a8"
+          }
+        },
+        "new": "4f74d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x2d: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9b0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9b0",
+            "len": 4,
+            "stock_sha256": "9f4544d45057a110e05a1db6ef9b1485147fd87cdbca5197ce5e0e80ae743dde"
+          }
+        },
+        "new": "5074d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x2e: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9ac",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9ac",
+            "len": 4,
+            "stock_sha256": "e685c842fb77c8db684b80f160d3af7458e124457c2d227398a7b7072b9b4168"
+          }
+        },
+        "new": "5174d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x2f: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9a8",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9a8",
+            "len": 4,
+            "stock_sha256": "dfb57de0a102310d7f8dc5c87d830f125060d95da3a7989271f53ae46ac5d4d2"
+          }
+        },
+        "new": "5274d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x32: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9df24",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9df24",
+            "len": 4,
+            "stock_sha256": "e5267dd359228d4c870320c46b6957f57e69d4addc252b4695bb7bdf54321c0b"
+          }
+        },
+        "new": "f376d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x33: b is_pal -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9a4",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9a4",
+            "len": 4,
+            "stock_sha256": "536810ba41ef96707a0a6b16f29f626eabf64c5c70b0bf34d6a11725f88517bd"
+          }
+        },
+        "new": "5374d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x34: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9df20",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9df20",
+            "len": 4,
+            "stock_sha256": "cdbf49214b3ee03482a815897b674203259a5ca423c95e4ac076f592f06540b4"
+          }
+        },
+        "new": "f476d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x35: b is_pal -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e9a0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e9a0",
+            "len": 4,
+            "stock_sha256": "b13f095259d64def11149734348a780534e2e00307f51b1b7637ce615f99e489"
+          }
+        },
+        "new": "5474d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x36: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e99c",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e99c",
+            "len": 4,
+            "stock_sha256": "b0f9e0c6153e24721d60acf686cd1e87c1f49c9088b6eed79b8941cc9b48e71f"
+          }
+        },
+        "new": "5574d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x37: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9df1c",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9df1c",
+            "len": 4,
+            "stock_sha256": "5d6d9b3e1c4738100b251414be3417428c07c636e740787a6e76b3bd1c2dfe6f"
+          }
+        },
+        "new": "f576d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x38: b is_pal -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e998",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e998",
+            "len": 4,
+            "stock_sha256": "3e90c6bd59036ff0477287828384b928e0c5dbebca52bef5af398afcf910c754"
+          }
+        },
+        "new": "5674d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x39: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e994",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e994",
+            "len": 4,
+            "stock_sha256": "0efe57f1c11be9b5e935a98ff087daec1e128528feae5e4ff0bcc8de89e8aa0f"
+          }
+        },
+        "new": "5774d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x3a: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e990",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e990",
+            "len": 4,
+            "stock_sha256": "fed76726c411a9bad080d8cf0f6b4954900b1476fda2281531aab7d123fe9106"
+          }
+        },
+        "new": "5874d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x3b: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c9e98c",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1c9e98c",
+            "len": 4,
+            "stock_sha256": "e1c5585b466a0ba4daa13ba18e257c9ab30ea495da43dc684cbb36d7f8c5062c"
+          }
+        },
+        "new": "5974d014",
+        "code": true,
+        "guard": false,
+        "note": "vis 0x3c: b is_ntsc -> b ret_true"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c3605c",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x183691c",
+            "len": 4,
+            "stock_sha256": "974a14d354568973570b6c16ac61b3befc04e398f722af9f00abcf5b2ba14f4a"
+          }
+        },
+        "new": "1f2003d5",
+        "code": true,
+        "guard": false,
+        "note": "nop: cbnz w0 (is NTSC?) in ntsc&&X"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x1c35ff0",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x1836a64",
+            "len": 4,
+            "stock_sha256": "dd2500b0e85078a29dbea7a7e92a3e72abef1848154eb4f611891157c5c4b667"
+          }
+        },
+        "new": "1f2003d5",
+        "code": true,
+        "guard": false,
+        "note": "nop: b.ne (is PAL?) in pal&&X"
+      },
+      {
+        "binary": "appFw.so",
+        "va": "0x290a420",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x290a010",
+            "len": 4,
+            "stock_sha256": "380c5f0f0ca959145e0cc4159ffeea72ac5fb633134fa5933297fbea8bca1d3d"
+          }
+        },
+        "new": "90c59e14",
+        "code": true,
+        "guard": false,
+        "note": "getter: adrp -> b cave_getter (last)"
+      }
+    ]
+  }
+}

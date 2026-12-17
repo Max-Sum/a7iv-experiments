@@ -1,0 +1,62 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_pb57ctl_v1.h",
+  "output_sha256": "14a81920f99e58f649665333ff22e97de203025a7a4ddecac6bf9cbaebfac467",
+  "slices": [
+    {
+      "fw": "libmpr.so",
+      "off": "0x0",
+      "len": 16,
+      "stock_sha256": "90bb64d566e41389f2637322b6d59b16feadd794f12e6b4b344249a22aae02bc",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x10cd40",
+      "len": 16,
+      "stock_sha256": "bfdfaeb544ab30c8209617caf79e608dea882ddccca7075d072d453a190a4184",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c85712461c10a94150ab2a2f89f76a3b39bd7879d5209b592b36a2cd08917515",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cd50",
+          "len": 4,
+          "stock_sha256": "a0bd39c96fb04529bf6c3d6bc09aee29d4d01801cad471b5177eb5869e3c3aae"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "7df2a51921b783789304a2939dddc877d3b6dde2b0056e320647c1163892682f",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x10cd54",
+          "len": 12,
+          "stock_sha256": "ac3c2538d6f91de73a58a0b30fdfea7189197cb16337e836f5eef83499890dae"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    }
+  ],
+  "template": "/* LOCAL design pb57ctl_v1 (2026-12-12): CONTROL for the 5.7K playback test. libmpr 0x10cd50 `cmp w1,#0xf00` -> `cmp w1,#0xf01`,\n   so 3840-wide clips get stream property 0 (unplayable) while this is applied. Uses readcheck.c levels 18/19/20 (Arcane Lantern, GPL-3.0-only). */\n#define MP_DESIGN \"pb57ctl_v1\"\n#define MP_LM_ORDERED 1\n#define MP_AV_FIRST 0x381000UL\n#define MP_AV_BYTES 0x3000UL\nstruct mp_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct mp_site mp_av[] = {\n};\nstatic const struct mp_site mp_lm[] = {\n    { 0x0, 16, 0, {{SLICE_0}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd40, 16, 0, {{SLICE_1}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd50, 4, 1, {{SLICE_2}}, { 0x3f, 0x04, 0x3c, 0x71, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x10cd54, 12, 0, {{SLICE_3}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\n"
+}

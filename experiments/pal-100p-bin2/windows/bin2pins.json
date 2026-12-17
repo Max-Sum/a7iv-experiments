@@ -1,0 +1,100 @@
+{
+  "ae0bin2c_v1": {
+    "5": [
+      "libJit_level5_ae0bin2c_v1.so",
+      "33ba730512cc4400ee6907e12436202d071c401be5b86c4af6512a960a83635d"
+    ],
+    "6": [
+      "libJit_level6_ae0bin2c_v1.so",
+      "36341bb5d632ed7481b2c05bfc72cc40da780f0d96298c72fe8fef24ee082abd"
+    ],
+    "8": [
+      "libJit_level8_ae0bin2c_v1.so",
+      "2b3d150e051d7acc1a0aeccfec6a67b3df84af04ed5e448b7e35ca34c14fd933"
+    ]
+  },
+  "hd100pal422_v2": {
+    "18": [
+      "libJit_level18_hd100pal422_v2.so",
+      "c57517e544279022f19da13eeb1e5cc2cc40b8ef895731cad4d8cc3633d5ca0b"
+    ],
+    "19": [
+      "libJit_level19_hd100pal422_v2.so",
+      "c030695e223d562f4cd8623af28364d7e4e54c7e9c912babd2771f8a4b3d4121"
+    ],
+    "20": [
+      "libJit_level20_hd100pal422_v2.so",
+      "1fa458fcf258ba16b89e0c399964b9b2e46c2e9baf38555ac48f47811c61d4e1"
+    ]
+  },
+  "ae0bin2w_v1": {
+    "5": [
+      "libJit_level5_ae0bin2w_v1.so",
+      "46970ac2d3a0a203a9fc4be818d371ca48dc216e3d664a6274361a05583a27a8"
+    ],
+    "6": [
+      "libJit_level6_ae0bin2w_v1.so",
+      "77ae23c8f4cc0eca4b63fce976de223de2d0205c96cc2deccfa932ebedb083da"
+    ],
+    "8": [
+      "libJit_level8_ae0bin2w_v1.so",
+      "daa85f3efc778768419621eacf5a6eeb9f07438b1d48c5827b3fa6b5e8477e07"
+    ]
+  },
+  "ae0bin2w_v2": {
+    "5": [
+      "libJit_level5_ae0bin2w_v2.so",
+      "effa84211ebb3b9b38224aaf3955060ab295d64bd2b53b466e6a6014b8bae5ce"
+    ],
+    "6": [
+      "libJit_level6_ae0bin2w_v2.so",
+      "9326d396f5e2b75ae150f0121c53bbc053514d157c6d0cd47a438df9deaa284b"
+    ],
+    "8": [
+      "libJit_level8_ae0bin2w_v2.so",
+      "c4cc7e44a3e6cb22941122dece333f5cb61ea044754df825124df99d85e9b165"
+    ]
+  },
+  "ae0bin2ws_v1": {
+    "5": [
+      "libJit_level5_ae0bin2ws_v1.so",
+      "a2ec4c3b28d3e94ca4b7050c676e92f89892a02823d41da396df2a3649815e31"
+    ],
+    "6": [
+      "libJit_level6_ae0bin2ws_v1.so",
+      "7402d0680af35a181c46ba5d110e807ebb1907af192c311c66931b6d41f07bd6"
+    ],
+    "8": [
+      "libJit_level8_ae0bin2ws_v1.so",
+      "9240d64cff90a3d1dab46b6eb9655080962358ca0d78183200e4e33d69bb75d4"
+    ]
+  },
+  "ae0bin2wa_v1": {
+    "5": [
+      "libJit_level5_ae0bin2wa_v1.so",
+      "78de0f0e8ffe14021c02f4b3a870e768173cb7120ede90cab1015c8ac903e532"
+    ],
+    "6": [
+      "libJit_level6_ae0bin2wa_v1.so",
+      "e53d3f792e446736e8681e5110fb31d6acee68ff3f9dbee954c10506a8849ec9"
+    ],
+    "8": [
+      "libJit_level8_ae0bin2wa_v1.so",
+      "1019dd91ff95ed46c7775ace6ca4a0aad3dee4a64310530988ea14ac76935c29"
+    ]
+  },
+  "ae0bin2wb_v1": {
+    "5": [
+      "libJit_level5_ae0bin2wb_v1.so",
+      "47250e2b64b1afc3d74599b9e435e42bf631648292845511fb44f0b44dbde9cf"
+    ],
+    "6": [
+      "libJit_level6_ae0bin2wb_v1.so",
+      "a1530c25c5384ba41d11dc93280015b5e666f477f14a141cc62c07cc341f76da"
+    ],
+    "8": [
+      "libJit_level8_ae0bin2wb_v1.so",
+      "90cdebc57c959d9e131ec953a0ed9e84f9acfa64f72fd2d3325e4b431d21d7ef"
+    ]
+  }
+}

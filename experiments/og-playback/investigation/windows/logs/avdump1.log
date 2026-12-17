@@ -1,0 +1,31 @@
+Sony USB devices Windows shows (start):
+  USB\VID_054C&PID_0DA5\***XX        class=libusb-win32 devices driver=libusb0      ILCE-7M4
+Sony DSC is a camera in mass storage mode (054c:0da5)
+Switching to service mode
+Waiting for the camera to switch
+Sony USB devices Windows shows (after the switch):
+  USB\VID_054C&PID_0336\***&1        class=libusb-win32 devices driver=libusb0      Sony USB Device
+Found a camera in service mode
+Authenticating
+Known-answer read: DeviceInfo.xml equals the 6.02 file
+An earlier result is on the RAM disk and is the one already saved here (92155 bytes). Deleting it.
+Delete request: status 0x00000000 (ok); result file now gone
+Checks passed: no library, no result, not busy
+Sending the library (12784 bytes)
+Write and load: status 0x00000000 (ok)
+Remove request: status 0x00000000 (ok)
+Confirmed: /tmp/jiritsu/libJit.so is not on the camera
+Result saved: 1128421 bytes, header ok, effective user id 0, 26 sections, 10 problem lines, complete
+Level 31: 5 of 5 spans read; 5 spans, 1036288 bytes; spans holding anything but zeros: 4
+  span  0 avcam data/bss A va+0xac5000 0x401ac5000  262144 bytes,   23115 non-zero,   137 distinct 16-bit words in the first 8 KB
+  span  1 avcam data/bss A va+0xb05000 0x401b05000  262144 bytes,       0 non-zero,     1 distinct 16-bit words in the first 8 KB
+  span  2 avcam data/bss A va+0xb45000 0x401b45000  233472 bytes,    2880 non-zero,     1 distinct 16-bit words in the first 8 KB
+  span  3 avcam data B va+0xb89000 0x401b89000  262144 bytes,  170063 non-zero,   274 distinct 16-bit words in the first 8 KB
+  span  4 avcam data C va+0xc20000 0x401c20000   16384 bytes,   11325 non-zero,  3708 distinct 16-bit words in the first 8 KB
+Stop request sent
+Sony USB devices Windows shows (after the stop request):
+  none
+Library sent: yes. On the camera now: no (confirmed).
+When this test sequence is over, cold boot the camera (battery out for 10 seconds). A cold boot, or a restart, also undoes whatever levels 5, 13, 16, 19 and 37 wrote, and ends a level 40 producer: do not cold boot between the steps of one test.
+Session folder: windows\camera_private\CT6_20261212_level31_run_avstate_v1
+Stage level31_run_avstate_v1: completed

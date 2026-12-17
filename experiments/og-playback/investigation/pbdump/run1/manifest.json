@@ -1,0 +1,171 @@
+{
+ "test": "CT6",
+ "stage": "level31_run_avstate_v1",
+ "kit": "A7 IV open gate test kit 2.3 build 6c646ec3c117a5174a824716284af453",
+ "credit": "Copyright (C) 2026 Arcane Lantern, https://github.com/ArcaneLantern. GPL-3.0-only with additional terms (see NOTICE).",
+ "started_utc": "2026-12-12",
+ "status": "completed",
+ "error": null,
+ "pmca_commit": "a82f5baaa8e9c3d9f28f94699e860fb2e48cc8e0",
+ "predictions_sha256": "2adfd2030801396a2ffe77986aaf41fb63f47f5ae4f21947c50d7a008f48a834",
+ "python": "3.12.16",
+ "files": {
+  "readcheck_result.txt": {
+   "bytes": 1128421,
+   "sha256": "d6a56fd59b036b2d467d4ac4c353abf6101fada590e364187405479b5d374343"
+  },
+  "span_00_0_401ac5000.bin": {
+   "bytes": 262144,
+   "sha256": "cc26bef4921c0055f9a4b9d6ced65df66f5218c12f994fcbfba8acd2f756feeb"
+  },
+  "span_01_1_401b05000.bin": {
+   "bytes": 262144,
+   "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90"
+  },
+  "span_02_2_401b45000.bin": {
+   "bytes": 233472,
+   "sha256": "83f2e6700e2465cc64872f8e343a5f4fb308a94637fb4f9afa6fa0cc309cea16"
+  },
+  "span_03_3_401b89000.bin": {
+   "bytes": 262144,
+   "sha256": "a1a609428b76dba2dff0413d900fd09a94fc69656922b2bd035e50b7ca91e7ac"
+  },
+  "span_04_4_401c20000.bin": {
+   "bytes": 16384,
+   "sha256": "b357a8b5494b3d61df09749f118ff6c7285e5fab85307e4d604caa1ee8a346e7"
+  }
+ },
+ "results": {
+  "firmware_shown_on_camera": "6.02",
+  "level": 31,
+  "design": "avstate_v1",
+  "libusb_backend": "usb.backend.libusb0",
+  "msc_usb_id": "054c:0da5",
+  "msc_inquiry": {
+   "manufacturer": "Sony",
+   "model": "DSC"
+  },
+  "auth_msc": {
+   "answers": [
+    8,
+    4,
+    8,
+    4,
+    8,
+    4,
+    6
+   ],
+   "rounds_passed": 3,
+   "closed": true,
+   "variant": "sha256"
+  },
+  "service_interface_class": 255,
+  "service_usb_id": "054c:0336",
+  "ct6": {
+   "library_bytes": 12784,
+   "library_sha256": "1378126b11e7e9ff3b3a5dd2a0564a9552442b3b1e2dbeb0828e4bb9a68ad392",
+   "library_sent": true,
+   "clear_status": 0,
+   "write_status": 0,
+   "remove_status": 0,
+   "library_on_camera_after": false,
+   "result_found": true,
+   "result": {
+    "bytes": 1128421,
+    "sha256": "d6a56fd59b036b2d467d4ac4c353abf6101fada590e364187405479b5d374343",
+    "header_ok": true,
+    "euid": 0,
+    "complete": true,
+    "sections": [
+     "file /proc/version",
+     "file /proc/cmdline",
+     "file /proc/mounts",
+     "file /proc/iomem",
+     "file /proc/modules",
+     "file /proc/self/status",
+     "file /proc/self/maps",
+     "dir /sys/module/liro/parameters",
+     "file /sys/module/liro/parameters/load",
+     "file /sys/module/liro/parameters/delay",
+     "file /sys/module/liro/parameters/adr",
+     "file /sys/module/liro/parameters/resume_cpu",
+     "file /sys/module/liro/parameters/debug",
+     "file /sys/module/liro/parameters/liro_resume_async",
+     "file /sys/module/liro/parameters/fn",
+     "dir /proc/driver/pcie",
+     "file /proc/driver/pcie/0",
+     "file /proc/driver/pcie/1",
+     "file /proc/driver/pcie/2",
+     "file /proc/driver/pcie/3",
+     "file /proc/driver/pcie/4",
+     "file /proc/driver/pcie/pcie_c",
+     "file /proc/driver/pcie/pcie_i",
+     "file /proc/driver/pcie/pcie_n",
+     "file /proc/driver/pcie/pcie_m0",
+     "file /proc/driver/pcie/pcie_m1"
+    ],
+    "problems": 10,
+    "level31": {
+     "spans": [
+      {
+       "span": 0,
+       "block": "0x0",
+       "what": "avcam data/bss A va+0xac5000",
+       "phys": "0x401ac5000",
+       "bytes": 262144,
+       "complete": true,
+       "nonzero_bytes": 23115,
+       "distinct_u16": 137,
+       "sha256": "cc26bef4921c0055f9a4b9d6ced65df66f5218c12f994fcbfba8acd2f756feeb"
+      },
+      {
+       "span": 1,
+       "block": "0x1",
+       "what": "avcam data/bss A va+0xb05000",
+       "phys": "0x401b05000",
+       "bytes": 262144,
+       "complete": true,
+       "nonzero_bytes": 0,
+       "distinct_u16": 1,
+       "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90"
+      },
+      {
+       "span": 2,
+       "block": "0x2",
+       "what": "avcam data/bss A va+0xb45000",
+       "phys": "0x401b45000",
+       "bytes": 233472,
+       "complete": true,
+       "nonzero_bytes": 2880,
+       "distinct_u16": 1,
+       "sha256": "83f2e6700e2465cc64872f8e343a5f4fb308a94637fb4f9afa6fa0cc309cea16"
+      },
+      {
+       "span": 3,
+       "block": "0x3",
+       "what": "avcam data B va+0xb89000",
+       "phys": "0x401b89000",
+       "bytes": 262144,
+       "complete": true,
+       "nonzero_bytes": 170063,
+       "distinct_u16": 274,
+       "sha256": "a1a609428b76dba2dff0413d900fd09a94fc69656922b2bd035e50b7ca91e7ac"
+      },
+      {
+       "span": 4,
+       "block": "0x4",
+       "what": "avcam data C va+0xc20000",
+       "phys": "0x401c20000",
+       "bytes": 16384,
+       "complete": true,
+       "nonzero_bytes": 11325,
+       "distinct_u16": 3708,
+       "sha256": "b357a8b5494b3d61df09749f118ff6c7285e5fab85307e4d604caa1ee8a346e7"
+      }
+     ],
+     "verdict": "5 of 5 spans read"
+    }
+   }
+  }
+ }
+}

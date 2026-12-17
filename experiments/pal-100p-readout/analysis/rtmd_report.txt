@@ -1,0 +1,24 @@
+0771 packets 768 first len 36
+  8000 len   2 bfff
+  8001 len   2 d2ea
+  800a len   2 b059
+  8004 len   2 be60
+  8005 len   2 bdac
+  800b len   2 0000
+0772 packets 864 first len 36
+  8000 len   2 bfff
+  8001 len   2 d41f
+  800a len   2 c4a2
+  8004 len   2 be60
+  8005 len   2 bdac
+  800b len   2 0000
+
+== tags whose value differs between the two clips (frame 100)
+  8001
+    0771 d2ea
+    0772 d41f
+  800a
+    0771 b07d
+    0772 c4b5
+
+== tags constant within each clip but different between clips

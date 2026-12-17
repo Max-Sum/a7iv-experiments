@@ -1,0 +1,26 @@
+Sony USB devices Windows shows (start):
+  USB\VID_054C&PID_0DA5\***XX        class=libusb-win32 devices driver=libusb0      ILCE-7M4
+Sony DSC is a camera in mass storage mode (054c:0da5)
+Switching to service mode
+Waiting for the camera to switch
+Sony USB devices Windows shows (after the switch):
+  USB\VID_054C&PID_0336\***&1        class=libusb-win32 devices driver=libusb0      Sony USB Device
+Found a camera in service mode
+Authenticating
+Known-answer read: DeviceInfo.xml equals the 6.02 file
+An earlier result is on the RAM disk and is the one already saved here (92309 bytes). Deleting it.
+Delete request: status 0x00000000 (ok); result file now gone
+Checks passed: no library, no result, not busy
+Sending the library (18072 bytes)
+Write and load: status 0x00000000 (ok)
+Remove request: status 0x00000000 (ok)
+Confirmed: /tmp/jiritsu/libJit.so is not on the camera
+Result saved: 92014 bytes, header ok, effective user id 0, 26 sections, 10 problem lines, complete
+Level 18 (pb57map_v1): verdict READY. av-cam.bin: guards 0 as in the file, 0 not; sites 0 stock, 0 target, 0 other. libmpr.so at 0x7f82d15000-0x7f82fff000 r-xp: guards 3 as in the file, 0 not; sites 1 stock, 0 target, 0 other
+Stop request sent
+Sony USB devices Windows shows (after the stop request):
+  USB\VID_054C&PID_0DA5\***XX        class=libusb-win32 devices driver=libusb0      ILCE-7M4
+Library sent: yes. On the camera now: no (confirmed).
+When this test sequence is over, cold boot the camera (battery out for 10 seconds). A cold boot, or a restart, also undoes whatever levels 5, 13, 16, 19 and 37 wrote, and ends a level 40 producer: do not cold boot between the steps of one test.
+Session folder: windows\camera_private\CT6_20261212_level18_run_pb57map_v1
+Stage level18_run_pb57map_v1: completed

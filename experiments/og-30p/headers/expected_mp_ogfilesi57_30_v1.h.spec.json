@@ -1,0 +1,786 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_ogfilesi57_30_v1.h",
+  "output_sha256": "7689c8ba90ca88c9d1132b623ce2f2b9bc737c696c859939e9e50e26ec98033a",
+  "slices": [
+    {
+      "fw": "av-cam.image.bin",
+      "off": "0x381b40",
+      "len": 16,
+      "stock_sha256": "37b0b7de4a3ef9e1eacbcb44fb70be3fed790be0f0b43b9fa73038a3b6230b9c",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "av-cam.image.bin",
+      "off": "0x3838bc",
+      "len": 16,
+      "stock_sha256": "7f4ba518130d26ba5d53467ef1e3018b64cf33a6f158b262da265145eff605e7",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "64b6cd28855802e5039bb5d5984f0cb3ffd86f04917d28e0fb38e858293274fc",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x387864",
+          "len": 4,
+          "stock_sha256": "7967e8ddb57ae37eaf1192c33382787e4a54835c8747311790df039c6d4e1330"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3878ba",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "98f9b850e1e872866bed2fb50d929a3d99de6309d5a4dd3c64714ddbd4d30f50",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3878f4",
+          "len": 4,
+          "stock_sha256": "046535e03d1373d57eb622308e02612bb5e5aa331b7452b4f0c851b2616bb094"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x38794a",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "4a7df445efd9515c4633bc50be08c9d043174ff87c56db06b54d8207537612ce",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x387984",
+          "len": 4,
+          "stock_sha256": "2cc0c8e88958d42d9f7bb15977501d1d2100e7325136076c28f1975e76e6a4c2"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3879da",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "b7d90dfa218a81202fb2a06fba1d018f599654049c54c43e9dcadc23476463a6",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x387a14",
+          "len": 4,
+          "stock_sha256": "ecd5e4bbe02916728a36ef43e2fe230a1161a13b711a95e1407ca64cfff5f37d"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x387a6a",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "d25eff97744389715d5183ca6ba52a70944693f8113618b6a82f221a37c4e1cf",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x387aa4",
+          "len": 4,
+          "stock_sha256": "234a3d1a7aa26f5dcf51060fd33dc1c787582c07aa2d02467f318c0f3e92c11f"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x387afa",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "692178ff1f61faf1c81803e6eb54c2eb83f120016554c75b397720cef63fd3e7",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x387b34",
+          "len": 4,
+          "stock_sha256": "7f8309ad7faaebf56016334c24de7a939f0a14cef8b1c5c87bf4d992d7a9d9a2"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x387b8a",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2bd0",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "53fa58ac133abd581ada02d4a5c6b953dc40e8b6c9d816e92e2c8681c5eb8fb2",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2c00",
+          "len": 8,
+          "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "fb8b3f575d1ce3cdcedd49609ff8e988b88c4c62f7eb6d572098a458696a50ef",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2c18",
+          "len": 12,
+          "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2c5a",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "520db1bf28b2fa417f8fa33d23e7dc467352375da045d5533e90a03d52a33525",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2c73",
+          "len": 1,
+          "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2cd0",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "53fa58ac133abd581ada02d4a5c6b953dc40e8b6c9d816e92e2c8681c5eb8fb2",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2d00",
+          "len": 8,
+          "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "fb8b3f575d1ce3cdcedd49609ff8e988b88c4c62f7eb6d572098a458696a50ef",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2d18",
+          "len": 12,
+          "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2d5a",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "520db1bf28b2fa417f8fa33d23e7dc467352375da045d5533e90a03d52a33525",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2d73",
+          "len": 1,
+          "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2dd0",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "53fa58ac133abd581ada02d4a5c6b953dc40e8b6c9d816e92e2c8681c5eb8fb2",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2e00",
+          "len": 8,
+          "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "fb8b3f575d1ce3cdcedd49609ff8e988b88c4c62f7eb6d572098a458696a50ef",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2e18",
+          "len": 12,
+          "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2e5a",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "520db1bf28b2fa417f8fa33d23e7dc467352375da045d5533e90a03d52a33525",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2e73",
+          "len": 1,
+          "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2ed0",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "53fa58ac133abd581ada02d4a5c6b953dc40e8b6c9d816e92e2c8681c5eb8fb2",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2f00",
+          "len": 8,
+          "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "fb8b3f575d1ce3cdcedd49609ff8e988b88c4c62f7eb6d572098a458696a50ef",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2f18",
+          "len": 12,
+          "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2f5a",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "520db1bf28b2fa417f8fa33d23e7dc467352375da045d5533e90a03d52a33525",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2f73",
+          "len": 1,
+          "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a2fd0",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "53fa58ac133abd581ada02d4a5c6b953dc40e8b6c9d816e92e2c8681c5eb8fb2",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a3000",
+          "len": 8,
+          "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "fb8b3f575d1ce3cdcedd49609ff8e988b88c4c62f7eb6d572098a458696a50ef",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a3018",
+          "len": 12,
+          "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a305a",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "520db1bf28b2fa417f8fa33d23e7dc467352375da045d5533e90a03d52a33525",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a3073",
+          "len": 1,
+          "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a30d0",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "53fa58ac133abd581ada02d4a5c6b953dc40e8b6c9d816e92e2c8681c5eb8fb2",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a3100",
+          "len": 8,
+          "stock_sha256": "55cf93352fdceeb0cc7bfad9ca1d6a4e3135881869489985d79b69ca7e7b12ed"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "fb8b3f575d1ce3cdcedd49609ff8e988b88c4c62f7eb6d572098a458696a50ef",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a3118",
+          "len": 12,
+          "stock_sha256": "ad9517e5f3baa74313d279e0b3a7c4343c77ce33642475d2e995d300497d26e4"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a315a",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "520db1bf28b2fa417f8fa33d23e7dc467352375da045d5533e90a03d52a33525",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "av-cam.image.bin",
+          "off": "0x3a3173",
+          "len": 1,
+          "stock_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "fw": "libmpr.so",
+      "off": "0x0",
+      "len": 16,
+      "stock_sha256": "90bb64d566e41389f2637322b6d59b16feadd794f12e6b4b344249a22aae02bc",
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x2d3390",
+          "len": 4,
+          "stock_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "191a2de9eb7aad5a7aba4ecf2c0d1002ecc80f6b80805bd6a18565ef267f9c6c",
+      "overlays": [
+        {
+          "dst_off": 0,
+          "fw": "libmpr.so",
+          "off": "0x2d3394",
+          "len": 4,
+          "stock_sha256": "ffecf879359f5356984ff746953cbbf5cdd2c9ca16c2cac56585946f9f53abda"
+        }
+      ],
+      "fmt": "c_inline",
+      "prefix": "{ ",
+      "suffix": " }",
+      "sep": ", "
+    }
+  ],
+  "template": "/* LOCAL design ogfilesi57_30_v1: Arcane Lantern's ogfilesi57_v1 plus the 29.97p rows (gen30.py). Based on Arcane Lantern's work, GPL-3.0-only. */\n/* kind 1: a site of the design; kind 0: a guard, bytes that must be as in the file. */\n#define MP_DESIGN \"ogfilesi57_30_v1\"\n#define MP_AV_FIRST 0x381000UL                 /* file offset of the first page read of av-cam.bin */\n#define MP_AV_BYTES 0x23000UL                  /* whole pages: every entry of mp_av lies inside */\nstruct mp_site { u32 off; u8 len; u8 kind; u8 stock[16]; u8 changed[16]; };\nstatic const struct mp_site mp_av[] = {      /* av-cam.bin: file offsets */\n    { 0x381b40, 16, 0, {{SLICE_0}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3838bc, 16, 0, {{SLICE_1}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x387864, 4, 0, {{SLICE_2}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3878ba, 4, 1, {{SLICE_3}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3878f4, 4, 0, {{SLICE_4}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x38794a, 4, 1, {{SLICE_5}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x387984, 4, 0, {{SLICE_6}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3879da, 4, 1, {{SLICE_7}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x387a14, 4, 0, {{SLICE_8}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x387a6a, 4, 1, {{SLICE_9}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x387aa4, 4, 0, {{SLICE_10}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x387afa, 4, 1, {{SLICE_11}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x387b34, 4, 0, {{SLICE_12}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x387b8a, 4, 1, {{SLICE_13}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2bd0, 4, 1, {{SLICE_14}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2c00, 8, 1, {{SLICE_15}}, { 0x80, 0x16, 0x00, 0x00, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2c18, 12, 1, {{SLICE_16}}, { 0xc0, 0x21, 0x00, 0x00, 0x0e, 0x00, 0x01, 0x01, 0x01, 0x00, 0x80, 0x07, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2c5a, 4, 1, {{SLICE_17}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2c73, 1, 1, {{SLICE_18}}, { 0x3c, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2cd0, 4, 1, {{SLICE_19}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2d00, 8, 1, {{SLICE_20}}, { 0x80, 0x16, 0x00, 0x00, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2d18, 12, 1, {{SLICE_21}}, { 0xc0, 0x21, 0x00, 0x00, 0x0e, 0x00, 0x01, 0x01, 0x01, 0x00, 0x80, 0x07, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2d5a, 4, 1, {{SLICE_22}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2d73, 1, 1, {{SLICE_23}}, { 0x3c, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2dd0, 4, 1, {{SLICE_24}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2e00, 8, 1, {{SLICE_25}}, { 0x80, 0x16, 0x00, 0x00, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2e18, 12, 1, {{SLICE_26}}, { 0xc0, 0x21, 0x00, 0x00, 0x0e, 0x00, 0x01, 0x01, 0x01, 0x00, 0x80, 0x07, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2e5a, 4, 1, {{SLICE_27}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2e73, 1, 1, {{SLICE_28}}, { 0x3c, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2ed0, 4, 1, {{SLICE_29}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2f00, 8, 1, {{SLICE_30}}, { 0x80, 0x16, 0x00, 0x00, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2f18, 12, 1, {{SLICE_31}}, { 0xc0, 0x21, 0x00, 0x00, 0x0e, 0x00, 0x01, 0x01, 0x01, 0x00, 0x80, 0x07, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2f5a, 4, 1, {{SLICE_32}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2f73, 1, 1, {{SLICE_33}}, { 0x3c, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a2fd0, 4, 1, {{SLICE_34}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a3000, 8, 1, {{SLICE_35}}, { 0x80, 0x16, 0x00, 0x00, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a3018, 12, 1, {{SLICE_36}}, { 0xc0, 0x21, 0x00, 0x00, 0x0e, 0x00, 0x01, 0x01, 0x01, 0x00, 0x80, 0x07, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a305a, 4, 1, {{SLICE_37}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a3073, 1, 1, {{SLICE_38}}, { 0x3c, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a30d0, 4, 1, {{SLICE_39}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a3100, 8, 1, {{SLICE_40}}, { 0x80, 0x16, 0x00, 0x00, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a3118, 12, 1, {{SLICE_41}}, { 0xc0, 0x21, 0x00, 0x00, 0x0e, 0x00, 0x01, 0x01, 0x01, 0x00, 0x80, 0x07, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a315a, 4, 1, {{SLICE_42}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x3a3173, 1, 1, {{SLICE_43}}, { 0x3c, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\nstatic const struct mp_site mp_lm[] = {      /* libmpr.so: file offsets */\n    { 0x0, 16, 0, {{SLICE_44}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x2d3390, 4, 0, {{SLICE_45}}, { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n    { 0x2d3394, 4, 1, {{SLICE_46}}, { 0x80, 0x16, 0x00, 0x0f, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 } },\n};\n"
+}

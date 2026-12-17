@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
+    color: var(--foreground);
+    font-size: 12.5px;
+    line-height: 1.4;
+  }
+  .wrap { width: 100%; display: flex; flex-direction: column; gap: 12px; }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    font-size: 11.5px;
+    color: var(--muted-foreground);
+  }
+  .leg-item { display: inline-flex; align-items: center; gap: 6px; }
+  .leg-line { width: 18px; height: 3px; border-radius: 2px; display: inline-block; }
+  .leg-line.dashed { background: repeating-linear-gradient(90deg, currentColor 0 5px, transparent 5px 8px); height: 2px; }
+  .chart-box {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 8px);
+    padding: 12px 12px 8px 12px;
+  }
+  svg { width: 100%; height: 100%; overflow: visible; }
+  .grid line { stroke: var(--border); stroke-opacity: 0.5; stroke-dasharray: 2 3; }
+  .axis text { fill: var(--muted-foreground); font-size: 11px; font-family: var(--font-mono, monospace); }
+  .axis-title { fill: var(--muted-foreground); font-size: 11.5px; font-weight: 500; }
+  .curve { fill: none; stroke-width: 2.3; }
+  .curve.dashed { stroke-dasharray: 6 4; }
+  .dot { cursor: pointer; }
+  .dot:hover { filter: brightness(1.2); }
+  .tag-lbl { font-size: 10px; font-family: var(--font-mono, monospace); fill: var(--foreground); }
+  .tooltip {
+    position: absolute;
+    pointer-events: none;
+    background: var(--popover);
+    color: var(--popover-foreground);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 6px);
+    padding: 8px 10px;
+    font-size: 11.5px;
+    line-height: 1.45;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.24);
+    opacity: 0;
+    transition: opacity 0.12s ease;
+    z-index: 10;
+    max-width: 270px;
+  }
+  .tt-t { font-weight: 600; margin-bottom: 2px; }
+  .tt-m { font-family: var(--font-mono, monospace); font-size: 11px; }
+  .tbl-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 8px);
+    padding: 10px 12px;
+    overflow-x: auto;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 11px; }
+  th, td { padding: 5px 4px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted-foreground); font-weight: 600; font-size: 10.5px; }
+  tr:last-child td { border-bottom: none; }
+  .mono { font-family: var(--font-mono, monospace); }
+  .badge {
+    display: inline-block; padding: 1px 5px; border-radius: 4px;
+    font-size: 10px; font-weight: 600;
+  }
+  .b-ok { background: var(--success-surface, rgba(34,197,94,0.16)); color: var(--success, #22c55e); }
+  .b-warn { background: var(--warning-surface, rgba(245,158,11,0.16)); color: var(--warning, #f59e0b); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="legend" id="legend"></div>
+  <div class="chart-box" id="chartBox">
+    <svg id="svg" viewBox="0 0 680 330" preserveAspectRatio="xMidYMid meet"></svg>
+    <div class="tooltip" id="tt"></div>
+  </div>
+  <div class="tbl-box">
+    <table>
+      <thead>
+        <tr>
+          <th>读出方案（IMX510）</th>
+          <th>HMAX<sub>min</sub></th>
+          <th>误码档位</th>
+          <th>50p 最大有效行 / 16:9</th>
+          <th>60p 最大有效行 / 16:9</th>
+          <th>100p 最大有效行</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+</div>
+<script>
+const CLK = 72000000;
+const OVERHEAD_1X1 = 188; // ZAF + OB + blanking (matches XC 5.8K: 3428 - 3240 = 188)
+const OVERHEAD_BIN = 110; // binned overhead
+
+const REGIMES = [
+  {
+    id: '12b-1x1', label: '12-bit 1×1 (H=483, 0误码)', hmax: 483, maxW: 7008, maxH: 4672, ov: OVERHEAD_1X1,
+    color: 'var(--chart-1)', dashed: false, tier: '0误码', badge: 'b-ok',
+    short: '12-bit 1×1 全宽 (r01=16)'
+  },
+  {
+    id: '11b-1x1-0err', label: '11-bit 1×1 全宽 (H=464, 0误码)', hmax: 464, maxW: 7008, maxH: 4672, ov: OVERHEAD_1X1,
+    color: 'var(--chart-2)', dashed: false, tier: '0误码', badge: 'b-ok',
+    short: '11-bit 1×1 全宽 (r01=3)'
+  },
+  {
+    id: '11b-1x1-xc', label: '11-bit 1×1 全宽 (H=420, XC 稀疏误码)', hmax: 420, maxW: 7008, maxH: 4672, ov: OVERHEAD_1X1,
+    color: 'var(--warning)', dashed: true, tier: '~0.06/chk', badge: 'b-warn',
+    short: '11-bit 1×1 全宽 (r01=3 XC)'
+  },
+  {
+    id: '11b-s35', label: '11-bit 1×1 S35 (H=351, 0误码)', hmax: 351, maxW: 4672, maxH: 3114, ov: OVERHEAD_1X1,
+    color: 'var(--chart-4)', dashed: false, tier: '0误码', badge: 'b-ok',
+    short: '11-bit 1×1 S35 (r01=21)'
+  },
+  {
+    id: '11b-2x2', label: '11-bit 2×2 (H=351, 0误码)', hmax: 351, maxW: 3504, maxH: 2336, ov: OVERHEAD_BIN, bin: 2,
+    color: 'var(--chart-6)', dashed: false, tier: '0误码', badge: 'b-ok',
+    short: '11-bit 2×2 全幅 (0x5002)'
+  },
+  {
+    id: '12b-2x2', label: '12-bit 2×2 (H=486, 0误码)', hmax: 486, maxW: 3504, maxH: 2336, ov: OVERHEAD_BIN, bin: 2,
+    color: 'var(--chart-3)', dashed: true, tier: '0误码', badge: 'b-ok',
+    short: '12-bit 2×2 全幅 (0x5002改)'
+  },
+];
+
+function maxV(r, fps) {
+  const vmax = Math.floor(CLK / (fps * r.hmax));
+  return Math.max(0, Math.min(r.maxH, vmax - r.ov));
+}
+function maxW169(r, fps) {
+  const v = maxV(r, fps);
+  return Math.min(r.maxW, Math.floor(v * 16 / 9 / 16) * 16);
+}
+
+// Populate table
+const tbody = document.getElementById('tbody');
+REGIMES.forEach(r => {
+  const b = r.bin || 1;
+  const v50 = maxV(r, 50), w50 = maxW169(r, 50);
+  const v60 = maxV(r, 59.94), w60 = maxW169(r, 59.94);
+  const v100 = maxV(r, 100);
+  const tr = document.createElement('tr');
+  tr.innerHTML = `
+    <td>${r.short}</td>
+    <td class="mono">${r.hmax} (${(r.hmax/72).toFixed(2)}µs)</td>
+    <td><span class="badge ${r.badge}">${r.tier}</span></td>
+    <td class="mono">${v50}行 / ${w50}w (${(7008/(w50*b)).toFixed(2)}×)</td>
+    <td class="mono">${v60}行 / ${w60}w (${(7008/(w60*b)).toFixed(2)}×)</td>
+    <td class="mono">${v100}行</td>`;
+  tbody.appendChild(tr);
+});
+
+// Legend
+const leg = document.getElementById('legend');
+REGIMES.forEach(r => {
+  const d = document.createElement('div');
+  d.className = 'leg-item';
+  d.innerHTML = `<span class="leg-line ${r.dashed ? 'dashed' : ''}" style="${r.dashed ? 'color:' : 'background:'}${r.color}"></span><span>${r.label}</span>`;
+  leg.appendChild(d);
+});
+
+// SVG Chart: X = FPS (24..120), Y = Max 16:9 Active Width (px, 1600..7200) + Right Y = Crop Factor (7008 / W)
+const svg = document.getElementById('svg');
+const tt = document.getElementById('tt');
+const box = document.getElementById('chartBox');
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs = {}, parent = svg) {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  parent.appendChild(n);
+  return n;
+}
+
+const M = { l: 54, r: 52, t: 16, b: 40 };
+const W = 680 - M.l - M.r;
+const H = 330 - M.t - M.b;
+const XMIN = 20, XMAX = 125;
+const YMIN = 1600, YMAX = 7300;
+const sx = x => M.l + (x - XMIN) / (XMAX - XMIN) * W;
+const sy = y => M.t + (YMAX - y) / (YMAX - YMIN) * H;
+
+const grid = el('g', { class: 'grid' });
+const ax = el('g', { class: 'axis' });
+[24, 30, 50, 60, 100, 120].forEach(f => {
+  const px = sx(f);
+  el('line', { x1: px, y1: M.t, x2: px, y2: M.t + H }, grid);
+  const t = el('text', { x: px, y: M.t + H + 16, 'text-anchor': 'middle' }, ax);
+  t.textContent = f + 'p';
+});
+[2334, 3504, 3840, 4672, 5760, 7008].forEach(w => {
+  const py = sy(w);
+  el('line', { x1: M.l, y1: py, x2: M.l + W, y2: py }, grid);
+  const tl = el('text', { x: M.l - 7, y: py + 4, 'text-anchor': 'end' }, ax);
+  tl.textContent = w;
+  const tr = el('text', { x: M.l + W + 7, y: py + 4, 'text-anchor': 'start' }, ax);
+  tr.textContent = (7008 / w).toFixed(2) + '×';
+});
+
+el('line', { x1: M.l, y1: M.t + H, x2: M.l + W, y2: M.t + H, stroke: 'var(--border)' });
+el('line', { x1: M.l, y1: M.t, x2: M.l, y2: M.t + H, stroke: 'var(--border)' });
+el('line', { x1: M.l + W, y1: M.t, x2: M.l + W, y2: M.t + H, stroke: 'var(--border)' });
+
+const xt = el('text', { x: M.l + W / 2, y: M.t + H + 33, 'text-anchor': 'middle', class: 'axis-title' });
+xt.textContent = '目标帧率 Frame Rate (fps)';
+const ytl = el('text', { x: 13, y: M.t + H / 2, 'text-anchor': 'middle', class: 'axis-title', transform: `rotate(-90 13 ${M.t + H / 2})` });
+ytl.textContent = '16:9 最大有效宽度 (px)';
+const ytr = el('text', { x: 670, y: M.t + H / 2, 'text-anchor': 'middle', class: 'axis-title', transform: `rotate(90 670 ${M.t + H / 2})` });
+ytr.textContent = '相对全幅裁切';
+
+// 4K 3840 reference line
+el('line', { x1: M.l, y1: sy(3840), x2: M.l + W, y2: sy(3840), stroke: 'var(--muted-foreground)', 'stroke-dasharray': '3 3', opacity: 0.45 });
+
+// Plot continuous curves
+const fpsSamples = [];
+for (let f = 24; f <= 120; f += 2) fpsSamples.push(f);
+
+REGIMES.forEach(r => {
+  const pts = fpsSamples.map(f => [f, maxW169(r, f)]).filter(([, w]) => w >= YMIN);
+  if (pts.length < 2) return;
+  const d = pts.map(([f, w], i) => `${i === 0 ? 'M' : 'L'}${sx(f).toFixed(1)},${sy(w).toFixed(1)}`).join(' ');
+  el('path', { d, stroke: r.color, class: 'curve' + (r.dashed ? ' dashed' : '') });
+});
+
+// Landmarks (both existing modes & new design candidates!)
+const LANDMARKS = [
+  { f: 30, w: 7008, lbl: '原厂 7K→4K30', dx: 4, dy: -9, color: 'var(--chart-1)', desc: '0x0880 · 12-bit 1×1 · H=488 (下限483) · 1.00× 全幅' },
+  { f: 50, w: 5760, lbl: 'XC 5.8K 50p', dx: 6, dy: -9, color: 'var(--warning)', desc: '0x0882 · 11-bit r01=3 · H=420 · 3240行 · 1.22× 裁切 (需关ESD重启)' },
+  { f: 50, w: 5168, lbl: '5.2K 50p (0误码)', dx: -8, dy: 4, anchor: 'end', color: 'var(--chart-2)', desc: '新模式候选 · 11-bit r01=3 · H=464 · 2915行 · 1.36× 裁切 (0误码无需关ESD)' },
+  { f: 60, w: 4672, lbl: '原厂 S35 4K60', dx: 6, dy: -9, color: 'var(--chart-4)', desc: '0x0821 · 11-bit r01=21 · H=356 (下限351) · 1.50× 裁切' },
+  { f: 60, w: 3504, lbl: 'CFW 3.5K 60p', dx: 6, dy: 14, color: 'var(--chart-6)', desc: '0x5002 · 11-bit 2×2 · H=356 (下限351) · 1.00× 全幅 (12-bit H=486 也可跑!)' },
+  { f: 100, w: 3440, lbl: '3.5K 100p (2×2)', dx: -6, dy: -10, anchor: 'end', color: 'var(--chart-6)', desc: '新模式候选 · 11-bit 2×2 · H=351 · ~1940行 · 接近全幅 100p' },
+];
+
+LANDMARKS.forEach(p => {
+  const cx = sx(p.f), cy = sy(p.w);
+  const c = el('circle', { cx, cy, r: 5, fill: p.color, stroke: 'var(--card)', 'stroke-width': 1.6, class: 'dot' });
+  const t = el('text', { x: cx + p.dx, y: cy + p.dy, 'text-anchor': p.anchor || 'start', class: 'tag-lbl' });
+  t.textContent = p.lbl;
+  c.addEventListener('mouseenter', e => {
+    tt.innerHTML = `<div class="tt-t">${p.lbl}</div><div class="tt-m">${p.f}p · 有效宽 ${p.w}px (${(7008/p.w).toFixed(2)}×)</div><div>${p.desc}</div>`;
+    tt.style.opacity = '1';
+    const br = box.getBoundingClientRect();
+    let left = e.clientX - br.left + 12;
+    let top = e.clientY - br.top - 10;
+    if (left + 260 > br.width) left = e.clientX - br.left - 265;
+    if (top + 95 > br.height) top = br.height - 100;
+    tt.style.left = Math.max(6, left) + 'px';
+    tt.style.top = Math.max(6, top) + 'px';
+  });
+  c.addEventListener('mouseleave', () => { tt.style.opacity = '0'; });
+});
+</script>
+</body>
+</html>

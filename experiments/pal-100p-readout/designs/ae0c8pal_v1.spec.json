@@ -1,0 +1,112 @@
+{
+  "schema": "json-fw-spec-v1",
+  "target": "ae0c8pal_v1.json",
+  "indent": 2,
+  "trailing_newline": "\n",
+  "output_sha256": "4be55bbcfa784a791a803a06b17091fddb098319c5bc87edc7e594541b7e6d3c",
+  "data": {
+    "design": "ae0c8pal_v1",
+    "note": "LOCAL design (2026-12-12), not Arcane Lantern's: PAL 1080p 100p (drive mode 0xae0) on the 12-bit-type sensor column 8 of 0xb20, PAL timing row of 0xae1 (489 x 1472). Based on Arcane Lantern's kit (https://github.com/ArcaneLantern), GPL-3.0-only.",
+    "mode_id": "0xae0",
+    "summary": {},
+    "patches": [
+      {
+        "kind": "S",
+        "addr": "0xfb4048",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xeac048",
+            "len": 4,
+            "stock_sha256": "e8613f5a5bc9f9feeda32a8e7c80b69dd4878e47b6a91723fb15eb84236b6a2b"
+          }
+        },
+        "new": "08000000",
+        "note": "S0 register-matrix column map, mode 0xae0: 7 -> 8",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc9873e",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb9073e",
+            "len": 2,
+            "stock_sha256": "1b696403d8982756c236afbc5b09c0f54dd0682ee534a75dc4b70a5d5ed0ba8f"
+          }
+        },
+        "new": "0c01",
+        "note": "table +0x24 field 5: 267 -> 268 (record +18)",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc99368",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb91368",
+            "len": 2,
+            "stock_sha256": "dcdf6454763da40e3020e314fea091748c97ef07cfe9f733df4ecebd100ac89c"
+          }
+        },
+        "new": "0002",
+        "note": "table +0x1c field 2: 402 -> 512",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc99372",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb91372",
+            "len": 2,
+            "stock_sha256": "b3981c8855183a1e8c21313d6bb3aac30f2d0e340dfeb520701146b435ee596c"
+          }
+        },
+        "new": "1042",
+        "note": "table +0x1c field 7: 16832 -> 16912",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xd9660a",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xc8e60a",
+            "len": 2,
+            "stock_sha256": "d20fa3449f556711a3964ea0a3bc30f27f93823adccc5cc1ddff99803c042e22"
+          }
+        },
+        "new": "4006",
+        "note": "table +0x44 field 6: 2500 -> 1600",
+        "where": "file"
+      },
+      {
+        "kind": "S",
+        "addr": "0xc98e88",
+        "old": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb90e88",
+            "len": 24,
+            "stock_sha256": "e1b790c75f49c88f7436ccbebf86aa186ca14e59e07a6b6790a9df7f4e3d47aa"
+          }
+        },
+        "new": {
+          "$fw_ref": {
+            "fw": "CPAPP-B.BIN",
+            "off": "0xb90fd8",
+            "len": 24,
+            "stock_sha256": "544d43fccbb0e21c0caea1963adaf9ec9965e6477e8222dd233bcdea37e12fd9"
+          }
+        },
+        "note": "50 Hz timing row of 0xae0 <- 0xae1's (HMAX 489, VMAX 1472)",
+        "where": "file"
+      }
+    ]
+  }
+}

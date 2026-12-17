@@ -1,0 +1,29 @@
+{
+  "schema": "json-fw-spec-v1",
+  "target": "ntscpal_v1.json",
+  "indent": 2,
+  "trailing_newline": "\n",
+  "output_sha256": "ef2194056c9f7ea7392f8bc6a165a0d6fe6cb08917aa516679099137b0e0e9c2",
+  "data": {
+    "design": "ntscpal_v1",
+    "patches": [
+      {
+        "binary": "appFw.so",
+        "kind": "ntsc-getter",
+        "file_off": "0x290a420",
+        "va": "0x290a420",
+        "old": {
+          "$fw_ref": {
+            "fw": "appFw.so",
+            "off": "0x290a420",
+            "len": 4,
+            "stock_sha256": "380c5f0f0ca959145e0cc4159ffeea72ac5fb633134fa5933297fbea8bca1d3d"
+          }
+        },
+        "new": "00aa0090",
+        "code": true,
+        "note": "NTSC/PAL getter returns read-only word 0x3e80548 (=1): every appFw reader sees PAL; setting 0x8003548 unchanged"
+      }
+    ]
+  }
+}

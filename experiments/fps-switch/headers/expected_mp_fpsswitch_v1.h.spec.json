@@ -1,0 +1,614 @@
+{
+  "schema": "text-fw-spec-v1",
+  "target": "expected_mp_fpsswitch_v1.h",
+  "output_sha256": "a12c4fa0568d4f805b1555c3d0af75702b552f4f74ce887847ae4ba62f5c61cd",
+  "slices": [
+    {
+      "fw": "appFw.so",
+      "off": "0x2583340",
+      "len": 16,
+      "stock_sha256": "56903a921993020ddea95074acd9b3c4c4bc0df4663888c08d04ee740c9acf23",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x2583340",
+      "len": 16,
+      "stock_sha256": "56903a921993020ddea95074acd9b3c4c4bc0df4663888c08d04ee740c9acf23",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x2583340",
+      "len": 16,
+      "stock_sha256": "56903a921993020ddea95074acd9b3c4c4bc0df4663888c08d04ee740c9acf23",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x2583340",
+      "len": 16,
+      "stock_sha256": "56903a921993020ddea95074acd9b3c4c4bc0df4663888c08d04ee740c9acf23",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x258272c",
+      "len": 16,
+      "stock_sha256": "5ca7431dc062b41294b347b7af8a06f79b0ab8dffdc93b73867de55909c43a03",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "fw": "appFw.so",
+      "off": "0x258272c",
+      "len": 16,
+      "stock_sha256": "5ca7431dc062b41294b347b7af8a06f79b0ab8dffdc93b73867de55909c43a03",
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "7015759e19e6b7402b0720ece469c15217ff1727f01963c18c1ba9d12db56cf7",
+      "edits": [
+        [
+          0,
+          "3f100071"
+        ],
+        [
+          4,
+          "68030054"
+        ],
+        [
+          8,
+          "697901f0"
+        ],
+        [
+          12,
+          "2ad14eb9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "783233947271c3359ff5cafdde481dba1daef1f1435e86765586dcc1222dd02d",
+      "edits": [
+        [
+          0,
+          "5f1d0071"
+        ],
+        [
+          4,
+          "e1020054"
+        ],
+        [
+          8,
+          "497a0190"
+        ],
+        [
+          12,
+          "2a4945b9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "bab22e6758f95eec61b4ca1ba3dfb0a1c1d076d67711d74e596704b0d7e7ac78",
+      "edits": [
+        [
+          0,
+          "8cc13f91"
+        ],
+        [
+          4,
+          "5f010b6b"
+        ],
+        [
+          8,
+          "00010054"
+        ],
+        [
+          12,
+          "8d0140b9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "a7860f04c33415c9413d8c9b8be632a68d2ac41ad0d820fa675a05d4f74e97c0",
+      "edits": [
+        [
+          0,
+          "ad010035"
+        ],
+        [
+          4,
+          "6d69ae52"
+        ],
+        [
+          8,
+          "ad01012a"
+        ],
+        [
+          12,
+          "8d0100b9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "770515c72cb5f931d2c75fbfbe92b6d41940f2cbf15339076070234a34b6febc",
+      "edits": [
+        [
+          0,
+          "e1030b2a"
+        ],
+        [
+          4,
+          "80c25a17"
+        ],
+        [
+          8,
+          "8d0140b9"
+        ],
+        [
+          12,
+          "6e69ae52"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "67d2a35453b807da6a96c4c857f96bba69126d26f264a6b6ec00397b433babc9",
+      "edits": [
+        [
+          0,
+          "79495617"
+        ],
+        [
+          4,
+          "c0035fd6"
+        ],
+        [
+          8,
+          "29f50190"
+        ],
+        [
+          12,
+          "29c13f91"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "ccd6bffeb904b33dd0a64612cb0b8262b9a37bc7eb51e10856cdaee223d01fab",
+      "edits": [
+        [
+          0,
+          "210140b9"
+        ],
+        [
+          4,
+          "6a69ae52"
+        ],
+        [
+          8,
+          "21000a4b"
+        ],
+        [
+          12,
+          "3f100071"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "81b6f9209fc35364f2c3e021c6e56dada7f9d825c8964c904bf18d6086a55d4f",
+      "edits": [
+        [
+          0,
+          "88020054"
+        ],
+        [
+          4,
+          "3f0100b9"
+        ],
+        [
+          8,
+          "497a0190"
+        ],
+        [
+          12,
+          "2a4945b9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "968534ca7d9e09561d93b3a02f529caae497a31e959c230a702c2fbbf05da6cb",
+      "edits": [
+        [
+          0,
+          "2b000012"
+        ],
+        [
+          4,
+          "5f010b6b"
+        ],
+        [
+          8,
+          "c1010054"
+        ],
+        [
+          12,
+          "697901f0"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "346833951f40e6d4fdf786e0989c610a56f83c27f2dc99f41276d81f2b4d1518",
+      "edits": [
+        [
+          0,
+          "2ad14eb9"
+        ],
+        [
+          4,
+          "5f1d0071"
+        ],
+        [
+          8,
+          "41010054"
+        ],
+        [
+          12,
+          "2a714fb9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "dce6c80f61a78607f00e72b23460858d83892d8ff69d8126c534d65311b3b44a",
+      "edits": [
+        [
+          0,
+          "5f01016b"
+        ],
+        [
+          4,
+          "e0000054"
+        ],
+        [
+          8,
+          "29353e91"
+        ],
+        [
+          12,
+          "2a496138"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "0f6a12e19121a103c319e2c561a3944eccbe8ee9dd7beb86439f3f109ce6afc1",
+      "edits": [
+        [
+          0,
+          "8a000035"
+        ],
+        [
+          4,
+          "e07bbfa9"
+        ],
+        [
+          8,
+          "5f495697"
+        ],
+        [
+          12,
+          "e07bc1a8"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "1b84bf49ab8551940544bf8552ff4a58baac92aee90815077c29bed20273c9f5",
+      "edits": [
+        [
+          0,
+          "fb1a5317"
+        ],
+        [
+          4,
+          "20008052"
+        ],
+        [
+          8,
+          "c0035fd6"
+        ],
+        [
+          12,
+          "507a0190"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "7737d998bb4fb262ad2e99fe8b33c1fed2b248f9996fcc78e90eeea82947d21a",
+      "edits": [
+        [
+          0,
+          "104a45b9"
+        ],
+        [
+          4,
+          "14544039"
+        ],
+        [
+          8,
+          "1f060071"
+        ],
+        [
+          12,
+          "41000054"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "979e4e11d3d190582b7de67aef6e94f7b679d18bc95d9798f8fb9bb9fd175cec",
+      "edits": [
+        [
+          0,
+          "14584039"
+        ],
+        [
+          4,
+          "c0035fd6"
+        ],
+        [
+          8,
+          "507a0190"
+        ],
+        [
+          12,
+          "104a45b9"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "fc5ceb7164e8a9cbc675290f55a0af6a8df2a3d34289ce4caa221fefafedea6d",
+      "edits": [
+        [
+          0,
+          "14584039"
+        ],
+        [
+          4,
+          "1f020071"
+        ],
+        [
+          8,
+          "41000054"
+        ],
+        [
+          12,
+          "14544039"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "c72ccbbe66554a69c6bec157c5f97132ba88fb8db912ed3a3b14244017245672",
+      "edits": [
+        [
+          0,
+          "c0035fd6"
+        ],
+        [
+          4,
+          "507a0190"
+        ],
+        [
+          8,
+          "104a45b9"
+        ],
+        [
+          12,
+          "145c4039"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "415c7862e4ab2a729ee7a04577d8eb9edfb245b715f64eb815e69343455bfd0d",
+      "edits": [
+        [
+          0,
+          "1f060071"
+        ],
+        [
+          4,
+          "41000054"
+        ],
+        [
+          8,
+          "14604039"
+        ],
+        [
+          12,
+          "c0035fd6"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "e2813cacde8b99c168e5c5e37b0a1c068160142630921a2e3fd1af0bd3555e49",
+      "edits": [
+        [
+          0,
+          "507a0190"
+        ],
+        [
+          4,
+          "104a45b9"
+        ],
+        [
+          8,
+          "14604039"
+        ],
+        [
+          12,
+          "1f020071"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "dec37cccd75d40d7d574b019d4413dc6bcd54331359ec4befbe81ea43a8cfc68",
+      "edits": [
+        [
+          0,
+          "41000054"
+        ],
+        [
+          4,
+          "145c4039"
+        ],
+        [
+          8,
+          "c0035fd6"
+        ],
+        [
+          12,
+          "507a0190"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    },
+    {
+      "len": 16,
+      "target_sha256": "cadfdc4bcd5f9c9da9833b3c95b9720160cbe95caa1f96da24ff3793704cf8d6",
+      "edits": [
+        [
+          0,
+          "104a45b9"
+        ],
+        [
+          4,
+          "14644039"
+        ],
+        [
+          8,
+          "1f060071"
+        ],
+        [
+          12,
+          "41000054"
+        ]
+      ],
+      "fmt": "c_inline",
+      "prefix": "{",
+      "suffix": "}",
+      "sep": ", "
+    }
+  ],
+  "template": "/* Generated by scripts/gen.py for Arcane Lantern CT6, GPL-3.0-only. */\n#define MP_DESIGN \"fpsswitch_v1\"\n#define MP_LIB \"appFw.so\"\n#define MP_LM_ORDERED 1\n#define MP_AV_FIRST 0x381000UL\n#define MP_AV_BYTES 0x1000UL\nstruct mp_site { u64 off; u32 len; u32 kind; const u8 *stock; const u8 *changed; };\nstatic const struct mp_site mp_av[] = { };\nstatic const struct mp_site mp_lm[] = {\n    { 0x290a420, 16, 0, (const u8[]){0x00, 0xb6, 0x02, 0xf0, 0x00, 0x80, 0x34, 0x91, 0x00, 0xd4, 0x40, 0x91, 0x00, 0xa0, 0x20, 0x91}, (const u8[]){0x00, 0xb6, 0x02, 0xf0, 0x00, 0x80, 0x34, 0x91, 0x00, 0xd4, 0x40, 0x91, 0x00, 0xa0, 0x20, 0x91} }, /* stock API */\n    { 0x276c4b4, 16, 0, (const u8[]){{SLICE_0}}, (const u8[]){{SLICE_1}} }, /* stock API */\n    { 0x264e0b4, 16, 0, (const u8[]){{SLICE_2}}, (const u8[]){{SLICE_3}} }, /* stock API */\n    { 0x258272c, 16, 0, (const u8[]){{SLICE_4}}, (const u8[]){{SLICE_5}} }, /* stock API */\n    { 0x50bba60, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_6}} }, /* switch.S */\n    { 0x50bba70, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_7}} }, /* switch.S */\n    { 0x50bba80, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){0x5f, 0x05, 0x00, 0x71, 0x88, 0x02, 0x00, 0x54, 0x2b, 0x00, 0x00, 0x12, 0x2c, 0xf5, 0x01, 0x90} }, /* switch.S */\n    { 0x50bba90, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_8}} }, /* switch.S */\n    { 0x50bbaa0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_9}} }, /* switch.S */\n    { 0x50bbab0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_10}} }, /* switch.S */\n    { 0x50bbac0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){0xad, 0x01, 0x0e, 0x4b, 0xbf, 0x11, 0x00, 0x71, 0x48, 0x00, 0x00, 0x54, 0x9f, 0x01, 0x00, 0xb9} }, /* switch.S */\n    { 0x50bbad0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_11}} }, /* switch.S */\n    { 0x50bbae0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_12}} }, /* switch.S */\n    { 0x50bbaf0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_13}} }, /* switch.S */\n    { 0x50bbb00, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_14}} }, /* switch.S */\n    { 0x50bbb10, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_15}} }, /* switch.S */\n    { 0x50bbb20, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_16}} }, /* switch.S */\n    { 0x50bbb30, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_17}} }, /* switch.S */\n    { 0x50bbb40, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_18}} }, /* switch.S */\n    { 0x50bbb50, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_19}} }, /* switch.S */\n    { 0x50bbb60, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_20}} }, /* switch.S */\n    { 0x50bbb70, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_21}} }, /* switch.S */\n    { 0x50bbb80, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_22}} }, /* switch.S */\n    { 0x50bbb90, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_23}} }, /* switch.S */\n    { 0x50bbba0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_24}} }, /* switch.S */\n    { 0x50bbbb0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_25}} }, /* switch.S */\n    { 0x50bbbc0, 16, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){{SLICE_26}} }, /* switch.S */\n    { 0x50bbbd0, 8, 1, (const u8[]){0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00}, (const u8[]){0x14, 0x60, 0x40, 0x39, 0xc0, 0x03, 0x5f, 0xd6} }, /* switch.S */\n    { 0x2107f78, 4, 1, (const u8[]){0xed, 0xe9, 0x11, 0x94}, (const u8[]){0xd8, 0xce, 0xbe, 0x94} }, /* boot */\n    { 0x1cd71b8, 4, 1, (const u8[]){0xbf, 0xdb, 0x25, 0x94}, (const u8[]){0x2a, 0x92, 0xcf, 0x94} }, /* submit */\n    { 0x1c83310, 4, 1, (const u8[]){0x14, 0x54, 0x40, 0x39}, (const u8[]){0x0f, 0xe2, 0xd0, 0x94} }, /* S4K disable 0 */\n    { 0x1c832d8, 4, 1, (const u8[]){0x14, 0x58, 0x40, 0x39}, (const u8[]){0x24, 0xe2, 0xd0, 0x94} }, /* S4K disable 1 */\n    { 0x1c832a0, 4, 1, (const u8[]){0x14, 0x5c, 0x40, 0x39}, (const u8[]){0x39, 0xe2, 0xd0, 0x94} }, /* S4K disable 2 */\n    { 0x1c83268, 4, 1, (const u8[]){0x14, 0x60, 0x40, 0x39}, (const u8[]){0x4e, 0xe2, 0xd0, 0x94} }, /* S4K disable 3 */\n    { 0x1c83230, 4, 1, (const u8[]){0x14, 0x64, 0x40, 0x39}, (const u8[]){0x63, 0xe2, 0xd0, 0x94} }, /* S4K disable 4 */\n    { 0x1c9e9c0, 4, 1, (const u8[]){0x34, 0x19, 0xfe, 0x17}, (const u8[]){0x61, 0x74, 0xd0, 0x14} }, /* S4K visibility 0 */\n    { 0x1c9df2c, 4, 1, (const u8[]){0xc9, 0x1b, 0xfe, 0x17}, (const u8[]){0x06, 0x77, 0xd0, 0x14} }, /* S4K visibility 1 */\n    { 0x1c9e9bc, 4, 1, (const u8[]){0x35, 0x19, 0xfe, 0x17}, (const u8[]){0x62, 0x74, 0xd0, 0x14} }, /* S4K visibility 2 */\n    { 0x1c9df28, 4, 1, (const u8[]){0xca, 0x1b, 0xfe, 0x17}, (const u8[]){0x07, 0x77, 0xd0, 0x14} }, /* S4K visibility 3 */\n    { 0x1c9e9b8, 4, 1, (const u8[]){0x36, 0x19, 0xfe, 0x17}, (const u8[]){0x63, 0x74, 0xd0, 0x14} }, /* S4K visibility 4 */\n};\n"
+}
